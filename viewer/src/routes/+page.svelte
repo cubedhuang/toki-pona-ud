@@ -84,7 +84,7 @@
 	const formatScore = (p: number) => (p >= 0 ? `+${p}` : `${p}`);
 </script>
 
-<main class="my-20 px-8">
+<main>
 	<h1 class="text-3xl font-bold">ilo nasin</h1>
 
 	<input

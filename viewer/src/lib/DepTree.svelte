@@ -1,7 +1,19 @@
 <script lang="ts">
 	import type { UDToken } from "ilo-nasin";
 
-	let { tokens }: { tokens: UDToken[] } = $props();
+	let {
+		tokens,
+		marked = new Set(),
+		selected,
+		onselect,
+	}: {
+		tokens: UDToken[];
+		/** Ids of words to show as wrong. */
+		marked?: Set<number>;
+		/** Id of the word being edited. */
+		selected?: number;
+		onselect?: (token: UDToken) => void;
+	} = $props();
 
 	const FONT = "16px 'Inter Variable', ui-sans-serif, system-ui, sans-serif";
 	const SMALL = "12px 'Inter Variable', ui-sans-serif, system-ui, sans-serif";
@@ -202,7 +214,11 @@
 			x={center(token.id)}
 			y={layout.top + 18}
 			text-anchor="middle"
-			class="fill-gray-900 text-sm"
+			class={[
+				"text-sm",
+				marked.has(token.id) ? "fill-red-600" : "fill-gray-900",
+				selected === token.id && "font-semibold underline",
+			]}
 		>
 			{token.form}
 		</text>
@@ -220,10 +236,11 @@
 			y={layout.top + 2}
 			{width}
 			height={38}
-			class="fill-transparent"
+			class={["fill-transparent", onselect && "cursor-pointer"]}
 			role="presentation"
 			onpointerenter={(event) => show(token, event)}
 			onpointerleave={() => (hovered = null)}
+			onclick={() => onselect?.(token)}
 		/>
 	{/each}
 </svg>

@@ -20,7 +20,7 @@ import { lexicon } from "./wordClasses.js";
 
 export interface Result {
 	tree: Tree;
-	/** Probability of this parse relative to the others (softmax of scores). */
+	/** The parse's score; higher is likelier. */
 	score: number;
 }
 

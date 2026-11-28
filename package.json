@@ -3,6 +3,8 @@
 	"type": "module",
 	"scripts": {
 		"build": "pnpm --filter ilo-nasin build && pnpm --filter viewer build",
-		"dev": "pnpm --filter ilo-nasin codegen && pnpm --filter viewer dev"
+		"dev": "pnpm --filter ilo-nasin codegen && pnpm --filter viewer dev",
+		"parse": "pnpm --filter ilo-nasin build && node pipeline/2_parse.ts data/poki/segmented/poki.jsonl data/poki/parsed",
+		"cases": "node eval/classify.ts"
 	}
 }

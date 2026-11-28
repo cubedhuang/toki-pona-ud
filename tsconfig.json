@@ -1,0 +1,16 @@
+{
+	// For the scripts in pipeline/ and eval/, which Node runs directly by
+	// stripping their types.
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "nodenext",
+		"allowImportingTsExtensions": true,
+		"erasableSyntaxOnly": true,
+		"noEmit": true,
+		"strict": true,
+		"skipLibCheck": true,
+		"typeRoots": ["./parser/node_modules/@types"],
+		"types": ["node"]
+	},
+	"include": ["pipeline/*.ts", "eval/*.ts"]
+}
