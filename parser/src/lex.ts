@@ -41,10 +41,20 @@ export interface Token {
 	 */
 	alternatives?: Pick<Token, "written" | "position">[];
 	/**
+	 * The later words of a run of "a" (a a a), which this token, the first,
+	 * stands for.
+	 */
+	repeats?: Pick<Token, "written" | "position">[];
+	/**
 	 * Set when no word follows directly, or only "a": the token is followed by
 	 * punctuation or ends the sentence, as the greeting in "toki, ale o!".
 	 */
 	pause?: true;
+	/**
+	 * Set when sentence punctuation (, . : ! and the like) follows, as after
+	 * mi sona in "mi sona, ilo nanpa o". Brackets and quotes don't count.
+	 */
+	punctuated?: true;
 }
 
 /**
@@ -165,29 +175,78 @@ function lex(input: Input | TokensWithText): Token[] {
 	const allCaps =
 		written.length > 1 &&
 		written.every((word) => word.written === word.written.toUpperCase());
-	return foldQuestions(
-		foldAlternatives(
-			written.map((word, i) => {
-				const value =
-					i === 0 || allCaps
-						? word.written.toLowerCase()
-						: word.written;
-				const next = written[i + 1];
-				const pause =
-					!next ||
-					(typeof input !== "string" &&
-						next.position !== word.position + 1) ||
-					next.written.toLowerCase() === "a";
-				return {
-					...word,
-					type: classify(value),
-					value,
-					...(pause && { pause: true as const }),
-				};
-			}),
-			input,
-		),
-	);
+	const source =
+		typeof input === "string"
+			? undefined
+			: "tokens" in input
+				? input.tokens
+				: input;
+	const tokens = written.map((word, i): Token => {
+		const value =
+			i === 0 || allCaps ? word.written.toLowerCase() : word.written;
+		const next = written[i + 1];
+		const pause =
+			!next ||
+			(typeof input !== "string" &&
+				next.position !== word.position + 1) ||
+			next.written.toLowerCase() === "a";
+		const punctuated =
+			source !== undefined &&
+			source
+				.slice(word.position + 1, next?.position ?? source.length)
+				.some((t) => !isBlank(t) && /[,;:.!?…–—]/u.test(t));
+		return {
+			...word,
+			type: classify(value),
+			value,
+			...(pause && { pause: true as const }),
+			...(punctuated && { punctuated: true as const }),
+		};
+	});
+	// Each fold turns several words into one token that stands for them.
+	const folds = [
+		(t: Token[]) => foldAlternatives(t, input),
+		foldQuestions,
+		foldRepeats,
+	];
+	return folds.reduce((t, fold) => fold(t), tokens);
+}
+
+/** `token`, with what follows it taken from `last`, the last word it folds in. */
+function endingLike(token: Token, last: Token): Token {
+	const { pause: _, punctuated: __, ...rest } = token;
+	return {
+		...rest,
+		...(last.pause && { pause: true as const }),
+		...(last.punctuated && { punctuated: true as const }),
+	};
+}
+
+/**
+ * Folds a run of "a" (a a a) into one token for the first, since together
+ * they are one interjection, like laughter. A comma between them (a, a)
+ * keeps them apart.
+ */
+function foldRepeats(tokens: Token[]): Token[] {
+	const folded: Token[] = [];
+	for (const token of tokens) {
+		const first = folded.at(-1);
+		const last = first?.repeats?.at(-1) ?? first;
+		if (
+			first?.value === "a" &&
+			token.value === "a" &&
+			token.position === last!.position + 1
+		) {
+			const { written, position } = token;
+			folded[folded.length - 1] = {
+				...endingLike(first, token),
+				repeats: [...(first.repeats ?? []), { written, position }],
+			};
+		} else {
+			folded.push(token);
+		}
+	}
+	return folded;
 }
 
 /**
@@ -233,7 +292,7 @@ function foldAlternatives(
 		}
 		const alternatives = tokens.slice(i + 1, j + 1);
 		folded.push({
-			...x,
+			...endingLike(x, tokens[j]!),
 			// Like mi ala mi, mi/sina is an ordinary subject that needs li.
 			type: x.type === "word_unmarked_subject" ? "word_content" : x.type,
 			alternatives: alternatives.map(({ written, position }) => ({
@@ -264,7 +323,7 @@ function foldQuestions(tokens: Token[]): Token[] {
 			// "mi ala mi" and "sina ala sina" are ordinary subjects that need li.
 			const type =
 				x.type === "word_unmarked_subject" ? "word_content" : x.type;
-			folded.push({ ...x, type, question: true });
+			folded.push({ ...endingLike(x, repeat), type, question: true });
 			i += 2;
 		} else {
 			folded.push(x);
@@ -310,7 +369,13 @@ export function parentheticals(tokens: readonly string[]): [number, number][] {
 		}
 	});
 	const inside = (i: number) => spans.some(([a, b]) => a < i && i < b);
-	return tokens.some((token, i) => isWord(token) && !inside(i)) ? spans : [];
+	// In "(ilo li pakala) a!", a is emphasis on the bracketed sentence, which
+	// is the sentence itself.
+	const outside = tokens.some(
+		(token, i) =>
+			isWord(token) && !inside(i) && token.toLowerCase() !== "a",
+	);
+	return outside ? spans : [];
 }
 
 /**

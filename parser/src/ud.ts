@@ -274,10 +274,13 @@ export function toUD(
 
 	// "X/Y/Z": the other alternatives are coordinated with X, as with anu.
 	const alternativeOf = new Map<number, Word>();
+
+	const repeatOf = new Map<number, Word>();
 	for (const word of info.keys()) {
 		for (const a of word.alternatives ?? []) {
 			alternativeOf.set(a.position, word);
 		}
+		for (const a of word.repeats ?? []) repeatOf.set(a.position, word);
 	}
 
 	// `word`'s tags and features, which `like` gives if they're another's.
@@ -309,6 +312,18 @@ export function toUD(
 			// Tagged like X, but with features of its own (mi/sina).
 			const self: Word = { ...first, text: form, position };
 			return wordToken(form, position, self, id(first), "conj", first);
+		}
+		const repeated = repeatOf.get(position);
+		if (repeated) {
+			const self: Word = { ...repeated, text: form, position };
+			return wordToken(
+				form,
+				position,
+				self,
+				id(repeated),
+				"compound:redup",
+				repeated,
+			);
 		}
 
 		const word = byPosition.get(position);
@@ -388,7 +403,10 @@ function attachParenthetical(
 		(t) => t.head === first + 1 && t.deprel === "case",
 	)?.lemma;
 	let attachment: Pick<UDToken, "head" | "deprel">;
-	if (isClause(result, first)) {
+	if (result[first]!.upos === "INTJ") {
+		// mi moku (a): emphasis on the sentence.
+		attachment = { head: root + 1, deprel: "discourse" };
+	} else if (isClause(result, first)) {
 		attachment = { head: root + 1, deprel: "parataxis" };
 	} else if (marker === "o") {
 		// (ilo Tani o)
@@ -1012,7 +1030,15 @@ function attachPunctuation(tokens: UDToken[]) {
 		const ended = above
 			.slice(0, above.indexOf(common))
 			.findLast((i) => rightmost(i) === left);
-		attach(p, conjunct ?? ended ?? common);
+		// Before a vocative that ends the sentence (mi sona, ilo nanpa o), it
+		// goes to the vocative.
+		const vocative = path
+			.slice(0, path.indexOf(common))
+			.findLast(
+				(i) =>
+					tokens[i]!.deprel === "vocative" && leftmost(i) === right,
+			);
+		attach(p, conjunct ?? vocative ?? ended ?? common);
 	}
 }
 

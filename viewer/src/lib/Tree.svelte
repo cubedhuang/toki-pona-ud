@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Tree as TreeType } from "ilo-nasin";
+	import type { Tree as TreeType, Word } from "ilo-nasin";
 
 	import Tree from "./Tree.svelte";
 
@@ -7,6 +7,18 @@
 		$props();
 
 	const readable = (name: string) => name.replaceAll("_", " ");
+
+	// The words a folded token stands for: X ala X, X/Y or a a a.
+	function written(word: Word): string {
+		if (word.question) return `${word.text} ala ${word.text}`;
+		if (word.repeats) {
+			return [word.text, ...word.repeats.map((r) => r.text)].join(" ");
+		}
+		return [
+			word.text,
+			...(word.alternatives ?? []).map((a) => a.text),
+		].join("/");
+	}
 </script>
 
 {#if tree.type === "word"}
@@ -25,12 +37,7 @@
 			<p
 				class="relative top-3 -mt-3 rounded-lg border-2 border-green-300 bg-green-50 px-1 py-0.5 text-sm"
 			>
-				{tree.question
-					? `${tree.text} ala ${tree.text}`
-					: [
-							tree.text,
-							...(tree.alternatives ?? []).map((a) => a.text),
-						].join("/")}
+				{written(tree)}
 			</p>
 		</div>
 	</div>

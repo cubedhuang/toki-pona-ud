@@ -1,0 +1,16 @@
+{
+	"sent_id": "2021-10-pilin-ku-p10-s1",
+	"tokens": {
+		"8": {
+			"upos": "NOUN"
+		},
+		"9": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "'nasa' ought to be a noun; \"talk about the strangeness of computers\"",
+	"verdict": "errors",
+	"construction": "a-initial",
+	"reviewed": "2026-11-28T05:23:14.415Z"
+}

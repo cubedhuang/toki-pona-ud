@@ -1,0 +1,644 @@
+# sent_id = unknown-year-unknown-month-nasin-pona-intro-p2-s5
+# text = ona li tomo pi toki pona!
+# source = poki:unknown-year/unknown-month/nasin-pona-intro.md#2
+# construction = pi-single
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	tomo	tomo	NOUN	_	_	0	root	_	_
+4	pi	pi	PART	_	_	5	mark	_	_
+5	toki	toki	NOUN	_	_	3	nmod	_	_
+6	pona	pona	ADJ	_	_	5	amod	_	SpaceAfter=No
+7	!	!	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2020-11-lipu-nasin-pi-musi-lisi-masan-p99-s13
+# text = ijo 3 pi nanpa 9
+# source = poki:2020/11/lipu-nasin-pi-musi-lisi-masan.md#99
+# construction = digits
+1	ijo	ijo	NOUN	_	_	0	root	_	_
+2	3	3	NUM	_	NumType=Card	1	nummod	_	_
+3	pi	pi	PART	_	_	4	mark	_	_
+4	nanpa	nanpa	NOUN	_	_	1	nmod	_	_
+5	9	9	NUM	_	NumType=Card	4	nummod	_	_
+
+# sent_id = 2025-04-utala-lili-jan-sepo-27-04-2025-p6-s2
+# text = jan nanpa tu li toki e ni:
+# source = poki:2025/04/utala-lili-jan-sepo-27-04-2025.md#6
+# construction = ordinal
+1	jan	jan	NOUN	_	_	5	nsubj	_	_
+2	nanpa	nanpa	NOUN	_	_	1	nmod	_	_
+3	tu	tu	NUM	_	NumType=Ord	2	nummod	_	_
+4	li	li	AUX	_	Mood=Ind	5	aux	_	_
+5	toki	toki	VERB	_	_	0	root	_	_
+6	e	e	ADP	_	_	7	case	_	_
+7	ni	ni	PRON	_	PronType=Dem	5	obj	_	SpaceAfter=No
+8	:	:	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 2021-06-sitelen-tawa-nomalan-p9-s4
+# text = ona mute li toki utala.
+# source = poki:2021/06/sitelen-tawa-nomalan.md#9
+# construction = quantifier
+1	ona	ona	PRON	_	Person=3|PronType=Prs	4	nsubj	_	_
+2	mute	mute	ADJ	_	_	1	amod	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	toki	toki	VERB	_	_	0	root	_	_
+5	utala	utala	ADV	_	_	4	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2022-02-tenpo-pimeja-sewi-o-holy-night-p3-s1
+# text = ona li pana e sona pi olin pi jan ante.
+# source = poki:2022/02/tenpo-pimeja-sewi-o-holy-night.md#3
+# construction = pi-multiple
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	pana	pana	VERB	_	_	0	root	_	_
+4	e	e	ADP	_	_	5	case	_	_
+5	sona	sona	NOUN	_	_	3	obj	_	_
+6	pi	pi	PART	_	_	7	mark	_	_
+7	olin	olin	NOUN	_	_	5	nmod	_	_
+8	pi	pi	PART	_	_	9	mark	_	_
+9	jan	jan	NOUN	_	_	7	nmod	_	_
+10	ante	ante	ADJ	_	_	9	amod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2022-06-jan-monsuta-loje-p1-s2
+# text = mi jan Kekan San.
+# source = poki:2022/06/jan-monsuta-loje.md#1
+# construction = name-multiword
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	jan	jan	NOUN	_	_	0	root	_	_
+3	Kekan	Kekan	PROPN	_	_	2	compound	_	_
+4	San	San	PROPN	_	_	3	flat	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2021-12-meli-jaka-p12-s1
+# text = taso tenpo tu wan la noka li kalama lon poka pi tomo mi.
+# source = poki:2021/12/meli-jaka.md#12
+# construction = numeral
+1	taso	taso	CCONJ	_	_	8	cc	_	_
+2	tenpo	tenpo	NOUN	_	_	8	obl	_	_
+3	tu	tu	NUM	_	NumType=Card	2	nummod	_	_
+4	wan	wan	NUM	_	NumType=Card	3	compound	_	_
+5	la	la	ADP	_	_	2	case	_	_
+6	noka	noka	NOUN	_	_	8	nsubj	_	_
+7	li	li	AUX	_	Mood=Ind	8	aux	_	_
+8	kalama	kalama	VERB	_	_	0	root	_	_
+9	lon	lon	ADP	_	_	10	case	_	_
+10	poka	poka	NOUN	_	_	8	obl	_	_
+11	pi	pi	PART	_	_	12	mark	_	_
+12	tomo	tomo	NOUN	_	_	10	nmod	_	_
+13	mi	mi	PRON	_	Person=1|PronType=Prs	12	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 2025-02-nasin-sewi-la-kala-p2-s2
+# text = kon ona li wawa.
+# source = poki:2025/02/nasin-sewi-la-kala.md#2
+# construction = possessor
+1	kon	kon	NOUN	_	_	4	nsubj	_	_
+2	ona	ona	PRON	_	Person=3|PronType=Prs	1	nmod	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	wawa	wawa	ADJ	_	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2022-01-nasin-pi-kama-sona-p3-s1
+# text = mi jan Tepo.
+# source = poki:2022/01/nasin-pi-kama-sona.md#3
+# construction = name-predicate
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	jan	jan	NOUN	_	_	0	root	_	_
+3	Tepo	Tepo	PROPN	_	_	2	compound	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2022-08-mije-pi-utala-toki-p27-s4
+# text = poka pi ale ni la, sinpin li lon, li awen e ale insa.
+# source = poki:2022/08/mije-pi-utala-toki.md#27
+# construction = pi-ale
+1	poka	poka	NOUN	_	_	9	obl	_	_
+2	pi	pi	PART	_	_	3	mark	_	_
+3	ale	ale	NOUN	_	_	1	nmod	_	_
+4	ni	ni	DET	_	PronType=Dem	3	det	_	_
+5	la	la	ADP	_	_	1	case	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	1	punct	_	_
+7	sinpin	sinpin	NOUN	_	_	9	nsubj	_	_
+8	li	li	AUX	_	Mood=Ind	9	aux	_	_
+9	lon	lon	ADJ	_	_	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	li	li	AUX	_	Mood=Ind	12	aux	_	_
+12	awen	awen	VERB	_	_	9	conj	_	_
+13	e	e	ADP	_	_	14	case	_	_
+14	ale	ale	NOUN	_	_	12	obj	_	_
+15	insa	insa	ADJ	_	_	14	amod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = 2021-02-tu-kuntu-p153-s4
+# text = ona li jan pi pona mute a.
+# source = poki:2021/02/tu-kuntu.md#153
+# construction = a-final
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	jan	jan	NOUN	_	_	0	root	_	_
+4	pi	pi	PART	_	_	5	mark	_	_
+5	pona	pona	ADJ	_	_	3	amod	_	_
+6	mute	mute	ADV	_	_	5	advmod	_	_
+7	a	a	INTJ	_	_	3	discourse	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2022-12-tenpo-musi-lon-ma-mute-p1-s2
+# text = ona li musi tan ni:
+# source = poki:2022/12/tenpo-musi-lon-ma-mute.md#1
+# construction = colon
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	musi	musi	ADJ	_	_	0	root	_	_
+4	tan	tan	ADP	_	_	5	case	_	_
+5	ni	ni	PRON	_	PronType=Dem	3	obl	_	SpaceAfter=No
+6	:	:	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2022-12-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-ma-lanka-p2-s8
+# text = ike la kon li seli (sama ma Malasija).
+# source = poki:2022/12/tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-ma-lanka.md#2
+# construction = paren-preposition
+1	ike	ike	ADV	_	_	5	obl	_	_
+2	la	la	ADP	_	_	1	case	_	_
+3	kon	kon	NOUN	_	_	5	nsubj	_	_
+4	li	li	AUX	_	Mood=Ind	5	aux	_	_
+5	seli	seli	ADJ	_	_	0	root	_	_
+6	(	(	PUNCT	_	_	8	punct	_	SpaceAfter=No
+7	sama	sama	ADP	_	_	8	case	_	_
+8	ma	ma	NOUN	_	_	5	obl	_	_
+9	Malasija	Malasija	PROPN	_	_	8	compound	_	SpaceAfter=No
+10	).	).	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 2022-02-jan-mun-en-nasin-waso-p72-s5
+# text = (pilin mi la ona li lon ala) taso mi wile kama sona e toki ma ante kepeken toki pona taso.
+# source = poki:2022/02/jan-mun-en-nasin-waso.md#72
+# construction = paren-clause
+1	(	(	PUNCT	_	_	7	punct	_	SpaceAfter=No
+2	pilin	pilin	NOUN	_	_	7	obl	_	_
+3	mi	mi	PRON	_	Person=1|PronType=Prs	2	nmod	_	_
+4	la	la	ADP	_	_	2	case	_	_
+5	ona	ona	PRON	_	Person=3|PronType=Prs	7	nsubj	_	_
+6	li	li	AUX	_	Mood=Ind	7	aux	_	_
+7	lon	lon	ADJ	_	_	12	parataxis	_	_
+8	ala	ala	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+9	)	)	PUNCT	_	_	7	punct	_	_
+10	taso	taso	CCONJ	_	_	12	cc	_	_
+11	mi	mi	PRON	_	Person=1|PronType=Prs	12	nsubj	_	_
+12	wile	wile	VERB	_	_	0	root	_	_
+13	kama	kama	VERB	_	_	12	xcomp	_	_
+14	sona	sona	VERB	_	_	13	xcomp	_	_
+15	e	e	ADP	_	_	16	case	_	_
+16	toki	toki	NOUN	_	_	14	obj	_	_
+17	ma	ma	NOUN	_	_	16	nmod	_	_
+18	ante	ante	ADJ	_	_	16	amod	_	_
+19	kepeken	kepeken	ADP	_	_	20	case	_	_
+20	toki	toki	NOUN	_	_	14	obl	_	_
+21	pona	pona	ADJ	_	_	20	amod	_	_
+22	taso	taso	ADJ	_	_	20	amod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	12	punct	_	_
+
+# sent_id = 2021-06-nasin-juni-pi-ilo-kon-p7-s3
+# text = ilo Nu (GNU) en ilo Linu (Linux) li kama ala tan ilo Juni.
+# source = poki:2021/06/nasin-juni-pi-ilo-kon.md#7
+# construction = paren-gloss
+1	ilo	ilo	NOUN	_	_	13	nsubj	_	_
+2	Nu	Nu	PROPN	_	_	1	compound	_	_
+3	(	(	PUNCT	_	_	4	punct	_	SpaceAfter=No
+4	GNU	GNU	PROPN	_	Foreign=Yes	1	appos	_	SpaceAfter=No
+5	)	)	PUNCT	_	_	4	punct	_	_
+6	en	en	CCONJ	_	_	7	cc	_	_
+7	ilo	ilo	NOUN	_	_	1	conj	_	_
+8	Linu	Linu	PROPN	_	_	7	compound	_	_
+9	(	(	PUNCT	_	_	10	punct	_	SpaceAfter=No
+10	Linux	Linux	PROPN	_	Foreign=Yes	7	appos	_	SpaceAfter=No
+11	)	)	PUNCT	_	_	10	punct	_	_
+12	li	li	AUX	_	Mood=Ind	13	aux	_	_
+13	kama	kama	VERB	_	_	0	root	_	_
+14	ala	ala	ADV	_	Polarity=Neg	13	advmod	_	_
+15	tan	tan	ADP	_	_	16	case	_	_
+16	ilo	ilo	NOUN	_	_	13	xcomp	_	_
+17	Juni	Juni	PROPN	_	_	16	compound	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	13	punct	_	_
+
+# sent_id = 2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p7-s1
+# text = sina pilin “majuna” la, sina pilin ike tan jan/ijo ike
+# source = poki:2023/08/sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa.md#7
+# construction = slash
+1	sina	sina	PRON	_	Person=2|PronType=Prs	2	nsubj	_	_
+2	pilin	pilin	VERB	_	_	9	advcl	_	_
+3	“	“	PUNCT	_	_	4	punct	_	SpaceAfter=No
+4	majuna	majuna	ADV	_	_	2	advmod	_	SpaceAfter=No
+5	”	”	PUNCT	_	_	4	punct	_	_
+6	la	la	SCONJ	_	_	2	mark	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	2	punct	_	_
+8	sina	sina	PRON	_	Person=2|PronType=Prs	9	nsubj	_	_
+9	pilin	pilin	VERB	_	_	0	root	_	_
+10	ike	ike	ADV	_	_	9	advmod	_	_
+11	tan	tan	ADP	_	_	12	case	_	_
+12	jan	jan	NOUN	_	_	9	obl	_	SpaceAfter=No
+13	/	/	PUNCT	_	_	14	punct	_	SpaceAfter=No
+14	ijo	ijo	NOUN	_	_	12	conj	_	_
+15	ike	ike	ADJ	_	_	12	amod	_	_
+
+# sent_id = 2021-03-tonsi-p13-s4
+# text = mi pilin e ni:
+# source = poki:2021/03/tonsi.md#13
+# construction = subject-mi-sina
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	pilin	pilin	VERB	_	_	0	root	_	_
+3	e	e	ADP	_	_	4	case	_	_
+4	ni	ni	PRON	_	PronType=Dem	2	obj	_	SpaceAfter=No
+5	:	:	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2024-08-nasin-Lanpan-p27-s78
+# text = nimi ona li jan Puke.
+# source = poki:2024/08/nasin-Lanpan.md#27
+# construction = li-predicate
+1	nimi	nimi	NOUN	_	_	4	nsubj	_	_
+2	ona	ona	PRON	_	Person=3|PronType=Prs	1	nmod	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	jan	jan	NOUN	_	_	0	root	_	_
+5	Puke	Puke	PROPN	_	_	4	compound	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2025-02-jan-alasa-li-kulupu-lon-ma-potuke-p4-s1
+# text = jan mute li sona e ni:
+# source = poki:2025/02/jan-alasa-li-kulupu-lon-ma-potuke.md#4
+# construction = object
+1	jan	jan	NOUN	_	_	4	nsubj	_	_
+2	mute	mute	ADJ	_	_	1	amod	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	sona	sona	VERB	_	_	0	root	_	_
+5	e	e	ADP	_	_	6	case	_	_
+6	ni	ni	PRON	_	PronType=Dem	4	obj	_	SpaceAfter=No
+7	:	:	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2025-06-jan-kasi-en-nasin-kasi-p5-s7
+# text = ona li sama linja.
+# source = poki:2025/06/jan-kasi-en-nasin-kasi.md#5
+# construction = preposition-predicate
+1	ona	ona	PRON	_	Person=3|PronType=Prs	4	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	4	aux	_	_
+3	sama	sama	ADP	_	_	4	case	_	_
+4	linja	linja	NOUN	_	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p219-s13
+# text = ona li lukin li sona.
+# source = poki:2022/07/sona-sin-pona-tan-jan-sewi-jojane.md#219
+# construction = li-repeated
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	lukin	lukin	VERB	_	_	0	root	_	_
+4	li	li	AUX	_	Mood=Ind	5	aux	_	_
+5	sona	sona	VERB	_	_	3	conj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2021-12-lipu-pi-jan-puku-p29-s1
+# text = ona li lukin e open e pini.
+# source = poki:2021/12/lipu-pi-jan-puku.md#29
+# construction = e-repeated
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	lukin	lukin	VERB	_	_	0	root	_	_
+4	e	e	ADP	_	_	5	case	_	_
+5	open	open	NOUN	_	_	3	obj	_	_
+6	e	e	ADP	_	_	7	case	_	_
+7	pini	pini	NOUN	_	_	5	conj	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2024-07-ma-mase-p51-s2
+# text = mi toki pona mute
+# source = poki:2024/07/ma-mase.md#51
+# construction = modifier-predicate
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	toki	toki	VERB	_	_	0	root	_	_
+3	pona	pona	ADV	_	_	2	advmod	_	_
+4	mute	mute	ADV	_	_	2	advmod	_	_
+
+# sent_id = 2022-03-toki-soweli-nanpa-tu-wan-p7-s5
+# text = mi pana e ilo nasin tawa anpa pi lawa sina e ilo tawa lon uta sina.
+# source = poki:2022/03/toki-soweli-nanpa-tu-wan.md#7
+# construction = gapping
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	pana	pana	VERB	_	_	0	root	_	_
+3	e	e	ADP	_	_	4	case	_	_
+4	ilo	ilo	NOUN	_	_	2	obj	_	_
+5	nasin	nasin	NOUN	_	_	4	nmod	_	_
+6	tawa	tawa	ADP	_	_	7	case	_	_
+7	anpa	anpa	NOUN	_	_	2	obl	_	_
+8	pi	pi	PART	_	_	9	mark	_	_
+9	lawa	lawa	NOUN	_	_	7	nmod	_	_
+10	sina	sina	PRON	_	Person=2|PronType=Prs	9	nmod	_	_
+11	e	e	ADP	_	_	12	case	_	_
+12	ilo	ilo	NOUN	_	_	2	conj	_	_
+13	tawa	tawa	NOUN	_	_	12	nmod	_	_
+14	lon	lon	ADP	_	_	15	case	_	_
+15	uta	uta	NOUN	_	_	12	orphan	_	_
+16	sina	sina	PRON	_	Person=2|PronType=Prs	15	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2021-11-o-toki-e-ijo-pi-toki-pona-ala-p9-s1
+# text = a a a a.
+# source = poki:2021/11/o-toki-e-ijo-pi-toki-pona-ala.md#9
+# construction = a-only
+1	a	a	INTJ	_	_	0	root	_	_
+2	a	a	INTJ	_	_	1	compound:redup	_	_
+3	a	a	INTJ	_	_	1	compound:redup	_	_
+4	a	a	INTJ	_	_	1	compound:redup	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 2023-08-nasi-p1530-s1
+# text = jan Nu li pilin utala a, li alasa moli e jan Owalasi kepeken ilo utala ona.
+# source = poki:2023/08/nasi.md#1530
+# construction = a-medial
+1	jan	jan	NOUN	_	_	4	nsubj	_	_
+2	Nu	Nu	PROPN	_	_	1	compound	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	pilin	pilin	VERB	_	_	0	root	_	_
+5	utala	utala	ADV	_	_	4	advmod	_	_
+6	a	a	INTJ	_	_	4	discourse	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	li	li	AUX	_	Mood=Ind	9	aux	_	_
+9	alasa	alasa	VERB	_	_	4	conj	_	_
+10	moli	moli	VERB	_	_	9	xcomp	_	_
+11	e	e	ADP	_	_	12	case	_	_
+12	jan	jan	NOUN	_	_	10	obj	_	_
+13	Owalasi	Owalasi	PROPN	_	_	12	compound	_	_
+14	kepeken	kepeken	ADP	_	_	15	case	_	_
+15	ilo	ilo	NOUN	_	_	10	obl	_	_
+16	utala	utala	NOUN	_	_	15	nmod	_	_
+17	ona	ona	PRON	_	Person=3|PronType=Prs	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2025-02-kala-li-ken-ala-ken-waso-p2-s11
+# text = pipi li ken waso.
+# source = poki:2025/02/kala-li-ken-ala-ken-waso.md#2
+# construction = preverb
+1	pipi	pipi	NOUN	_	_	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	ken	ken	VERB	_	_	0	root	_	_
+4	waso	waso	NOUN	_	_	3	xcomp	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p62-s13
+# text = mi ken ala sona.
+# source = poki:2024/08/lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno.md#62
+# construction = preverb-negated
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	ken	ken	VERB	_	_	0	root	_	_
+3	ala	ala	ADV	_	Polarity=Neg	2	advmod	_	_
+4	sona	sona	VERB	_	_	2	xcomp	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2024-08-mi-jan-p361-s10
+# text = taso, mi wile alasa sona e ona.
+# source = poki:2024/08/mi-jan.md#361
+# construction = preverb-chain
+1	taso	taso	CCONJ	_	_	4	cc	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	mi	mi	PRON	_	Person=1|PronType=Prs	4	nsubj	_	_
+4	wile	wile	VERB	_	_	0	root	_	_
+5	alasa	alasa	VERB	_	_	4	xcomp	_	_
+6	sona	sona	VERB	_	_	5	xcomp	_	_
+7	e	e	ADP	_	_	8	case	_	_
+8	ona	ona	PRON	_	Person=3|PronType=Prs	6	obj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2024-08-nasin-Lanpan-p16-s319
+# text = mi sona lili e sijelo jan.
+# source = poki:2024/08/nasin-Lanpan.md#16
+# construction = sona-manner
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	sona	sona	VERB	_	_	0	root	_	_
+3	lili	lili	ADV	_	_	2	advmod	_	_
+4	e	e	ADP	_	_	5	case	_	_
+5	sijelo	sijelo	NOUN	_	_	2	obj	_	_
+6	jan	jan	NOUN	_	_	5	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p174-s2
+# text = taso sina toki ala e ni:
+# source = poki:2025/09/sona-sin-pona-tan-jan-sewi-jojane.md#174
+# construction = negation
+1	taso	taso	CCONJ	_	_	3	cc	_	_
+2	sina	sina	PRON	_	Person=2|PronType=Prs	3	nsubj	_	_
+3	toki	toki	VERB	_	_	0	root	_	_
+4	ala	ala	ADV	_	Polarity=Neg	3	advmod	_	_
+5	e	e	ADP	_	_	6	case	_	_
+6	ni	ni	PRON	_	PronType=Dem	3	obj	_	SpaceAfter=No
+7	:	:	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2024-02-suno-pi-toki-pona-pi-nanpa-3-p20-s1
+# text = o weka a.
+# source = poki:2024/02/suno-pi-toki-pona-pi-nanpa-3.md#20
+# construction = o-imperative
+1	o	o	AUX	_	Mood=Imp	2	aux	_	_
+2	weka	weka	ADJ	_	_	0	root	_	_
+3	a	a	INTJ	_	_	2	discourse	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2025-04-mi-o-toki-p6-s4
+# text = jan o weka ala e mi
+# source = poki:2025/04/mi-o-toki.md#6
+# construction = o-optative
+1	jan	jan	NOUN	_	_	3	nsubj	_	_
+2	o	o	AUX	_	Mood=Opt	3	aux	_	_
+3	weka	weka	VERB	_	_	0	root	_	_
+4	ala	ala	ADV	_	Polarity=Neg	3	advmod	_	_
+5	e	e	ADP	_	_	6	case	_	_
+6	mi	mi	PRON	_	Person=1|PronType=Prs	3	obj	_	_
+
+# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p216-s1
+# text = wawa mute.
+# source = poki:2022/09/kalama-sin-suno-pi-toki-pona.md#216
+# construction = fragment
+1	wawa	wawa	NOUN	_	_	0	root	_	_
+2	mute	mute	ADJ	_	_	1	amod	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 2026-05-tenpo-suno-pi-pilin-pona-p2-s2
+# text = open suno la, mi pini e lape
+# source = poki:2026/05/tenpo-suno-pi-pilin-pona.md#2
+# construction = la-noun
+1	open	open	NOUN	_	_	6	obl	_	_
+2	suno	suno	NOUN	_	_	1	nmod	_	_
+3	la	la	ADP	_	_	1	case	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	1	punct	_	_
+5	mi	mi	PRON	_	Person=1|PronType=Prs	6	nsubj	_	_
+6	pini	pini	VERB	_	_	0	root	_	_
+7	e	e	ADP	_	_	8	case	_	_
+8	lape	lape	NOUN	_	_	6	obj	_	_
+
+# sent_id = 2021-12-pu-tosi-p3-s1
+# text = suli la o awen pona a!
+# source = poki:2021/12/pu-tosi.md#3
+# construction = la-adjective
+1	suli	suli	ADV	_	_	4	obl	_	_
+2	la	la	ADP	_	_	1	case	_	_
+3	o	o	AUX	_	Mood=Imp	4	aux	_	_
+4	awen	awen	VERB	_	_	0	root	_	_
+5	pona	pona	ADJ	_	_	4	xcomp	_	_
+6	a	a	INTJ	_	_	4	discourse	_	SpaceAfter=No
+7	!	!	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2021-02-tu-kuntu-p160-s3
+# text = tan seme la sina awen lon?
+# source = poki:2021/02/tu-kuntu.md#160
+# construction = la-preposition
+1	tan	tan	ADP	_	_	2	case	_	_
+2	seme	seme	PRON	_	PronType=Int	5	obl	_	_
+3	la	la	ADP	_	_	2	case	_	_
+4	sina	sina	PRON	_	Person=2|PronType=Prs	5	nsubj	_	_
+5	awen	awen	VERB	_	_	0	root	_	_
+6	lon	lon	ADJ	_	_	5	xcomp	_	SpaceAfter=No
+7	?	?	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 2024-08-mi-jan-p338-s1
+# text = mi kama jan la, mi kama sona.
+# source = poki:2024/08/mi-jan.md#338
+# construction = la-clause
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	kama	kama	VERB	_	_	7	advcl	_	_
+3	jan	jan	NOUN	_	_	2	xcomp	_	_
+4	la	la	SCONJ	_	_	2	mark	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	mi	mi	PRON	_	Person=1|PronType=Prs	7	nsubj	_	_
+7	kama	kama	VERB	_	_	0	root	_	_
+8	sona	sona	VERB	_	_	7	xcomp	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p14-s15
+# text = taso, tenpo ni la, musi la, mi pali mute!
+# source = poki:2021/09/toki-tawa-jan-pi-lipu-tenpo-jan-Alonola.md#14
+# construction = la-multiple
+1	taso	taso	CCONJ	_	_	11	cc	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	tenpo	tenpo	NOUN	_	_	11	obl	_	_
+4	ni	ni	DET	_	PronType=Dem	3	det	_	_
+5	la	la	ADP	_	_	3	case	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	musi	musi	NOUN	_	_	11	obl	_	_
+8	la	la	ADP	_	_	7	case	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	7	punct	_	_
+10	mi	mi	PRON	_	Person=1|PronType=Prs	11	nsubj	_	_
+11	pali	pali	VERB	_	_	0	root	_	_
+12	mute	mute	ADV	_	_	11	advmod	_	SpaceAfter=No
+13	!	!	PUNCT	_	_	11	punct	_	_
+
+# sent_id = 2024-08-nasin-Lanpan-p254-s31
+# text = jan en nasin li ken moli.
+# source = poki:2024/08/nasin-Lanpan.md#254
+# construction = en
+1	jan	jan	NOUN	_	_	5	nsubj	_	_
+2	en	en	CCONJ	_	_	3	cc	_	_
+3	nasin	nasin	NOUN	_	_	1	conj	_	_
+4	li	li	AUX	_	Mood=Ind	5	aux	_	_
+5	ken	ken	VERB	_	_	0	root	_	_
+6	moli	moli	ADJ	_	_	5	xcomp	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 2021-05-monsuta-lon-ma-pi-kasi-suli-p5-s4
+# text = sijelo li pimeja anu laso pimeja.
+# source = poki:2021/05/monsuta-lon-ma-pi-kasi-suli.md#5
+# construction = anu-other
+1	sijelo	sijelo	NOUN	_	_	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	pimeja	pimeja	ADJ	_	_	0	root	_	_
+4	anu	anu	CCONJ	_	_	5	cc	_	_
+5	laso	laso	ADJ	_	_	3	conj	_	_
+6	pimeja	pimeja	ADV	_	_	5	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2021-02-toki-sama-pi-toki-pona-p2-s3
+# text = ona li jo e nimi sin mute anu nimi lili.
+# source = poki:2021/02/toki-sama-pi-toki-pona.md#2
+# construction = anu-objects
+1	ona	ona	PRON	_	Person=3|PronType=Prs	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	jo	jo	VERB	_	_	0	root	_	_
+4	e	e	ADP	_	_	5	case	_	_
+5	nimi	nimi	NOUN	_	_	3	obj	_	_
+6	sin	sin	ADJ	_	_	5	amod	_	_
+7	mute	mute	ADJ	_	_	5	amod	_	_
+8	anu	anu	CCONJ	_	_	9	cc	_	_
+9	nimi	nimi	NOUN	_	_	5	conj	_	_
+10	lili	lili	ADJ	_	_	9	amod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2024-08-nasin-Lanpan-p193-s59
+# text = ni li ken lon anu seme?
+# source = poki:2024/08/nasin-Lanpan.md#193
+# construction = anu-seme
+1	ni	ni	PRON	_	PronType=Dem	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	ken	ken	VERB	_	_	0	root	_	_
+4	lon	lon	ADJ	_	_	3	xcomp	_	_
+5	anu	anu	CCONJ	_	_	6	cc	_	_
+6	seme	seme	PRON	_	PronType=Int	3	conj	_	SpaceAfter=No
+7	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2023-05-o-pali-musi-e-moku-p1-s3
+# text = sina sona ala sona pona e pali moku?
+# source = poki:2023/05/o-pali-musi-e-moku.md#1
+# construction = x-ala-x
+1	sina	sina	PRON	_	Person=2|PronType=Prs	2	nsubj	_	_
+2	sona	sona	VERB	_	_	0	root	_	_
+3	ala	ala	ADV	_	Polarity=Neg	4	advmod	_	_
+4	sona	sona	VERB	_	_	2	conj	_	_
+5	pona	pona	ADV	_	_	2	advmod	_	_
+6	e	e	ADP	_	_	7	case	_	_
+7	pali	pali	NOUN	_	_	2	obj	_	_
+8	moku	moku	NOUN	_	_	7	nmod	_	SpaceAfter=No
+9	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2022-06-nasin-puta-p2-s4
+# text = jan Kala o, sin kin li lon.
+# source = poki:2022/06/nasin-puta.md#2
+# construction = vocative
+1	jan	jan	NOUN	_	_	8	vocative	_	_
+2	Kala	Kala	PROPN	_	_	1	compound	_	_
+3	o	o	ADP	_	_	1	case	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	1	punct	_	_
+5	sin	sin	NOUN	_	_	8	nsubj	_	_
+6	kin	kin	ADJ	_	_	5	amod	_	_
+7	li	li	AUX	_	Mood=Ind	8	aux	_	_
+8	lon	lon	ADJ	_	_	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 2021-06-nimi-mi-pi-sitelen-pona-p1-s1
+# text = toki, jan Tamalu o!
+# source = poki:2021/06/nimi-mi-pi-sitelen-pona.md#1
+# construction = greeting
+1	toki	toki	INTJ	_	_	3	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	jan	jan	NOUN	_	_	0	root	_	_
+4	Tamalu	Tamalu	PROPN	_	_	3	compound	_	_
+5	o	o	ADP	_	_	3	case	_	SpaceAfter=No
+6	!	!	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2024-02-toki-musi-pi-kijetesantakalu-lawa-p1-s17
+# text = taso ona li ken ala pali tan ni:
+# source = poki:2024/02/toki-musi-pi-kijetesantakalu-lawa.md#1
+# construction = starter
+1	taso	taso	CCONJ	_	_	4	cc	_	_
+2	ona	ona	PRON	_	Person=3|PronType=Prs	4	nsubj	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	ken	ken	VERB	_	_	0	root	_	_
+5	ala	ala	ADV	_	Polarity=Neg	4	advmod	_	_
+6	pali	pali	VERB	_	_	4	xcomp	_	_
+7	tan	tan	ADP	_	_	8	case	_	_
+8	ni	ni	PRON	_	PronType=Dem	6	obl	_	SpaceAfter=No
+9	:	:	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2025-05-ilo-wawa-pi-jan-pali-jan-sepo-29-05-2025-p12-s2
+# text = a, mi pali e ilo palisa.
+# source = poki:2025/05/ilo-wawa-pi-jan-pali-jan-sepo-29-05-2025.md#12
+# construction = a-initial
+1	a	a	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	mi	mi	PRON	_	Person=1|PronType=Prs	4	nsubj	_	_
+4	pali	pali	VERB	_	_	0	root	_	_
+5	e	e	ADP	_	_	6	case	_	_
+6	ilo	ilo	NOUN	_	_	4	obj	_	_
+7	palisa	palisa	NOUN	_	_	6	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_

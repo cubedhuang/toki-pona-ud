@@ -15,4 +15,4 @@ The goal of this project is to extend former work on [Toki Pona parsing](https:/
 
 `/parser` contains a modified version of the parser from [nasin.nimi.li](https://github.com/cubedhuang/ilo-nasin-sin) which better differentiates between words and phrases and (TODO) takes in tokens from [sona toki](https://github.com/gregdan3/sona-toki) as input instead of raw strings.
 
-`/viewer` is like _nasin.nimi.li_'s parser website and also (TODO) hosts UD parse visualizations and (TODO) other stuff.
+`/viewer` is like _nasin.nimi.li_'s parser website alongside UD parse visualizations and a UD parse validation interface.

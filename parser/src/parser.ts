@@ -14,7 +14,7 @@ import {
 	type TokensWithText,
 	TokiPonaLexer,
 } from "./lex.js";
-import { headWord, isModifier } from "./tree.js";
+import { headWord, isModifier, words } from "./tree.js";
 import type { PhraseLabel, Tree, Word } from "./types.js";
 import { lexicon } from "./wordClasses.js";
 
@@ -207,7 +207,7 @@ function scoreTree(tree: Tree, modifier = false): number {
 	// the preference for a second predicate.
 	if (tree.label === "& disjuncts" && sameHead(tree.children)) score += 1.5;
 
-	// sona/lukin before a word with no verb sense is a verb with a modifier, not a
+	// sona before a word with no verb sense is a verb with a modifier, not a
 	// preverb: mi sona pona e nasin "I know the way well".
 	if (tree.label === "preverb_phrase") {
 		const preverb = leftmostWord(tree.children[0]!);
@@ -215,7 +215,6 @@ function scoreTree(tree: Tree, modifier = false): number {
 		const classes = lexicon[next.text.toLowerCase()] ?? [];
 		if (
 			preverb.text.toLowerCase() === "sona" &&
-			preverb.text.toLowerCase() === "lukin" &&
 			!classes.includes("VERB")
 		) {
 			score -= 1.5;
@@ -228,7 +227,19 @@ function scoreTree(tree: Tree, modifier = false): number {
 		const first = leftmostWord(tree.children[1]!);
 		if (prepositions.has(first.text.toLowerCase())) score -= 1;
 	}
-	if (tree.label === "main") {
+	// A vocative rarely spans punctuation: sina pona, ilo Tani o has ilo Tani
+	// as the vocative, not sina pona ilo Tani. It can, though, as in
+	// linja sina pi jelo suno, Makalete o.
+	if (
+		tree.label === "vocative" &&
+		words(tree.children[0]!)
+			.slice(0, -1)
+			.some((w) => w.punctuated)
+	) {
+		score -= 1;
+	}
+	// A vocative before a clause (jan o, sina pona), not one after it.
+	if (tree.label === "main" && tree.head === 1) {
 		const rest = innerClause(tree.children[tree.head!]!);
 		if (rest.type === "phrase" && vocativeClauses.has(rest.label)) {
 			score += 2;

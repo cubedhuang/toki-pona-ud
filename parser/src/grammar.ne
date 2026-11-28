@@ -7,6 +7,7 @@ import {
 	makeList,
 	makeOptionalList,
 	makeCoordination,
+	afterPause,
 } from "./tree.js";
 import { TokiPonaLexer } from "./lex.js";
 
@@ -23,12 +24,17 @@ const intj = { test: (token) => token.value === "toki" && token.pause === true }
 # the index of the head symbol, or null if each symbol depends on the
 # enclosing phrase's head instead.
 
-Main -> Vocative {% id %}
-Main -> Sentence {% id %}
-Main -> Vocative Main {% makeNode("main", 1) %}
+Main -> Utterance {% id %}
+Main -> WordExclamation:+ {% makeOptionalList("emphasized", 0) %}
+
+Utterance -> Vocative {% id %}
+Utterance -> Sentence {% id %}
+Utterance -> Vocative Utterance {% makeNode("main", 1) %}
+# requires a pause, as in "mi sona, ilo nanpa o"
+Utterance -> Sentence Vocative {% afterPause(makeNode("main", 0)) %}
 # toki! and toki, ale o!
-Main -> WordInterjection {% id %}
-Main -> WordInterjection Main {% makeNode("clause", 1) %}
+Utterance -> WordInterjection {% id %}
+Utterance -> WordInterjection Utterance {% makeNode("clause", 1) %}
 
 Vocative -> GeneralSubject WordVocativeMarker {% makeNode("vocative", 0) %}
 
@@ -178,3 +184,4 @@ WordSentenceStarter -> "n" WordEmphasis:? {% makeWord("sentence_starter") %}
 WordSentenceStarter -> "a" {% makeWord("sentence_starter") %}
 
 WordInterjection -> %intj WordEmphasis:? {% makeWord("sentence_starter") %}
+WordExclamation -> "a" {% makeWord("sentence_starter") %}

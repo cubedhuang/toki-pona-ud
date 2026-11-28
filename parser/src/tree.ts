@@ -48,6 +48,13 @@ export function makeWord(roleName: string) {
 					position: a.position,
 				})),
 			}),
+			...(token.punctuated && { punctuated: true }),
+			...(token.repeats && {
+				repeats: token.repeats.map((a) => ({
+					text: a.written,
+					position: a.position,
+				})),
+			}),
 		};
 		return emphasis ? phrase("emphasized", [word, emphasis], 0) : word;
 	};
@@ -87,6 +94,19 @@ export function makeCoordination(labelName: string) {
 				: [first, rest],
 			0,
 		);
+}
+
+export function words(tree: Tree): Word[] {
+	return tree.type === "word" ? [tree] : tree.children.flatMap(words);
+}
+
+/**
+ * Builds the node with `build` only if sentence punctuation separates the
+ * rule's two symbols (mi sona, ilo nanpa o), and otherwise rejects the rule.
+ */
+export function afterPause(build: (d: [Tree, Tree]) => Tree) {
+	return (d: [Tree, Tree], _location: number, reject: object) =>
+		words(d[0]).at(-1)!.punctuated ? build(d) : reject;
 }
 
 /** Follows head children down to the word that heads `tree`. */

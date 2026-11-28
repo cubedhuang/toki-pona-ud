@@ -72,6 +72,10 @@ export interface Word {
 	question?: true;
 	/** The other words of "X/Y/Z" alternatives, which this word, X, stands for. */
 	alternatives?: { text: string; position: number }[];
+	/** The later words of a run of "a" (a a a), which this word, the first, stands for. */
+	repeats?: { text: string; position: number }[];
+	/** Set when sentence punctuation follows the word. */
+	punctuated?: true;
 }
 
 export interface Phrase {
