@@ -1,14 +1,9 @@
 {
-	"extends": "@tsconfig/svelte/tsconfig.json",
+	"extends": "$app/tsconfig",
 	"compilerOptions": {
-		"target": "esnext",
-		"module": "esnext",
-		"moduleResolution": "bundler",
 		"customConditions": ["source"],
-		"types": ["svelte", "vite/client"],
 		"strict": true,
-		"noEmit": true,
 		"skipLibCheck": true
 	},
-	"include": ["src/**/*.ts", "src/**/*.svelte", "vite.config.ts"]
+	"include": ["src", "*"]
 }

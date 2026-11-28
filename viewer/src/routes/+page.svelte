@@ -9,8 +9,8 @@
 		type Tree as TreeType,
 	} from "ilo-nasin";
 
-	import DepTree from "./DepTree.svelte";
-	import Tree from "./Tree.svelte";
+	import DepTree from "#lib/DepTree.svelte";
+	import Tree from "#lib/Tree.svelte";
 
 	const SHOWN = 5;
 
