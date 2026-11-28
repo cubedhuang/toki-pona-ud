@@ -99,11 +99,18 @@ export function writeGold(sentId: string, block: string) {
 	const blocks = goldBlocks();
 	blocks.set(sentId, block.trim() + "\n");
 	fs.mkdirSync(path.dirname(GOLD), { recursive: true });
-	fs.writeFileSync(GOLD, [...blocks.values()].join("\n"));
+	writeBlocks(blocks);
+}
+
+function writeBlocks(blocks: Map<string, string>) {
+	fs.writeFileSync(
+		GOLD,
+		[...blocks.values()].map((block) => block + "\n").join(""),
+	);
 }
 
 export function removeGold(sentId: string) {
 	const blocks = goldBlocks();
 	if (!blocks.delete(sentId)) return;
-	fs.writeFileSync(GOLD, [...blocks.values()].join("\n"));
+	writeBlocks(blocks);
 }
