@@ -13,7 +13,13 @@
 	import { invalidateAll } from "$app/navigation";
 	import DepTree from "#lib/DepTree.svelte";
 	import { parseBlock } from "#lib/conllu.ts";
-	import type { Review, TokenCorrection, Verdict } from "#lib/review.ts";
+	import {
+		RANDOM,
+		rebase,
+		type Review,
+		type TokenCorrection,
+		type Verdict,
+	} from "#lib/review.ts";
 
 	let { data } = $props();
 
@@ -82,7 +88,10 @@
 		if (data.review !== lastLoaded) {
 			clearTimeout(timer);
 			lastLoaded = data.review;
-			review = structuredClone(data.review);
+			review = rebase(
+				structuredClone(data.review),
+				untrack(() => top),
+			);
 			lastSaved = bodyOf(review);
 			status = undefined;
 			selected = undefined;
@@ -115,6 +124,11 @@
 	const ud = (result: Result | undefined) =>
 		result ? toUD(result.tree, sentence.tokens, sentence.text) : [];
 	const top = $derived(ud(results[0]));
+	// Corrections as against the current parse, from the approved tree.
+	untrack(() => {
+		review = rebase(review, top);
+		lastSaved = bodyOf(review);
+	});
 	const current = $derived(rank === 1 ? top : ud(results[rank - 1]));
 	const margin = $derived(
 		results.length > 1
@@ -165,7 +179,7 @@
 		else delete review.tokens[id];
 	}
 
-	const verdicts: { value: Verdict; label: string }[] = $derived(
+	const allVerdicts: { value: Verdict; label: string }[] = $derived(
 		outcome.kind === "parsed"
 			? [
 					{ value: "correct", label: "Correct" },
@@ -177,6 +191,12 @@
 					{ value: "ill-formed", label: "Ill-formed" },
 					{ value: "not-construction", label: "Not a case" },
 				],
+	);
+	// A sentence drawn at random isn't a case of anything in particular.
+	const verdicts = $derived(
+		data.random && review.verdict !== "not-construction"
+			? allVerdicts.filter((v) => v.value !== "not-construction")
+			: allVerdicts,
 	);
 
 	// Save each change, once typing pauses.
@@ -190,7 +210,7 @@
 		timer = setTimeout(async () => {
 			const response = await fetch(`/review/${sentence.id}`, {
 				method: "PUT",
-				body,
+				body: JSON.stringify({ ...JSON.parse(body), tree: approved }),
 			});
 			status = response.ok ? "saved" : "error";
 			if (response.ok) lastSaved = body;
@@ -210,6 +230,22 @@
 	);
 	const inGold = $derived(data.gold !== undefined);
 
+	// The tree a "correct" or "errors" verdict approves, saved with the review.
+	const approved = $derived.by(() => {
+		if (review.verdict !== "correct" && review.verdict !== "errors") {
+			return undefined;
+		}
+		const tokens = review.correctParse
+			? ud(results[review.correctParse - 1])
+			: corrected;
+		return tokens.length
+			? formatCoNLLU(tokens, {
+					sent_id: sentence.id,
+					text: sentence.text,
+				})
+			: undefined;
+	});
+
 	async function saveGold() {
 		await fetch(`/review/${sentence.id}`, {
 			method: "POST",
@@ -223,9 +259,16 @@
 		await invalidateAll();
 	}
 
-	const back = $derived(data.context ? `/cases/${data.context}` : "/cases");
+	const back = $derived(
+		data.random
+			? { href: "/sample", label: "Random sample" }
+			: data.context
+				? { href: `/cases/${data.context}`, label: data.context }
+				: { href: "/cases", label: "Cases" },
+	);
+	const from = $derived(data.random ? RANDOM : data.context);
 	const withContext = (id: string) =>
-		`/review/${id}${data.context ? `?c=${data.context}` : ""}`;
+		`/review/${id}${from ? `?c=${from}` : ""}`;
 </script>
 
 <datalist id="deprels">
@@ -234,9 +277,7 @@
 
 <main class="my-12">
 	<p class="flex items-baseline gap-3 text-sm text-gray-500">
-		<a href={back} class="hover:underline">
-			{data.context ?? "Cases"}
-		</a>
+		<a href={back.href} class="hover:underline">{back.label}</a>
 		<span>{sentence.id}</span>
 		<span class="ml-auto flex w-40 justify-end gap-3">
 			{#if data.position}
@@ -453,23 +494,25 @@
 
 	{#if outcome.kind === "parsed"}
 		<section class="mt-6 max-w-3xl text-sm" aria-label="Gold">
-			<div class="flex items-center gap-3">
-				<button
-					class="rounded-lg border-2 border-gray-200 px-3 py-1 hover:border-gray-400"
-					onclick={saveGold}
-				>
-					{inGold ? "Update gold" : "Save as gold"}
-				</button>
-				{#if inGold}
+			{#if !data.heldOut}
+				<div class="mb-3 flex items-center gap-3">
 					<button
-						class="text-gray-500 hover:text-red-600"
-						onclick={removeGold}
+						class="rounded-lg border-2 border-gray-200 px-3 py-1 hover:border-gray-400"
+						onclick={saveGold}
 					>
-						Remove from gold
+						{inGold ? "Update gold" : "Save as gold"}
 					</button>
-				{/if}
-			</div>
-			<details class="mt-3">
+					{#if inGold}
+						<button
+							class="text-gray-500 hover:text-red-600"
+							onclick={removeGold}
+						>
+							Remove from gold
+						</button>
+					{/if}
+				</div>
+			{/if}
+			<details>
 				<summary class="cursor-pointer text-gray-500">CoNLL-U</summary>
 				<pre
 					class="mt-2 overflow-x-auto rounded-lg bg-gray-50 p-3 text-xs">{goldBlock}</pre>

@@ -192,6 +192,23 @@ export function toUD(
 	}
 	for (const word of info.keys()) resolve(word);
 
+	// A single a right after the word it emphasizes (o olin e mi a) is a
+	// particle, like Cantonese sentence-final 呀, PART in UD Cantonese HK. Set
+	// off by punctuation (mi ilo ala, a!) or repeated (a a a), it is an
+	// exclamation of its own and stays INTJ.
+	const ordered = [...info.keys()].sort((a, b) => a.position - b.position);
+	ordered.forEach((word, k) => {
+		const previous = ordered[k - 1];
+		if (
+			word.role === "emphasis" &&
+			!word.repeats?.length &&
+			previous &&
+			!previous.punctuated
+		) {
+			upos.set(word, "PART");
+		}
+	});
+
 	// Emphasis on a function word (lon a) goes to the word it marks, since
 	// function words have no dependents in UD.
 	for (const i of info.values()) {
@@ -554,7 +571,8 @@ function nounPhraseBefore(
 	position: number,
 ): number | undefined {
 	let i = position - 1;
-	// Past punctuation and markers like la: open la (2001).
+	// Past punctuation, markers like la and emphasis: open la (2001), jan tu a
+	// (jan wan lon sewi pi jan ante).
 	const marker = ["PUNCT", "ADP", "SCONJ", "CCONJ", "PART", "AUX"];
 	while (i >= 0 && marker.includes(result[i]!.upos)) i--;
 	if (i < 0) return undefined;

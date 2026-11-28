@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p50-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p50-s3\n# text = ona li awen toki e ni lon tenpo ale la ni li ike tawa mi.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tawen\tawen\tVERB\t_\t_\t13\tadvcl\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t3\txcomp\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tni\tni\tPRON\t_\tPronType=Dem\t4\tobj\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\ttenpo\ttenpo\tNOUN\t_\t_\t4\tobl\t_\t_\n9\tale\tale\tDET\t_\tPronType=Tot\t8\tdet\t_\t_\n10\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n11\tni\tni\tPRON\t_\tPronType=Dem\t13\tnsubj\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n14\ttawa\ttawa\tADP\t_\t_\t15\tcase\t_\t_\n15\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tobl\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:31:19.703Z"
+}

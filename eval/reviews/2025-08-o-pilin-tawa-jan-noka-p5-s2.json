@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-08-o-pilin-tawa-jan-noka-p5-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-08-o-pilin-tawa-jan-noka-p5-s2\n# text = jan lawa pi kulupu tomo o pilin tawa jan noka!\n1\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tkulupu\tkulupu\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\to\to\tAUX\t_\tMood=Opt\t7\taux\t_\t_\n7\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t7\tobl\t_\t_\n10\tnoka\tnoka\tNOUN\t_\t_\t9\tnmod\t_\tSpaceAfter=No\n11\t!\t!\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:29:31.182Z"
+}

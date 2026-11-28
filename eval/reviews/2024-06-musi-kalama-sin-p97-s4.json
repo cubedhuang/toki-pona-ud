@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-06-musi-kalama-sin-p97-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-06-musi-kalama-sin-p97-s4\n# text = mi o pana e ijo jaki tawa esun.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t3\taux\t_\t_\n3\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tijo\tijo\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tjaki\tjaki\tADJ\t_\t_\t5\tamod\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tesun\tesun\tNOUN\t_\t_\t3\tobl\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:20:49.917Z"
+}

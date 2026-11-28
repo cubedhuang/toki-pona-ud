@@ -3,6 +3,7 @@ import { error, json } from "@sveltejs/kit";
 import type { Review } from "#lib/review.ts";
 import {
 	corpusIndex,
+	inSample,
 	removeGold,
 	writeGold,
 	writeReview,
@@ -27,6 +28,9 @@ export async function POST({ params, request }) {
 	const { block } = (await request.json()) as { block: string };
 	if (!block.includes(`# sent_id = ${params.sent}\n`)) {
 		error(400, "sent_id doesn't match");
+	}
+	if (inSample(params.sent)) {
+		error(409, "In the evaluation sample, which is held out");
 	}
 	writeGold(params.sent, block);
 	return json({ ok: true });

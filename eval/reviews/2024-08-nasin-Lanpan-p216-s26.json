@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p216-s26",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p216-s26\n# text = jan ala li toki.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tala\tala\tDET\t_\tPronType=Neg\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:13:30.899Z"
+}

@@ -1,0 +1,22 @@
+{
+	"sent_id": "2026-08-nena-pakala-pi-ma-pilipina-p6-s3",
+	"tokens": {
+		"6": {
+			"head": 9,
+			"deprel": "cc",
+			"upos": "CCONJ"
+		},
+		"7": {
+			"head": 9,
+			"upos": "PRON",
+			"deprel": "nsubj"
+		},
+		"12": {
+			"head": 9
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-28T22:42:16.595Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-08-nena-pakala-pi-ma-pilipina-p6-s3\n# text = pakala ona li lili, taso ona li mute, li suli meso.\n1\tpakala\tpakala\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tlili\tlili\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n6\ttaso\ttaso\tCCONJ\t_\t_\t9\tcc\t_\t_\n7\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tnsubj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tmute\tmute\tADJ\t_\t_\t4\tconj\t_\tSpaceAfter=No\n10\t,\t,\tPUNCT\t_\t_\t12\tpunct\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\tsuli\tsuli\tADJ\t_\t_\t9\tconj\t_\t_\n13\tmeso\tmeso\tADV\t_\t_\t12\tadvmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-06-toki-pona-li-toki-pi-ma-ale-anu-seme-p2-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-06-toki-pona-li-toki-pi-ma-ale-anu-seme-p2-s6\n# text = tenpo pini la, ma Inli li utala mute.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t8\tobl\t_\t_\n2\tpini\tpini\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tma\tma\tNOUN\t_\t_\t8\tnsubj\t_\t_\n6\tInli\tInli\tPROPN\t_\t_\t5\tcompound\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tutala\tutala\tVERB\t_\t_\t0\troot\t_\t_\n9\tmute\tmute\tADV\t_\t_\t8\tadvmod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:03:03.788Z"
+}

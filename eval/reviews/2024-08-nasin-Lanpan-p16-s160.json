@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p16-s160",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p16-s160\n# text = jan kin li ken ante kin tawa kule insa ona.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tkin\tkin\tADV\t_\t_\t1\tadvmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\tante\tante\tADJ\t_\t_\t4\txcomp\t_\t_\n6\tkin\tkin\tADV\t_\t_\t5\tadvmod\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tkule\tkule\tNOUN\t_\t_\t5\tobl\t_\t_\n9\tinsa\tinsa\tADJ\t_\t_\t8\tamod\t_\t_\n10\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:07:29.397Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p104-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p104-s9\n# text = taso jan Jesu li weka.\n1\ttaso\ttaso\tCCONJ\t_\t_\t5\tcc\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tJesu\tJesu\tPROPN\t_\t_\t2\tcompound\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tweka\tweka\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:07:35.949Z"
+}

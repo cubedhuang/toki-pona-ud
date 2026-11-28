@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p105-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p105-s1\n# text = kipisi lipu nanpa luka tu tu\n1\tkipisi\tkipisi\tNOUN\t_\t_\t0\troot\t_\t_\n2\tlipu\tlipu\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tnanpa\tnanpa\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tluka\tluka\tNUM\t_\tNumType=Ord\t3\tnummod\t_\t_\n5\ttu\ttu\tNUM\t_\tNumType=Ord\t4\tcompound\t_\t_\n6\ttu\ttu\tNUM\t_\tNumType=Ord\t4\tcompound\t_\t_\n\n",
+	"reviewed": "2026-11-28T21:49:36.063Z"
+}

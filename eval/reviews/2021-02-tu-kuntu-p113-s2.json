@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-tu-kuntu-p113-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-tu-kuntu-p113-s2\n# text = kasi ike mute li pake e suno tawa lupa lukin.\n1\tkasi\tkasi\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tike\tike\tADJ\t_\t_\t1\tamod\t_\t_\n3\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tpake\tpake\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tsuno\tsuno\tNOUN\t_\t_\t5\tobj\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tlupa\tlupa\tNOUN\t_\t_\t5\tobl\t_\t_\n10\tlukin\tlukin\tADJ\t_\t_\t9\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:31:27.247Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s105",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s105\n# text = kama, li ken ala pana e sona tan sina Kiken kin a.\n1\tkama\tkama\tNOUN\t_\t_\t4\tnsubj\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\tala\tala\tADV\t_\tPolarity=Neg\t4\tadvmod\t_\t_\n6\tpana\tpana\tVERB\t_\t_\t4\txcomp\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tsona\tsona\tNOUN\t_\t_\t6\tobj\t_\t_\n9\ttan\ttan\tADP\t_\t_\t10\tcase\t_\t_\n10\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tobl\t_\t_\n11\tKiken\tKiken\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\tkin\tkin\tADV\t_\t_\t10\tadvmod\t_\t_\n13\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:20:41.974Z"
+}

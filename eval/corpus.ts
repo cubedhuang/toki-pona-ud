@@ -99,6 +99,8 @@ export interface Sample {
 	created: string;
 	/** sent_ids by construction. */
 	picks: Record<string, string[]>;
+	/** sent_ids drawn uniformly from the corpus, for per-token accuracy. */
+	random?: string[];
 }
 
 export function loadSample(): Sample | undefined {

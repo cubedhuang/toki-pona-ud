@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p213-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p213-s4\n# text = jan Apeja pi pali musi ni o kepeken nasin toki.\n1\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n2\tApeja\tApeja\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tpali\tpali\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tmusi\tmusi\tADJ\t_\t_\t4\tamod\t_\t_\n6\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n7\to\to\tAUX\t_\tMood=Opt\t9\taux\t_\t_\n8\tkepeken\tkepeken\tADP\t_\t_\t9\tcase\t_\t_\n9\tnasin\tnasin\tNOUN\t_\t_\t0\troot\t_\t_\n10\ttoki\ttoki\tNOUN\t_\t_\t9\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:33:35.850Z"
+}

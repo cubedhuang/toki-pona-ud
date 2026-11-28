@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p218-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p218-s6\n# text = sina pana e nimi sina la, jan ale li sona e ni:\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tpana\tpana\tVERB\t_\t_\t11\tadvcl\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tnimi\tnimi\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnmod\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t11\tnsubj\t_\t_\n9\tale\tale\tDET\t_\tPronType=Tot\t8\tdet\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tsona\tsona\tVERB\t_\t_\t0\troot\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tni\tni\tPRON\t_\tPronType=Dem\t11\tobj\t_\tSpaceAfter=No\n14\t:\t:\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:07:44.014Z"
+}

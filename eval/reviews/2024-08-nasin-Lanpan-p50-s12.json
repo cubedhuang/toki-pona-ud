@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p50-s12",
+	"tokens": {
+		"3": {
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p50-s12\n# text = ni li ken!\n1\tni\tni\tPRON\t_\tPronType=Dem\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t!\t!\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:07:14.497Z"
+}

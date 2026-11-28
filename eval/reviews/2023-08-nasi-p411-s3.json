@@ -1,0 +1,19 @@
+{
+	"sent_id": "2023-08-nasi-p411-s3",
+	"tokens": {
+		"6": {
+			"head": 9,
+			"deprel": "nsubj",
+			"upos": "NOUN"
+		},
+		"7": {
+			"head": 6,
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-28T22:23:01.284Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-08-nasi-p411-s3\n# text = 'lawa li ike, jan lawa li ike'.\n1\t'\t'\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n2\tlawa\tlawa\tNOUN\t_\t_\t4\tnsubj\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tike\tike\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tlawa\tlawa\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tike\tike\tADJ\t_\t_\t4\tparataxis\t_\tSpaceAfter=No\n10\t'\t'\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
+}

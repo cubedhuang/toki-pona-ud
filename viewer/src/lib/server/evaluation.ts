@@ -62,6 +62,16 @@ export function sample() {
 	return loadSample();
 }
 
+/** Whether the sentence is in the evaluation sample, by construction or at random. */
+export function inSample(sentId: string): boolean {
+	const s = loadSample();
+	if (!s) return false;
+	return (
+		(s.random ?? []).includes(sentId) ||
+		Object.values(s.picks).some((ids) => ids.includes(sentId))
+	);
+}
+
 function reviewFile(sentId: string) {
 	if (!/^[\w.-]+$/.test(sentId)) throw new Error(`Bad sent_id: ${sentId}`);
 	return path.join(REVIEWS, `${sentId}.json`);

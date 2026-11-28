@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p256-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p256-s3\n# text = misikeke tenpo en lape ike en pilin monsuta li nasa e mi.\n1\tmisikeke\tmisikeke\tNOUN\t_\t_\t10\tnsubj\t_\t_\n2\ttenpo\ttenpo\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\ten\ten\tCCONJ\t_\t_\t4\tcc\t_\t_\n4\tlape\tlape\tNOUN\t_\t_\t1\tconj\t_\t_\n5\tike\tike\tADJ\t_\t_\t4\tamod\t_\t_\n6\ten\ten\tCCONJ\t_\t_\t7\tcc\t_\t_\n7\tpilin\tpilin\tNOUN\t_\t_\t1\tconj\t_\t_\n8\tmonsuta\tmonsuta\tADJ\t_\t_\t7\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tnasa\tnasa\tVERB\t_\t_\t0\troot\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t10\tobj\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:02:21.413Z"
+}

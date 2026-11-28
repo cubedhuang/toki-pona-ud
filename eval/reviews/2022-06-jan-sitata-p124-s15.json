@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p124-s15",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p124-s15\n# text = jan sewi li toki kepeken kalama uta suwi wawa ·\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsewi\tsewi\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n5\tkepeken\tkepeken\tADP\t_\t_\t6\tcase\t_\t_\n6\tkalama\tkalama\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tuta\tuta\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tsuwi\tsuwi\tADJ\t_\t_\t6\tamod\t_\t_\n9\twawa\twawa\tADJ\t_\t_\t6\tamod\t_\t_\n10\t·\t·\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:41:07.132Z"
+}

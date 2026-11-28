@@ -1,0 +1,35 @@
+{
+	"sent_id": "2022-02-nasin-iso-p37-s2",
+	"tokens": {
+		"13": {
+			"upos": "NOUN"
+		},
+		"14": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"17": {
+			"upos": "NOUN"
+		},
+		"18": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"20": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		},
+		"21": {
+			"upos": "ADJ",
+			"deprel": "amod"
+		},
+		"22": {
+			"upos": "ADJ",
+			"deprel": "amod"
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-28T22:27:17.203Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-02-nasin-iso-p37-s2\n# text = toki pona en toki Epelanto en toki Losupan en toki Sintelen li toki pali, li toki sin pi tenpo pini lili.\n1\ttoki\ttoki\tNOUN\t_\t_\t13\tnsubj\t_\t_\n2\tpona\tpona\tADJ\t_\t_\t1\tamod\t_\t_\n3\ten\ten\tCCONJ\t_\t_\t4\tcc\t_\t_\n4\ttoki\ttoki\tNOUN\t_\t_\t1\tconj\t_\t_\n5\tEpelanto\tEpelanto\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\ten\ten\tCCONJ\t_\t_\t7\tcc\t_\t_\n7\ttoki\ttoki\tNOUN\t_\t_\t1\tconj\t_\t_\n8\tLosupan\tLosupan\tPROPN\t_\t_\t7\tcompound\t_\t_\n9\ten\ten\tCCONJ\t_\t_\t10\tcc\t_\t_\n10\ttoki\ttoki\tNOUN\t_\t_\t1\tconj\t_\t_\n11\tSintelen\tSintelen\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\ttoki\ttoki\tNOUN\t_\t_\t0\troot\t_\t_\n14\tpali\tpali\tADJ\t_\t_\t13\tamod\t_\tSpaceAfter=No\n15\t,\t,\tPUNCT\t_\t_\t17\tpunct\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\ttoki\ttoki\tNOUN\t_\t_\t13\tconj\t_\t_\n18\tsin\tsin\tADJ\t_\t_\t17\tamod\t_\t_\n19\tpi\tpi\tPART\t_\t_\t20\tmark\t_\t_\n20\ttenpo\ttenpo\tNOUN\t_\t_\t17\tnmod\t_\t_\n21\tpini\tpini\tADJ\t_\t_\t20\tamod\t_\t_\n22\tlili\tlili\tADJ\t_\t_\t20\tamod\t_\tSpaceAfter=No\n23\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n"
+}

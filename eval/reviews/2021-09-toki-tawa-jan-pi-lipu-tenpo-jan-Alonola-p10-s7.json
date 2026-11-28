@@ -1,0 +1,65 @@
+{
+	"sent_id": "2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p10-s7",
+	"tokens": {
+		"1": {
+			"head": 5
+		},
+		"3": {
+			"head": 5
+		},
+		"4": {
+			"upos": "ADV",
+			"head": 3,
+			"deprel": "advmod"
+		},
+		"5": {
+			"head": 0,
+			"upos": "VERB"
+		},
+		"6": {
+			"head": 5,
+			"deprel": "xcomp",
+			"upos": "VERB"
+		},
+		"8": {
+			"head": 5
+		},
+		"11": {
+			"head": 13,
+			"deprel": "cc",
+			"upos": "CCONJ"
+		},
+		"12": {
+			"head": 13,
+			"upos": "VERB"
+		},
+		"13": {
+			"head": 5,
+			"deprel": "conj",
+			"upos": "VERB"
+		},
+		"14": {
+			"upos": "ADV",
+			"deprel": "advmod",
+			"head": 13
+		},
+		"15": {
+			"head": 13,
+			"deprel": "xcomp",
+			"upos": "VERB"
+		},
+		"17": {
+			"head": 15
+		},
+		"18": {
+			"head": 5
+		},
+		"21": {
+			"head": 5
+		}
+	},
+	"note": "We should allow parsing \"mi/sina kin\" without 'li', and we should allow '..., taso...'.",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p10-s7\n# text = a, mi kin wile pali e kalama musi, taso mi ken ala pali e ni a a a.\n1\ta\ta\tINTJ\t_\t_\t5\tdiscourse\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n4\tkin\tkin\tADV\t_\t_\t3\tadvmod\t_\t_\n5\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n6\tpali\tpali\tVERB\t_\t_\t5\txcomp\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tkalama\tkalama\tNOUN\t_\t_\t5\tobj\t_\t_\n9\tmusi\tmusi\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n10\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n11\ttaso\ttaso\tCCONJ\t_\t_\t13\tcc\t_\t_\n12\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tnsubj\t_\t_\n13\tken\tken\tVERB\t_\t_\t5\tconj\t_\t_\n14\tala\tala\tADV\t_\tPronType=Neg\t13\tadvmod\t_\t_\n15\tpali\tpali\tVERB\t_\t_\t13\txcomp\t_\t_\n16\te\te\tADP\t_\t_\t17\tcase\t_\t_\n17\tni\tni\tPRON\t_\tPronType=Dem\t15\tconj\t_\t_\n18\ta\ta\tINTJ\t_\t_\t5\tdiscourse\t_\t_\n19\ta\ta\tINTJ\t_\t_\t18\tcompound:redup\t_\t_\n20\ta\ta\tINTJ\t_\t_\t18\tcompound:redup\t_\tSpaceAfter=No\n21\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:25:48.866Z"
+}

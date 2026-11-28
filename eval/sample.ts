@@ -1,8 +1,14 @@
 /**
  * Draw the evaluation sample: a few attested sentences of each construction,
- * at random, leaving out those in the development gold set.
+ * at random, and a uniform random sample of the corpus, both leaving out the
+ * development gold set.
  *
- * Usage: node eval/sample.ts --seed N [--per 3]
+ * Usage: node eval/sample.ts --seed N [--per 3] [--random 100]
+ *
+ * The construction sample shows which constructions the parser handles; it
+ * can't give accuracy over the corpus, since rare constructions get as many
+ * sentences as common ones. The uniform sample does (`eval/score.ts --on
+ * sample`). The two can share sentences, which are then reviewed once.
  *
  * Writes eval/sample.json. Draw it once the parser and converter are frozen,
  * and keep the seed, so the evaluation is held out and can be redrawn.
@@ -26,11 +32,14 @@ const { values } = parseArgs({
 	options: {
 		seed: { type: "string" },
 		per: { type: "string", default: "3" },
+		random: { type: "string", default: "100" },
 		force: { type: "boolean", default: false },
 	},
 });
 if (values.seed === undefined) {
-	console.error("Usage: node eval/sample.ts --seed N [--per 3] [--force]");
+	console.error(
+		"Usage: node eval/sample.ts --seed N [--per 3] [--random 100] [--force]",
+	);
 	process.exit(1);
 }
 if (fs.existsSync(SAMPLE) && !values.force) {
@@ -39,6 +48,7 @@ if (fs.existsSync(SAMPLE) && !values.force) {
 }
 const seed = Number(values.seed);
 const per = Number(values.per);
+const size = Number(values.random);
 
 // mulberry32: small, seeded and the same everywhere.
 function random(seed: number) {
@@ -85,6 +95,28 @@ for (const c of constructions) {
 	picks[c.id] = chosen;
 }
 
-const sample: Sample = { seed, per, created: new Date().toISOString(), picks };
+// The uniform sample has a stream of its own, so it doesn't change with --per.
+const nextUniform = random(seed ^ 0x5bd1e995);
+const pool = distinctTexts(
+	corpus.filter((s) => !gold.has(s.id)).map((s) => s.id),
+	(id) => texts.get(id)!,
+);
+for (let i = 0; i < Math.min(size, pool.length); i++) {
+	const j = i + Math.floor(nextUniform() * (pool.length - i));
+	[pool[i], pool[j]] = [pool[j]!, pool[i]!];
+}
+const uniform = pool.slice(0, size);
+
+const sample: Sample = {
+	seed,
+	per,
+	created: new Date().toISOString(),
+	picks,
+	random: uniform,
+};
 fs.writeFileSync(SAMPLE, JSON.stringify(sample, null, "\t") + "\n");
-console.log(`Wrote ${picked.size} sentences to ${SAMPLE}`);
+const all = new Set([...picked, ...uniform]);
+console.log(
+	`Wrote ${picked.size} sentences by construction and ${uniform.length} ` +
+		`at random (${all.size} in all) to ${SAMPLE}`,
+);

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-toki-musi-pi-pana-waleja-p5-s10",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-toki-musi-pi-pana-waleja-p5-s10\n# text = ona li kama tawa monsi kiwen kin li moku e kala lili.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tmonsi\tmonsi\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tkiwen\tkiwen\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tkin\tkin\tADV\t_\t_\t5\tadvmod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tmoku\tmoku\tVERB\t_\t_\t3\tconj\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tkala\tkala\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tlili\tlili\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:15:44.476Z"
+}

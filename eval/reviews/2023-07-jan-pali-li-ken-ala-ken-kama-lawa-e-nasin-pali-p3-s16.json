@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p3-s16",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p3-s16\n# text = “ante suli ni pi nasin pali li pona suli.\n1\t“\t“\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n2\tante\tante\tNOUN\t_\t_\t9\tnsubj\t_\t_\n3\tsuli\tsuli\tADJ\t_\t_\t2\tamod\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t2\tdet\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tnasin\tnasin\tNOUN\t_\t_\t2\tnmod\t_\t_\n7\tpali\tpali\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n10\tsuli\tsuli\tADV\t_\t_\t9\tadvmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:09:13.791Z"
+}

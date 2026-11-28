@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-tenpo-suno-pali-p5-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-tenpo-suno-pali-p5-s6\n# text = jan ante mute li moli lon utala suli kama.\n1\tjan\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tmoli\tmoli\tADJ\t_\t_\t0\troot\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\tutala\tutala\tNOUN\t_\t_\t5\tobl\t_\t_\n8\tsuli\tsuli\tADJ\t_\t_\t7\tamod\t_\t_\n9\tkama\tkama\tADJ\t_\t_\t7\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:40:55.296Z"
+}

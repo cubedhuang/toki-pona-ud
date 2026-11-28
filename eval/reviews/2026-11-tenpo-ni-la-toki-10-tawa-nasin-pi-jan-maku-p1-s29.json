@@ -1,0 +1,13 @@
+{
+	"sent_id": "2026-11-tenpo-ni-la-toki-10-tawa-nasin-pi-jan-maku-p1-s29",
+	"tokens": {
+		"12": {
+			"head": 11,
+			"note": "Should be Ord"
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-28T22:42:20.863Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-11-tenpo-ni-la-toki-10-tawa-nasin-pi-jan-maku-p1-s29\n# text = kama la ona li kama nasa e toki pi tenpo nanpa wan ni tawa sona utala sona pi jan Maku.\n1\tkama\tkama\tADV\t_\t_\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\tnasa\tnasa\tVERB\t_\t_\t5\txcomp\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\ttoki\ttoki\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\ttenpo\ttenpo\tNOUN\t_\t_\t8\tnmod\t_\t_\n11\tnanpa\tnanpa\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\twan\twan\tNUM\t_\tNumType=Card\t11\tnummod\t_\t_\n13\tni\tni\tDET\t_\tPronType=Dem\t10\tdet\t_\t_\n14\ttawa\ttawa\tADP\t_\t_\t15\tcase\t_\t_\n15\tsona\tsona\tNOUN\t_\t_\t6\tobl\t_\t_\n16\tutala\tutala\tNOUN\t_\t_\t15\tnmod\t_\t_\n17\tsona\tsona\tNOUN\t_\t_\t15\tnmod\t_\t_\n18\tpi\tpi\tPART\t_\t_\t19\tmark\t_\t_\n19\tjan\tjan\tNOUN\t_\t_\t15\tnmod\t_\t_\n20\tMaku\tMaku\tPROPN\t_\t_\t19\tcompound\t_\tSpaceAfter=No\n21\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n"
+}

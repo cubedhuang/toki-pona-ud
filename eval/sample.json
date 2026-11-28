@@ -1,0 +1,364 @@
+{
+	"seed": 1,
+	"per": 3,
+	"created": "2026-11-28T21:48:36.263Z",
+	"picks": {
+		"pi-single": [
+			"2024-08-nasin-Lanpan-p16-s89",
+			"2024-08-nasin-Lanpan-p309-s6",
+			"2023-08-jan-mun-p54-s1"
+		],
+		"pi-multiple": [
+			"2024-08-nasin-Lanpan-p217-s71",
+			"2023-02-luka-juke-pona-sin-li-lon-anu-powe-p4-s1",
+			"2020-11-lipu-nasin-pi-musi-lisi-masan-p31-s4"
+		],
+		"possessor": [
+			"2025-05-jan-miko-en-jan-lojen-li-moku-e-ko-lete-p12-s1",
+			"2023-08-nasi-p1406-s4",
+			"2023-08-nasi-p56-s3"
+		],
+		"name": [
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p58-s1",
+			"2021-02-tu-kuntu-p198-s2",
+			"2022-03-o-kama-jo-e-nimi-iso-p3-s6"
+		],
+		"name-multiword": [
+			"2021-02-tu-kuntu-p359-s1",
+			"2021-12-sitelen-emosi-p3-s5",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p229-s3"
+		],
+		"name-predicate": [
+			"2021-03-o-lukin-ala-e-monsi-p2-s6",
+			"2025-02-tenpo-kulupu-pi-ma-ansetan-p6-s4",
+			"2021-04-toki-tawa-jan-elike-mama-pi-jan-lili-pi-toki-pona-p2-s2"
+		],
+		"numeral": [
+			"2023-11-seme-li-mi-p1-s1",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p166-s1",
+			"2022-10-tenpo-kulupu-pi-ma-tomo-win-p12-s1"
+		],
+		"ordinal": [
+			"2022-07-ijo-pi-suli-pi-nanpa-kipisi-p12-s4",
+			"2021-09-nimi-sutopatikuna-li-pona-p5-s3",
+			"2020-11-lipu-nasin-pi-musi-lisi-masan-p99-s8"
+		],
+		"digits": [
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p120-s3",
+			"2026-05-seme-li-mi-0037-p5-s1",
+			"2020-11-lipu-nasin-pi-musi-lisi-masan-p60-s1"
+		],
+		"quantifier": [
+			"2024-08-nasin-Lanpan-p337-s116",
+			"2023-08-nasin-nasa-mupa-p247-s1",
+			"2023-08-nasi-p316-s6"
+		],
+		"pi-ale": [
+			"2026-08-sona-p9-s3",
+			"2022-06-jan-sitata-p160-s13",
+			"2024-10-jan-ulise-p4-s2"
+		],
+		"subject-mi-sina": [
+			"2024-08-nasin-Lanpan-p338-s205",
+			"2023-08-nasi-p314-s3",
+			"2024-08-mi-jan-p361-s4"
+		],
+		"li-predicate": [
+			"2022-06-jan-sitata-p115-s2",
+			"2025-02-telo-li-monsuta-p5-s1",
+			"2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p115-s2"
+		],
+		"object": [
+			"2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p38-s1",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p82-s6",
+			"2024-08-likujo-p3-s1"
+		],
+		"preposition-predicate": [
+			"2022-05-o-pona-e-ijo-pakala-p38-s2",
+			"2022-09-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-tu-wan-ma-palata-p4-s1",
+			"2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p82-s6"
+		],
+		"modifier-predicate": [
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p86-s7",
+			"2024-10-ma-pelin-la-jan-kulupu-li-mute-ala-mute-p6-s4",
+			"2022-09-kalama-sin-suno-pi-toki-pona-p195-s4"
+		],
+		"li-repeated": [
+			"2023-08-tawa-pi-pakala-wile-p6-s1",
+			"2020-10-ante-toki-tawa-musi-pi-sitelen-tawa-p5-s1",
+			"2022-03-toki-sama-pi-toki-pona-nanpa-tu-wan-p1-s4"
+		],
+		"e-repeated": [
+			"2021-12-ike-li-ken-ike-ala-p6-s3",
+			"2022-02-kalama-musi-pi-kulupu-pvris-p1-s4",
+			"2021-02-tu-kuntu-p62-s1"
+		],
+		"gapping": [
+			"2026-03-poki-pi-insa-ala-li-ijo-musi-p5-s7",
+			"2021-10-o-kalama-ilo-kalama-pi-linja-tu-tu-p1-s3",
+			"2022-02-nasin-iso-p106-s4"
+		],
+		"preposition": [
+			"2022-02-nasin-iso-p49-s18",
+			"2021-04-toki-tawa-jan-elike-mama-pi-jan-lili-pi-toki-pona-p16-s9",
+			"2025-11-kulupu-li-jo-e-wawa-p12-s5"
+		],
+		"preverb": [
+			"2021-08-pona-o-tawa-kulupu-p2-s4",
+			"2023-08-sitelen-anku-p2-s5",
+			"2021-02-tu-kuntu-p606-s1"
+		],
+		"preverb-negated": [
+			"2025-06-musi-pi-utala-telo-p5-s7",
+			"2023-02-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-wan-ma-kanpusi-p1-s9",
+			"2024-08-mi-wile-e-sona-sin-p96-s2"
+		],
+		"preverb-chain": [
+			"2024-10-ma-pelin-la-jan-kulupu-li-mute-ala-mute-p7-s7",
+			"2024-08-mi-jan-p325-s2",
+			"2022-07-mijomi-telo-p8-s3"
+		],
+		"sona-manner": [
+			"2024-09-sona-pi-ken-ala-p7-s4",
+			"2025-11-jan-li-alasa-li-pali-e-pan-p1-s8",
+			"2021-12-pu-tosi-kalama-sin-p9-s10"
+		],
+		"negation": [
+			"2023-08-ilo-toki-p38-s1",
+			"2021-11-ma-pi-lipu-tun-p7-s14",
+			"2022-12-lipu-musi-lili-nasa-pi-nimi-ali-p2-s3"
+		],
+		"o-imperative": [
+			"2024-10-jan-ulise-p11-s4",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p129-s6",
+			"2024-08-mi-wile-e-sona-sin-p12-s2"
+		],
+		"o-optative": [
+			"2022-06-jan-sitata-p114-s3",
+			"2022-06-jan-sitata-p99-s17",
+			"2024-08-nasin-Lanpan-p265-s17"
+		],
+		"fragment": [
+			"2022-09-kalama-sin-suno-pi-toki-pona-p209-s3",
+			"2021-02-waso-kule-p1-s2",
+			"2024-04-ale-ala-sin-li-pona-tawa-mi-p5-s2"
+		],
+		"la-noun": [
+			"2024-08-nasin-Lanpan-p230-s10",
+			"2021-10-tan-seme-la-jan-kulisito-li-moli-p1-s7",
+			"2022-12-toki-kopasa-globasa-p9-s2"
+		],
+		"la-adjective": [
+			"2026-04-tenpo-pi-kulupu-Aja-p12-s5",
+			"2024-08-mi-jan-p256-s2",
+			"2024-08-nasin-Lanpan-p333-s13"
+		],
+		"la-preposition": [
+			"2022-08-ali-li-ale-p22-s3",
+			"2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p51-s1",
+			"2024-10-sitelen-pona-o-lon-ala-nasin-juniko-p6-s8"
+		],
+		"la-clause": [
+			"2021-08-mi-seli-p5-s1",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p196-s8",
+			"2021-10-pilin-ku-p4-s1"
+		],
+		"la-multiple": [
+			"2023-05-moku-pi-tenpo-pini-p1-s11",
+			"2024-08-nasin-Lanpan-p16-s217",
+			"2025-06-seme-telo-li-supa-ala-p4-s6"
+		],
+		"en": [
+			"2022-06-tenpo-pi-kamalawala-kanse-p1-s3",
+			"2021-02-tomo-kasi-p3-s2",
+			"2022-01-musi-pi-toki-pona-p6-s6"
+		],
+		"anu-objects": [
+			"2024-08-nasin-Lanpan-p16-s43",
+			"2021-06-nasin-sewi-puta-p7-s4",
+			"2026-03-poki-jaki-o-tawa-seme-p7-s2"
+		],
+		"anu-other": [
+			"2024-08-nasin-Lanpan-p6-s10",
+			"2024-12-lipu-li-kama-loje-tan-seme-p1-s2",
+			"2021-02-nimi-pi-pu-ala-p2-s4"
+		],
+		"anu-seme": [
+			"2023-11-toki-olapi-li-seme-p7-s6",
+			"2022-06-poki-nasa-p26-s4",
+			"2021-04-toki-tawa-jan-elike-mama-pi-jan-lili-pi-toki-pona-p15-s1"
+		],
+		"slash": [
+			"2024-03-poka-sina-o-lon-jan-p37-s1",
+			"2022-10-telo-suli-suli-p2-s5",
+			"2024-03-poka-sina-o-lon-jan-p27-s1"
+		],
+		"seme": [
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p132-s8",
+			"2022-03-tenpo-mun-pi-ante-toki-p1-s1",
+			"2021-06-wile-pi-sike-pan-li-kama-lon-p7-s35"
+		],
+		"x-ala-x": [
+			"2024-08-nasin-Lanpan-p191-s71",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p53-s8",
+			"2025-02-kala-li-ken-seme-p2-s4"
+		],
+		"vocative": [
+			"2025-09-sona-sin-pona-tan-jan-sewi-jojane-p234-s8",
+			"2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p18-s12",
+			"2025-09-sona-sin-pona-tan-jan-sewi-jojane-p183-s3"
+		],
+		"greeting": [
+			"2024-03-pilin-mi-pi-nasin-nanpa-pona-p1-s2",
+			"2021-04-toki-tawa-jan-elike-mama-pi-jan-lili-pi-toki-pona-p2-s1",
+			"2022-12-lipu-mun-monsuta-p4-s9"
+		],
+		"starter": [
+			"2021-03-leko-nimi-p4-s3",
+			"2026-05-kasi-palisa-loje-p4-s8",
+			"2022-02-nasin-iso-p155-s4"
+		],
+		"a-initial": [
+			"2021-10-musi-pi-kala-ko-p30-s2",
+			"2024-08-nasin-Lanpan-p27-s231",
+			"2022-07-ijo-sin-p2-s154"
+		],
+		"a-medial": [
+			"2022-10-jan-osimanta-p1-s10",
+			"2024-08-mi-jan-p171-s4",
+			"2022-06-nasin-puta-p68-s8"
+		],
+		"a-final": [
+			"2022-05-o-pona-e-ijo-pakala-p2-s1",
+			"2022-06-jan-sitata-p74-s3",
+			"2024-08-mi-jan-p288-s2"
+		],
+		"a-only": [
+			"2023-08-pakala-li-lon-telo-sijelo-loje-p57-s1",
+			"2022-02-jan-mun-en-nasin-waso-p374-s1",
+			"2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p24-s1"
+		],
+		"paren-gloss": [
+			"2024-09-toki-musi-aku-p10-s1",
+			"2022-03-toki-sama-pi-toki-pona-nanpa-tu-wan-p4-s1",
+			"2022-10-kulupu-esun-patakonija-p3-s9"
+		],
+		"paren-clause": [
+			"2023-05-nasin-nanpa-pona-p5-s4",
+			"2021-10-pali-len-pi-sitelen-sitelen-pi-nimi-ku-suli-p27-s10",
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p9-s1"
+		],
+		"paren-preposition": [
+			"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p30-s6",
+			"2021-09-nasin-nanpa-mute-li-lon-p13-s2",
+			"2021-02-pan-sike-suwi-p2-s7"
+		],
+		"colon": [
+			"2022-01-waso-seli-pona-p7-s2",
+			"2021-10-pilin-ku-p1-s5",
+			"2022-07-toki-pilin-li-seme-p4-s2"
+		]
+	},
+	"random": [
+		"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p105-s1",
+		"2024-08-nasin-Lanpan-p27-s190",
+		"2022-06-jan-sitata-p141-s8",
+		"2023-08-nasi-p1236-s2",
+		"2023-11-tomo-pi-kiwen-suli-p3-s5",
+		"2023-08-nasi-p256-s3",
+		"2021-03-toki-forth-p18-s4",
+		"2021-06-toki-pona-li-toki-pi-ma-ale-anu-seme-p2-s6",
+		"2026-05-sijelo-li-ken-ala-lawa-pona-e-suwi-la-p17-s5",
+		"2023-05-jan-kule-lon-tenpo-pini-la-jan-sona-alan-tuwin-p4-s4",
+		"2021-04-kalama-insa-pi-toki-ike-li-tan-seme-p8-s1",
+		"2024-08-nasin-Lanpan-p50-s12",
+		"2024-08-nasin-Lanpan-p16-s160",
+		"2024-08-nasin-Lanpan-p338-s216",
+		"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p104-s9",
+		"2024-08-nasin-Lanpan-p218-s6",
+		"2022-02-sijelo-mi-p1-s1",
+		"2022-06-jan-sitata-p11-s11",
+		"2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p3-s16",
+		"2021-04-mi-lukin-e-nimi-open-p2-s3",
+		"2024-08-nasin-Lanpan-p310-s11",
+		"2023-08-mi-en-waso-kaka-p241-s5",
+		"2021-10-ale-tenpo-p3-s4",
+		"2022-09-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-tu-wan-ma-palata-p5-s8",
+		"2021-09-nimi-sutopatikuna-li-pona-p5-s2",
+		"2021-09-nasin-tenpo-p15-s1",
+		"2024-08-nasin-Lanpan-p243-s1",
+		"2024-08-nasin-Lanpan-p216-s26",
+		"2026-03-ona-kipisi-nanpa-wan-p1-s54",
+		"2023-08-nasin-nasa-mupa-p215-s1",
+		"2024-08-nasin-Lanpan-p384-s1",
+		"2023-08-nasi-p411-s3",
+		"2021-10-pimeja-p5-s3",
+		"2023-12-toki-ma-la-seme-li-lon-p9-s3",
+		"2021-10-toki-musi-pi-pana-waleja-p5-s10",
+		"2024-08-nasin-Lanpan-p215-s18",
+		"2021-05-ma-pi-nimi-pona-p3-s1",
+		"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p126-s16",
+		"2023-08-jan-mun-p59-s1",
+		"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p96-s10",
+		"2024-08-nasin-Lanpan-p348-s2",
+		"2024-09-toki-pakala-p4-s8",
+		"2024-08-nasin-Lanpan-p231-s11",
+		"2024-08-nasin-Lanpan-p25-s3",
+		"2022-09-kalama-sin-suno-pi-toki-pona-p102-s1",
+		"2026-04-nasin-pi-sitelen-jelo-p10-s6",
+		"2021-03-ma-pi-nimi-pona-p1-s4",
+		"2021-11-o-toki-e-ijo-pi-toki-pona-ala-p177-s5",
+		"2025-02-kala-li-ken-ala-ken-waso-p5-s7",
+		"2024-08-nasin-Lanpan-p183-s16",
+		"2024-02-o-mama-e-kasi-moku-lon-tomo-sina-p10-s10",
+		"unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s105",
+		"2024-06-musi-kalama-sin-p97-s4",
+		"2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p38-s25",
+		"2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p10-s7",
+		"2022-02-nasin-iso-p37-s2",
+		"2022-06-jan-sitata-p36-s1",
+		"2025-06-esun-supa-p5-s14",
+		"2025-11-toki-open-pi-lipu-jan-tatesu-p5-s4",
+		"2025-08-o-pilin-tawa-jan-noka-p5-s2",
+		"2022-05-toki-musi-pi-pana-waleja-p13-s2",
+		"2022-03-toki-open-pi-nimi-kapesi-p2-s1",
+		"2022-09-kalama-sin-suno-pi-toki-pona-p234-s8",
+		"2024-02-sitelen-pona-li-ken-ala-ken-lon-nasin-juniko-p9-s1",
+		"2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p46-s19",
+		"2023-12-toki-ma-la-seme-li-lon-p10-s2",
+		"2023-08-nasi-p50-s3",
+		"2023-08-pakala-li-lon-telo-sijelo-loje-p18-s11",
+		"2021-02-tu-kuntu-p113-s2",
+		"2024-06-musi-kalama-sin-p11-s1",
+		"2024-08-nasin-Lanpan-p213-s4",
+		"2021-10-toki-ma-p2-s3",
+		"2023-08-nasi-p282-s1",
+		"2023-08-moku-pi-telo-loje-p17-s5",
+		"2024-08-nasin-Lanpan-p27-s324",
+		"2023-08-nasi-p1383-s8",
+		"2023-02-luka-juke-pona-sin-li-lon-anu-powe-p4-s4",
+		"2021-06-toki-pona-li-toki-pi-ma-ale-anu-seme-p4-s8",
+		"2024-10-sitelen-pona-o-lon-ala-nasin-juniko-p5-s6",
+		"2025-11-jan-li-alasa-li-pali-e-pan-p9-s8",
+		"2022-07-sona-sin-pona-tan-jan-sewi-jojane-p151-s8",
+		"2023-08-nasi-p1485-s1",
+		"2026-08-nena-pakala-pi-ma-pilipina-p6-s3",
+		"2024-08-nasin-Lanpan-p43-s18",
+		"2024-08-nasin-Lanpan-p183-s4",
+		"2021-08-o-weka-tan-ona-p3-s1",
+		"2024-08-nasin-Lanpan-p218-s17",
+		"2026-11-tenpo-ni-la-toki-10-tawa-nasin-pi-jan-maku-p1-s29",
+		"2023-08-nasi-p739-s1",
+		"2024-08-nasin-Lanpan-p27-s321",
+		"2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p2-s4",
+		"2024-08-nasin-Lanpan-p6-s54",
+		"2021-04-kalama-insa-pi-toki-ike-li-tan-seme-p4-s7",
+		"2022-05-tenpo-suno-pali-p5-s6",
+		"2022-06-jan-sitata-p124-s15",
+		"2021-12-soweli-poka-pi-soweli-lili-p60-s2",
+		"2024-08-nasin-Lanpan-p329-s29",
+		"2024-08-nasin-Lanpan-p232-s23",
+		"2024-10-jan-en-soweli-li-ante-ala-ante-p6-s3",
+		"2021-10-pilin-ku-p13-s3"
+	]
+}

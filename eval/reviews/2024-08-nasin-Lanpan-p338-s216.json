@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p338-s216",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p338-s216\n# text = o weka e noka ni.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tweka\tweka\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tnoka\tnoka\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:07:32.041Z"
+}

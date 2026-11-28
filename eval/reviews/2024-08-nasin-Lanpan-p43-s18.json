@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p43-s18",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p43-s18\n# text = taso, sina wile lukin e nimi tan jan ante.\n1\ttaso\ttaso\tCCONJ\t_\t_\t4\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n4\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n5\tlukin\tlukin\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tnimi\tnimi\tNOUN\t_\t_\t5\tobj\t_\t_\n8\ttan\ttan\tADP\t_\t_\t9\tcase\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t5\tobl\t_\t_\n10\tante\tante\tADJ\t_\t_\t9\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:38:46.581Z"
+}

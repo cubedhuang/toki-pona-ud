@@ -1,0 +1,30 @@
+{
+	"sent_id": "2023-05-jan-kule-lon-tenpo-pini-la-jan-sona-alan-tuwin-p4-s4",
+	"tokens": {
+		"7": {
+			"upos": "NOUN"
+		},
+		"8": {
+			"upos": "NOUN",
+			"deprel": "nmod"
+		},
+		"9": {
+			"head": 7
+		},
+		"15": {
+			"upos": "NOUN"
+		},
+		"16": {
+			"upos": "ADJ",
+			"deprel": "amod"
+		},
+		"18": {
+			"deprel": "appos",
+			"head": 15
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-05-jan-kule-lon-tenpo-pini-la-jan-sona-alan-tuwin-p4-s4\n# text = nasin sona namako wan ona li alasa sona Tuwin (Turing Test) anu musi jasima (Imitation Game) li ni:\n1\tnasin\tnasin\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tsona\tsona\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tnamako\tnamako\tADJ\t_\t_\t1\tamod\t_\t_\n4\twan\twan\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n5\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\talasa\talasa\tNOUN\t_\t_\t0\troot\t_\t_\n8\tsona\tsona\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\tTuwin\tTuwin\tPROPN\t_\t_\t7\tcompound\t_\t_\n10\t(\t(\tPUNCT\t_\t_\t11\tpunct\t_\tSpaceAfter=No\n11\tTuring\tTuring\tPROPN\t_\tForeign=Yes\t9\tappos\t_\t_\n12\tTest\tTest\tPROPN\t_\tForeign=Yes\t11\tflat\t_\tSpaceAfter=No\n13\t)\t)\tPUNCT\t_\t_\t11\tpunct\t_\t_\n14\tanu\tanu\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tmusi\tmusi\tNOUN\t_\t_\t7\tconj\t_\t_\n16\tjasima\tjasima\tADJ\t_\t_\t15\tamod\t_\t_\n17\t(\t(\tPUNCT\t_\t_\t18\tpunct\t_\tSpaceAfter=No\n18\tImitation\tImitation\tPROPN\t_\tForeign=Yes\t15\tappos\t_\t_\n19\tGame\tGame\tPROPN\t_\tForeign=Yes\t18\tflat\t_\tSpaceAfter=No\n20\t)\t)\tPUNCT\t_\t_\t18\tpunct\t_\t_\n21\tli\tli\tAUX\t_\tMood=Ind\t22\taux\t_\t_\n22\tni\tni\tPRON\t_\tPronType=Dem\t7\tconj\t_\tSpaceAfter=No\n23\t:\t:\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:06:40.054Z"
+}

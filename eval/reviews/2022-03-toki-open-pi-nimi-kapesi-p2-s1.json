@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-03-toki-open-pi-nimi-kapesi-p2-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-03-toki-open-pi-nimi-kapesi-p2-s1\n# text = ku li lipu nimi tan jan Sonja\n1\tku\tku\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlipu\tlipu\tNOUN\t_\t_\t0\troot\t_\t_\n4\tnimi\tnimi\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\ttan\ttan\tADP\t_\t_\t6\tcase\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t3\tobl\t_\t_\n7\tSonja\tSonja\tPROPN\t_\t_\t6\tcompound\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:30:27.164Z"
+}

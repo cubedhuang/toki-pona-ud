@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p11-s11",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p11-s11\n# text = ona li kalama sewi kepeken kon insa li ken kalama sewi kepeken kon weka ·\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkalama\tkalama\tVERB\t_\t_\t0\troot\t_\t_\n4\tsewi\tsewi\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tkepeken\tkepeken\tADP\t_\t_\t6\tcase\t_\t_\n6\tkon\tkon\tNOUN\t_\t_\t3\tobl\t_\t_\n7\tinsa\tinsa\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tken\tken\tVERB\t_\t_\t3\tconj\t_\t_\n10\tkalama\tkalama\tVERB\t_\t_\t9\txcomp\t_\t_\n11\tsewi\tsewi\tADV\t_\t_\t10\tadvmod\t_\t_\n12\tkepeken\tkepeken\tADP\t_\t_\t13\tcase\t_\t_\n13\tkon\tkon\tNOUN\t_\t_\t10\tobl\t_\t_\n14\tweka\tweka\tADJ\t_\t_\t13\tamod\t_\t_\n15\t·\t·\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:09:00.464Z"
+}

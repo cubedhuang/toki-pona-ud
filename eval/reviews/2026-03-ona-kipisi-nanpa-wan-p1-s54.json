@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-03-ona-kipisi-nanpa-wan-p1-s54",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-03-ona-kipisi-nanpa-wan-p1-s54\n# text = o pini a!\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n3\ta\ta\tPART\t_\t_\t2\tdiscourse\t_\tSpaceAfter=No\n4\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:13:33.846Z"
+}

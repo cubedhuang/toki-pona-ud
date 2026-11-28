@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p25-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p25-s3\n# text = jan ale pi wile kama jo li tawa ma suli ni tan ma lili ante ale.\n1\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n2\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\twile\twile\tADJ\t_\t_\t1\tamod\t_\t_\n5\tkama\tkama\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tjo\tjo\tADV\t_\t_\t4\tadvmod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n10\tsuli\tsuli\tADJ\t_\t_\t9\tamod\t_\t_\n11\tni\tni\tDET\t_\tPronType=Dem\t9\tdet\t_\t_\n12\ttan\ttan\tADP\t_\t_\t13\tcase\t_\t_\n13\tma\tma\tNOUN\t_\t_\t9\tobl\t_\t_\n14\tlili\tlili\tADJ\t_\t_\t13\tamod\t_\t_\n15\tante\tante\tADJ\t_\t_\t13\tamod\t_\t_\n16\tale\tale\tDET\t_\tPronType=Tot\t13\tdet\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:17:39.411Z"
+}

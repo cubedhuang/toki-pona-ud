@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-ale-tenpo-p3-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-ale-tenpo-p3-s4\n# text = o kute e ni:\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tkute\tkute\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tni\tni\tPRON\t_\tPronType=Dem\t2\tobj\t_\tSpaceAfter=No\n5\t:\t:\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:09:58.447Z"
+}

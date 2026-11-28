@@ -139,7 +139,7 @@
 4	pi	pi	PART	_	_	5	mark	_	_
 5	pona	pona	ADJ	_	_	3	amod	_	_
 6	mute	mute	ADV	_	_	5	advmod	_	_
-7	a	a	INTJ	_	_	3	discourse	_	SpaceAfter=No
+7	a	a	PART	_	_	3	discourse	_	SpaceAfter=No
 8	.	.	PUNCT	_	_	3	punct	_	_
 
 # sent_id = 2022-12-tenpo-musi-lon-ma-mute-p1-s2
@@ -357,7 +357,7 @@
 3	li	li	AUX	_	Mood=Ind	4	aux	_	_
 4	pilin	pilin	VERB	_	_	0	root	_	_
 5	utala	utala	ADV	_	_	4	advmod	_	_
-6	a	a	INTJ	_	_	4	discourse	_	SpaceAfter=No
+6	a	a	PART	_	_	4	discourse	_	SpaceAfter=No
 7	,	,	PUNCT	_	_	9	punct	_	_
 8	li	li	AUX	_	Mood=Ind	9	aux	_	_
 9	alasa	alasa	VERB	_	_	4	conj	_	_
@@ -435,7 +435,7 @@
 # construction = o-imperative
 1	o	o	AUX	_	Mood=Imp	2	aux	_	_
 2	weka	weka	ADJ	_	_	0	root	_	_
-3	a	a	INTJ	_	_	2	discourse	_	SpaceAfter=No
+3	a	a	PART	_	_	2	discourse	_	SpaceAfter=No
 4	.	.	PUNCT	_	_	2	punct	_	_
 
 # sent_id = 2025-04-mi-o-toki-p6-s4
@@ -479,7 +479,7 @@
 3	o	o	AUX	_	Mood=Imp	4	aux	_	_
 4	awen	awen	VERB	_	_	0	root	_	_
 5	pona	pona	ADJ	_	_	4	xcomp	_	_
-6	a	a	INTJ	_	_	4	discourse	_	SpaceAfter=No
+6	a	a	PART	_	_	4	discourse	_	SpaceAfter=No
 7	!	!	PUNCT	_	_	4	punct	_	_
 
 # sent_id = 2021-02-tu-kuntu-p160-s3

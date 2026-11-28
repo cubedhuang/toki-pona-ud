@@ -1,0 +1,19 @@
+{
+	"sent_id": "2022-02-sijelo-mi-p1-s1",
+	"tokens": {
+		"6": {
+			"head": 5,
+			"deprel": "xcomp",
+			"upos": "VERB"
+		},
+		"7": {
+			"upos": "ADJ",
+			"head": 6,
+			"deprel": "advmod"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-02-sijelo-mi-p1-s1\n# text = sijelo mi la mi ken tawa noka\n1\tsijelo\tsijelo\tNOUN\t_\t_\t5\tobl\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n5\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n6\ttawa\ttawa\tVERB\t_\t_\t5\txcomp\t_\t_\n7\tnoka\tnoka\tADV\t_\t_\t6\tadvmod\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:08:49.115Z"
+}

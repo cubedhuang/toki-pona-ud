@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-05-sijelo-li-ken-ala-lawa-pona-e-suwi-la-p17-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-05-sijelo-li-ken-ala-lawa-pona-e-suwi-la-p17-s5\n# text = ni li ken sama tenpo pini weka, lon tenpo pi ijo ni ala.\n1\tni\tni\tPRON\t_\tPronType=Dem\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\tsama\tsama\tADP\t_\t_\t5\tcase\t_\t_\n5\ttenpo\ttenpo\tNOUN\t_\t_\t3\txcomp\t_\t_\n6\tpini\tpini\tADJ\t_\t_\t5\tamod\t_\t_\n7\tweka\tweka\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t7\tpunct\t_\t_\n9\tlon\tlon\tADP\t_\t_\t10\tcase\t_\t_\n10\ttenpo\ttenpo\tNOUN\t_\t_\t5\tobl\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\tijo\tijo\tNOUN\t_\t_\t10\tnmod\t_\t_\n13\tni\tni\tDET\t_\tPronType=Dem\t12\tdet\t_\t_\n14\tala\tala\tDET\t_\tPronType=Neg\t12\tdet\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:03:34.327Z"
+}

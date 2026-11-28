@@ -1,0 +1,32 @@
+{
+	"sent_id": "2025-11-toki-open-pi-lipu-jan-tatesu-p5-s4",
+	"tokens": {
+		"1": {
+			"head": 2
+		},
+		"2": {
+			"head": 0
+		},
+		"3": {
+			"head": 2
+		},
+		"4": {
+			"upos": "ADP",
+			"head": 5,
+			"deprel": "case"
+		},
+		"5": {
+			"head": 2
+		},
+		"6": {
+			"head": 5
+		},
+		"7": {
+			"head": 2
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2025-11-toki-open-pi-lipu-jan-tatesu-p5-s4\n# text = ⁵ sike lukin lon lawa sina!\n1\t⁵\t⁵\tNUM\t_\tNumType=Card\t2\tdep\t_\t_\n2\tsike\tsike\tNOUN\t_\t_\t0\troot\t_\t_\n3\tlukin\tlukin\tADJ\t_\t_\t2\tamod\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tlawa\tlawa\tNOUN\t_\t_\t2\tnmod\t_\t_\n6\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tnmod\t_\tSpaceAfter=No\n7\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:29:16.490Z"
+}

@@ -3,18 +3,25 @@
 	import "../app.css";
 
 	import { page } from "$app/state";
+	import { RANDOM } from "#lib/review.ts";
 
 	let { children } = $props();
 
 	const links = [
 		{ href: "/", label: "Parse" },
 		{ href: "/cases", label: "Cases" },
+		{ href: "/sample", label: "Sample" },
 	];
+	// A review belongs to the list it was opened from.
+	const section = $derived(
+		page.url.pathname.startsWith("/review")
+			? page.url.searchParams.get("c") === RANDOM
+				? "/sample"
+				: "/cases"
+			: page.url.pathname,
+	);
 	const current = (href: string) =>
-		href === "/"
-			? page.url.pathname === "/"
-			: page.url.pathname.startsWith(href) ||
-				(href === "/cases" && page.url.pathname.startsWith("/review"));
+		href === "/" ? section === "/" : section.startsWith(href);
 </script>
 
 {#snippet link(href: string, name: string, active: boolean)}

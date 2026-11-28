@@ -7,10 +7,25 @@ A test suite of constructions, checked in two phases.
 
     ```sh
     pnpm parse                        # data/poki/parsed from the current parser
-    node eval/sample.ts --seed <N>    # eval/sample.json: 3 sentences per construction
+    node eval/sample.ts --seed <N>    # eval/sample.json: 3 sentences per construction, 100 at random
     ```
 
-    The sample leaves out gold sentences and repeated texts. Review each sentence in the viewer: mark wrong words with their correct head, relation or UPOS, and give a verdict. Reviews go to `reviews/<sent_id>.json`.
+    The sample has two parts, and both leave out gold sentences and repeated texts:
+
+    - **By construction** (`/cases`): 3 sentences of each construction, showing which constructions the parser handles. Rare constructions get as many sentences as common ones, so this part can't give accuracy over the corpus.
+    - **At random** (`/sample`): 100 sentences drawn uniformly from the corpus, for per-token accuracy.
+
+    Review each sentence in the viewer: mark wrong words with their correct head, relation or UPOS, and give a verdict. Reviews go to `reviews/<sent_id>.json`. A "Correct" or "Errors" review also saves the tree it approves, so that any version of the parser can be scored against it.
+3. **Scoring.** Score the random part:
+
+    ```sh
+    node eval/score.ts --on sample
+    node eval/score.ts --on sample --parser ../old/parser/dist/index.js --parser parser/dist/index.js
+    ```
+
+    This prints UPOS, UAS and LAS, with 95% intervals from resampling whole sentences. A version that doesn't parse a sentence gets all of its tokens wrong. Sentences reviewed as "Should parse" have no tree, so they only count towards how many sentences each version parses; "Ill-formed" ones are left out. Given two versions, it also prints the difference between them, which is measured more precisely than either score because both are scored on the same sentences. Without `--on sample`, it scores the development gold items, which shows which decisions a version implements but isn't an evaluation.
+
+    You are correcting the parser's own output, which tends to make you accept it. Score strictly. As a check, annotate a few sentences without looking at the parse and compare.
 
 Constructions are found from tokens alone (`constructions.ts`), never from a parse, so a sentence the parser gets wrong is still reviewed as a case of its construction. A candidate that turns out not to contain the construction gets the verdict "Not a case".
 

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-mi-en-waso-kaka-p241-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-mi-en-waso-kaka-p241-s5\n# text = monsuta tu li awen li lukin e jan Ensi kepeken lukin pi sona ala.\n1\tmonsuta\tmonsuta\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tlukin\tlukin\tVERB\t_\t_\t4\tconj\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tEnsi\tEnsi\tPROPN\t_\t_\t8\tcompound\t_\t_\n10\tkepeken\tkepeken\tADP\t_\t_\t11\tcase\t_\t_\n11\tlukin\tlukin\tNOUN\t_\t_\t6\tobl\t_\t_\n12\tpi\tpi\tPART\t_\t_\t13\tmark\t_\t_\n13\tsona\tsona\tNOUN\t_\t_\t11\tnmod\t_\t_\n14\tala\tala\tDET\t_\tPronType=Neg\t13\tdet\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-28T22:09:48.059Z"
+}

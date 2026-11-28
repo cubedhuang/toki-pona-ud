@@ -1,0 +1,12 @@
+{
+	"sent_id": "2021-10-toki-ma-p2-s3",
+	"tokens": {
+		"4": {
+			"head": 2
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-28T22:46:12.758Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-10-toki-ma-p2-s3\n# text = jan mute (331) li lon kulupu Wesi pi toki ma.\n1\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\t(\t(\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n4\t331\t331\tNUM\t_\tNumType=Card\t2\tappos\t_\tSpaceAfter=No\n5\t)\t)\tPUNCT\t_\t_\t4\tpunct\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tkulupu\tkulupu\tNOUN\t_\t_\t0\troot\t_\t_\n9\tWesi\tWesi\tPROPN\t_\t_\t8\tcompound\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\ttoki\ttoki\tNOUN\t_\t_\t8\tnmod\t_\t_\n12\tma\tma\tNOUN\t_\t_\t11\tnmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n"
+}
