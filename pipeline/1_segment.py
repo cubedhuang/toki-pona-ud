@@ -16,6 +16,8 @@ Writes OUT_DIR/<same name>.jsonl with one line per message that has at least one
   `(ona li pona. sina seme?)` is two sentences, like it would be without the brackets.
   Closing brackets and quotes and repeated punctuation (`!!`, `...`) stay with the sentence
   they close.
+- Brackets and quotes are tokens of their own (`).` is `)` and `.`), while other runs of
+  punctuation (`...`, `?!`) stay one token. See split_punctuation.
 - Each line keeps the message metadata but `content` is replaced with `sentences`.
 
     {"text": original sentence, "tokens": sonatoki tokens, "score": sonatoki score}
@@ -192,6 +194,25 @@ def merge_mentions(tokens: list[str]) -> list[str]:
     return merged
 
 
+# Brackets and quotes, each its own token.
+ENCLOSING = re.compile(r"""([()\[\]{}"'“”‘’«»‹›「」『』])""")
+
+
+def split_punctuation(tokens: list[str]) -> list[str]:
+    """Split brackets and quotes off sonatoki's punctuation runs: `).` -> `)`, `.`.
+
+    Other runs, like `...`, `?!` and `--`, stay one token. Tokens with letters or digits
+    are words, where an apostrophe isn't a quote.
+    """
+    split = []
+    for token in tokens:
+        if re.search(r"\w", token):
+            split.append(token)
+        else:
+            split.extend(part for part in ENCLOSING.split(token) if part)
+    return split
+
+
 def segment(line: str) -> str | None:
     message = json.loads(line)
     if message.get("authorKind") == "bot":
@@ -218,7 +239,7 @@ def segment(line: str) -> str | None:
         sentences.append(
             {
                 "text": " ".join(card["text"].split()),
-                "tokens": merge_mentions(card["tokenized"]),
+                "tokens": split_punctuation(merge_mentions(card["tokenized"])),
                 "score": sentence_score,
             }
         )

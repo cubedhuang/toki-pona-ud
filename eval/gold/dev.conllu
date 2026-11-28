@@ -166,7 +166,8 @@
 7	sama	sama	ADP	_	_	8	case	_	_
 8	ma	ma	NOUN	_	_	5	obl	_	_
 9	Malasija	Malasija	PROPN	_	_	8	compound	_	SpaceAfter=No
-10	).	).	PUNCT	_	_	8	punct	_	_
+10	)	)	PUNCT	_	_	8	punct	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
 
 # sent_id = 2022-02-jan-mun-en-nasin-waso-p72-s5
 # text = (pilin mi la ona li lon ala) taso mi wile kama sona e toki ma ante kepeken toki pona taso.
@@ -215,7 +216,7 @@
 13	kama	kama	VERB	_	_	0	root	_	_
 14	ala	ala	ADV	_	Polarity=Neg	13	advmod	_	_
 15	tan	tan	ADP	_	_	16	case	_	_
-16	ilo	ilo	NOUN	_	_	13	xcomp	_	_
+16	ilo	ilo	NOUN	_	_	13	obl	_	_
 17	Juni	Juni	PROPN	_	_	16	compound	_	SpaceAfter=No
 18	.	.	PUNCT	_	_	13	punct	_	_
 
@@ -600,7 +601,7 @@
 3	o	o	ADP	_	_	1	case	_	SpaceAfter=No
 4	,	,	PUNCT	_	_	1	punct	_	_
 5	sin	sin	NOUN	_	_	8	nsubj	_	_
-6	kin	kin	ADJ	_	_	5	amod	_	_
+6	kin	kin	ADV	_	_	5	advmod	_	_
 7	li	li	AUX	_	Mood=Ind	8	aux	_	_
 8	lon	lon	ADJ	_	_	0	root	_	SpaceAfter=No
 9	.	.	PUNCT	_	_	8	punct	_	_
@@ -642,4 +643,38 @@
 6	ilo	ilo	NOUN	_	_	4	obj	_	_
 7	palisa	palisa	NOUN	_	_	6	nmod	_	SpaceAfter=No
 8	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2020-10-ante-toki-tawa-musi-pi-sitelen-tawa-p14-s3
+# text = ilo Pamikon li jan musi ante.
+# source = poki:2020/10/ante-toki-tawa-musi-pi-sitelen-tawa.md#14
+# construction = name
+1	ilo	ilo	NOUN	_	_	4	nsubj	_	_
+2	Pamikon	Pamikon	PROPN	_	_	1	compound	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	jan	jan	NOUN	_	_	0	root	_	_
+5	musi	musi	ADJ	_	_	4	amod	_	_
+6	ante	ante	ADJ	_	_	4	amod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2018-02-olin-ilo-p6-s1
+# text = mi pali lon tomo.
+# source = poki:2018/02/olin-ilo.md#6
+# construction = preposition
+1	mi	mi	PRON	_	Person=1|PronType=Prs	2	nsubj	_	_
+2	pali	pali	VERB	_	_	0	root	_	_
+3	lon	lon	ADP	_	_	4	case	_	_
+4	tomo	tomo	NOUN	_	_	2	obl	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 2020-11-lipu-nasin-pi-musi-lisi-masan-p4-s4
+# text = nimi ni li toki e seme?
+# source = poki:2020/11/lipu-nasin-pi-musi-lisi-masan.md#4
+# construction = seme
+1	nimi	nimi	NOUN	_	_	4	nsubj	_	_
+2	ni	ni	DET	_	PronType=Dem	1	det	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	toki	toki	VERB	_	_	0	root	_	_
+5	e	e	ADP	_	_	6	case	_	_
+6	seme	seme	PRON	_	PronType=Int	4	obj	_	SpaceAfter=No
+7	?	?	PUNCT	_	_	4	punct	_	_
 

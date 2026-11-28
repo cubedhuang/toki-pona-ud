@@ -219,6 +219,20 @@ function scoreTree(tree: Tree, modifier = false): number {
 		) {
 			score -= 1.5;
 		}
+		// kama tan / kama tawa preverb bad
+		const complement = tree.children[1]!;
+		if (
+			preverb.text.toLowerCase() === "kama" &&
+			complement.type === "phrase" &&
+			(complement.label === "verb_phrase_prepositional" ||
+				(complement.label === "verb_phrase_intransitive" &&
+					words(complement).length > 1)) &&
+			["tan", "tawa"].includes(
+				leftmostWord(complement).text.toLowerCase(),
+			)
+		) {
+			score -= 1.5;
+		}
 	}
 
 	// A preposition phrase rarely has one inside its object: in mi tawa lon

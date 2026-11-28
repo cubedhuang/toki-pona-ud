@@ -177,7 +177,12 @@ export function toUD(
 			i.slot === "modifier" &&
 			(word.role === "content" || word.role === "emphasis")
 		) {
-			tag = modifierUpos(word, resolve(i.head!));
+			const head = info.get(i.head!)!;
+			tag = modifierUpos(
+				word,
+				resolve(i.head!),
+				head.slot === "transitive" || head.slot === "intransitive",
+			);
 			if (i.deprel === "mod") i.deprel = modifierRelation(tag);
 		} else {
 			tag = uposOf(word, i);
@@ -213,12 +218,13 @@ export function toUD(
 	}
 
 	// A determiner can't head a pi group (pi ale), since determiners have no
-	// dependents: there it is the noun "everything", or a pronoun (pi ni).
+	// dependents: there it is the noun "everything" or "nothing", or a pronoun
+	// (pi ni).
 	for (const [word, i] of info) {
 		if (word.role !== "regrouper" || upos.get(i.head!) !== "DET") continue;
 		const head = i.head!;
 		const text = head.text.toLowerCase();
-		upos.set(head, text === "ale" || text === "ali" ? "NOUN" : "PRON");
+		upos.set(head, ["ale", "ali", "ala"].includes(text) ? "NOUN" : "PRON");
 		const headInfo = info.get(head)!;
 		if (headInfo.deprel === "det") headInfo.deprel = "nmod";
 	}
@@ -780,7 +786,9 @@ function uposOf(word: Word, info: Info): string {
 	if (info.slot === "transitive") return "VERB";
 	if (info.slot === "intransitive") {
 		// The intransitive predicate keeps its lexical class: its first verb or
-		// adjective sense, otherwise a noun or number.
+		// adjective sense, otherwise a noun or number. kama "come" is an event,
+		// although Linku lists "arriving, coming" first.
+		if (text === "kama") return "VERB";
 		const classes = lexicon[text] ?? [];
 		for (const c of classes) {
 			if (c === "VERB" || c === "PRE-VERB") return "VERB";
@@ -796,9 +804,9 @@ function uposOf(word: Word, info: Info): string {
 }
 
 /**
- * Whether `tree` is a phrase before la headed by an adjective (pona la, suli
- * mute la). Its head is an adverb, "fortunately", which is obl like other
- * phrases before la, as English "by now" is.
+ * Whether `tree` is a phrase before la headed by an adjective or kin (pona la,
+ * suli mute la, kin la). Its head is an adverb, "fortunately", "also", which
+ * is obl like other phrases before la, as English "by now" is.
  */
 function adjectivalContext(tree: Tree): boolean {
 	if (tree.type !== "phrase" || tree.label !== "context_phrase") return false;
@@ -810,18 +818,32 @@ function adjectivalContext(tree: Tree): boolean {
 	const head = headWord(tree);
 	const text = head.text.toLowerCase();
 	return (
-		!head.name && !(text in PRONOUNS) && lexicon[text]?.[0] === "ADJECTIVE"
+		!head.name &&
+		!(text in PRONOUNS) &&
+		(lexicon[text]?.[0] === "ADJECTIVE" || text === "kin")
 	);
 }
 
-/** UPOS of a content word or emphasis modifying a head tagged `headUpos`. */
-function modifierUpos(word: Word, headUpos: string): string {
+/**
+ * UPOS of a content word or emphasis modifying a head tagged `headUpos`, which
+ * is the predicate if `predicate`.
+ */
+function modifierUpos(
+	word: Word,
+	headUpos: string,
+	predicate: boolean,
+): string {
 	const text = word.text.toLowerCase();
 	if (word.role === "emphasis") return "INTJ";
 	if (word.name) return "PROPN";
 	if (/^\p{N}/u.test(text)) return "NUM";
-	if (text === "ala") return "ADV";
-	if (["VERB", "ADJ", "ADV"].includes(headUpos)) return "ADV";
+	const verbal = ["VERB", "ADJ", "ADV"].includes(headUpos);
+	// ala negates a predicate (mi moku ala, mi jan ala) like English not, and
+	// a nominal (jan ala li kama) like no, a determiner.
+	if (text === "ala") return verbal || predicate ? "ADV" : "DET";
+	// Like English also and even, on any head.
+	if (text === "kin") return "ADV";
+	if (verbal) return "ADV";
 	if (text === "ni" || text === "seme") return "DET";
 	if (text in PRONOUNS) return "PRON";
 	// Like English one and two, and all.
@@ -867,7 +889,9 @@ function featsOf(word: Word, upos: string, info: Info): Record<string, string> {
 	if (word.role === "deontic_marker") {
 		return { Mood: info.imperative ? "Imp" : "Opt" };
 	}
-	if (text === "ala") return { Polarity: "Neg" };
+	if (text === "ala") {
+		return upos === "DET" ? { PronType: "Neg" } : { Polarity: "Neg" };
+	}
 	if ((text === "ale" || text === "ali") && upos === "DET") {
 		return { PronType: "Tot" };
 	}
