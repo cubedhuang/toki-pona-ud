@@ -4,6 +4,7 @@ import grammar from "./grammar.js";
 import {
 	contentOf,
 	isForeign,
+	isNumber,
 	keepOnly,
 	maskParentheticals,
 	parentheticals,
@@ -122,7 +123,8 @@ class BudgetedLexer extends TokiPonaLexer {
 	override next() {
 		// nearley asks for the next token once the current column is done.
 		const parser = this.parser as
-			(nearley.Parser & { table: { states: unknown[] }[] }) | undefined;
+			| (nearley.Parser & { table: { states: unknown[] }[] })
+			| undefined;
 		if (
 			parser &&
 			parser.table[parser.current]!.states.length > MAX_STATES
@@ -189,6 +191,7 @@ function stacksPi(tree: Tree): boolean {
 const VERB_PREPOSITIONS: Record<string, string[]> = {
 	kama: ["tan", "tawa"],
 	awen: ["tan", "lon"],
+	lukin: ["kepeken", "lon", "tan", "tawa", "sama"],
 };
 
 const PRONOUNS_COUNTED = new Set(["mi", "sina"]);
@@ -274,6 +277,24 @@ function scoreTree(tree: Tree, modifier = false): number {
 		const first = leftmostWord(tree.children[1]!);
 		if (prepositions.has(first.text.toLowerCase())) score -= 1;
 	}
+
+	// A sentence of only a preposition phrase has a noun or pronoun as its
+	// object (tan seme?, sama ni), not an adjective: tawa pona! is a farewell,
+	// "good going", and lon a! "true!".
+	if (tree.label === "preposition_fragment") {
+		const object = headWord(tree.children[0]!);
+		const text = object.text.toLowerCase();
+		const classes = lexicon[text] ?? [];
+		const nominal =
+			object.name ||
+			isNumber(text) ||
+			text === "ni" ||
+			text === "seme" ||
+			(classes[0] !== "ADJECTIVE" &&
+				(classes.includes("NOUN") || classes.includes("PRONOUN")));
+		if (!nominal) score -= 2;
+	}
+
 	// After a clause with o, another o continues it with a predicate rather
 	// than starting an imperative: sina o pana e ona, o tawa.
 	if (tree.label === "& clauses") {

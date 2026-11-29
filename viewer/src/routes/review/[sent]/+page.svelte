@@ -1,6 +1,7 @@
 <script lang="ts">
 	import {
 		AmbiguityError,
+		featuresFor,
 		formatCoNLLU,
 		parse,
 		toUD,
@@ -14,6 +15,7 @@
 	import DepTree from "#lib/DepTree.svelte";
 	import { parseBlock } from "#lib/conllu.ts";
 	import {
+		correctionsTo,
 		RANDOM,
 		rebase,
 		type Review,
@@ -130,15 +132,31 @@
 		lastSaved = bodyOf(review);
 	});
 	const current = $derived(rank === 1 ? top : ud(results[rank - 1]));
+	const same = (a: UDToken[], b: UDToken[]) =>
+		a.length === b.length &&
+		a.every(
+			(t, i) =>
+				t.head === b[i]!.head &&
+				t.deprel === b[i]!.deprel &&
+				t.upos === b[i]!.upos,
+		);
+
+	// Start the corrections from a lower parse.
+	function useParse() {
+		review = correctionsTo(current, top, review);
+		delete review.correctParse;
+		rank = 1;
+	}
 	const margin = $derived(
 		results.length > 1
 			? (results[0]!.score - results[1]!.score).toFixed(2)
 			: undefined,
 	);
 
-	// The top parse with the corrections applied.
-	const corrected: UDToken[] = $derived(
-		top.map((t) => {
+	// The top parse with the corrections applied. A token whose UPOS or head
+	// changed gets the features the converter would give it.
+	const corrected: UDToken[] = $derived.by(() => {
+		const tokens = top.map((t) => {
 			const c = review.tokens[t.id];
 			return c
 				? {
@@ -148,8 +166,13 @@
 						upos: c.upos || t.upos,
 					}
 				: t;
-		}),
-	);
+		});
+		return tokens.map((t, i) => {
+			const before = top[i]!;
+			const changed = t.upos !== before.upos || t.head !== before.head;
+			return changed ? { ...t, feats: featuresFor(t, tokens) } : t;
+		});
+	});
 	const marked = $derived(
 		new Set(
 			Object.entries(review.tokens)
@@ -235,11 +258,8 @@
 		if (review.verdict !== "correct" && review.verdict !== "errors") {
 			return undefined;
 		}
-		const tokens = review.correctParse
-			? ud(results[review.correctParse - 1])
-			: corrected;
-		return tokens.length
-			? formatCoNLLU(tokens, {
+		return corrected.length
+			? formatCoNLLU(corrected, {
 					sent_id: sentence.id,
 					text: sentence.text,
 				})
@@ -332,8 +352,10 @@
 							rank === i + 1
 								? "bg-gray-900 text-white"
 								: "text-gray-600 hover:bg-gray-100",
-							review.correctParse === i + 1 &&
+							i > 0 &&
 								rank !== i + 1 &&
+								marked.size > 0 &&
+								same(ud(result), corrected) &&
 								"ring-2 ring-green-500",
 						]}
 						onclick={() => (rank = i + 1)}
@@ -347,17 +369,12 @@
 				{results.length === 1 ? "parse" : "parses"}{#if margin}, margin {margin}{/if}
 			</span>
 			{#if rank > 1}
-				<label class="ml-auto flex items-center gap-2">
-					<input
-						type="checkbox"
-						checked={review.correctParse === rank}
-						onchange={(e) =>
-							(review.correctParse = e.currentTarget.checked
-								? rank
-								: undefined)}
-					/>
-					This parse is right
-				</label>
+				<button
+					class="ml-auto rounded-md border border-gray-300 px-2 py-0.5 hover:border-gray-500"
+					onclick={useParse}
+				>
+					Use this parse
+				</button>
 			{/if}
 		{:else}
 			<span class="text-red-600">Doesn't parse ({outcome.reason})</span>

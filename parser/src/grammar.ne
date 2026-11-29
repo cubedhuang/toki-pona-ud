@@ -18,6 +18,13 @@ const lexer = new TokiPonaLexer();
 // "X ala X" token
 const question = { test: (token) => token.question === true };
 const intj = { test: (token) => token.value === "toki" && token.pause === true };
+
+// some of the stuff in poki Lapo is segmented with numbers beforehand:
+// "33 walo ni li jaki"
+// "⁵ jan Simon..."
+const itemNumber = {
+	test: (token) => token.type === "word_number" && /^\p{N}/u.test(token.value),
+};
 %}
 
 @lexer lexer
@@ -27,6 +34,7 @@ const intj = { test: (token) => token.value === "toki" && token.pause === true }
 # enclosing phrase's head instead.
 
 Main -> Utterance {% id %}
+Main -> ItemNumber Utterance {% makeNode("clause", 1) %}
 Main -> WordExclamation:+ {% makeOptionalList("emphasized", 0) %}
 
 Utterance -> Vocative {% id %}
@@ -44,6 +52,7 @@ Sentence -> WordSentenceStarter Sentence {% makeNode("clause", 1) %}
 Sentence -> Context Sentence {% makeNode("clause", 1) %}
 Sentence -> Clause<any> {% id %}
 Sentence -> JoinedClauses {% id %}
+Sentence -> PrepositionPhrase {% makeNode("preposition_fragment", 0) %}
 
 JoinedClauses -> FullSentence FullSentence {% afterPause(joinClauses) %}
 JoinedClauses -> JoinedClauses FullSentence {% afterPause(joinClauses) %}
@@ -198,7 +207,10 @@ WordQuestion -> %question {% makeWord("content") %}
 WordPreverb -> %word_preverb WordEmphasis:? {% makeWord("preverb") %}
 WordPreposition -> %word_preposition WordEmphasis:? {% makeWord("preposition") %}
 
+ItemNumber -> %itemNumber {% makeWord("sentence_starter") %}
+
 WordSentenceStarter -> "taso" WordEmphasis:? {% makeWord("sentence_starter") %}
+WordSentenceStarter -> "anu" WordEmphasis:? {% makeWord("sentence_starter") %}
 WordSentenceStarter -> "kin" WordEmphasis:? {% makeWord("sentence_starter") %}
 WordSentenceStarter -> "n" WordEmphasis:? {% makeWord("sentence_starter") %}
 WordSentenceStarter -> "a" {% makeWord("sentence_starter") %}

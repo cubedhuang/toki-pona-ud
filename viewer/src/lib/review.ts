@@ -9,8 +9,9 @@ export interface Review {
 	construction?: string;
 	verdict?: Verdict;
 	/**
-	 * When the top parse is wrong but a lower one is right, its rank (2 is the
-	 * second parse).
+	 * Before corrections could start from a lower parse: the rank of the parse
+	 * the review approved as it was (2 is the second). Now replaced by
+	 * corrections when the review is opened.
 	 */
 	correctParse?: number;
 	/** Corrections to the top parse, by token id. */
@@ -19,7 +20,7 @@ export interface Review {
 	reviewed?: string;
 	/**
 	 * The tree the verdict approves, as CoNLL-U: the top parse with the
-	 * corrections, or the parse at `correctParse`. Saved with each review so
+	 * corrections. Saved with each review so
 	 * that any parser version can be scored against it.
 	 */
 	tree?: string;
@@ -49,8 +50,21 @@ export function emptyReview(sent_id: string): Review {
  * Token notes are kept.
  */
 export function rebase(review: Review, top: UDToken[]): Review {
-	if (!review.tree || review.correctParse) return review;
+	if (!review.tree) return review;
 	const tree = parseBlock(review.tree).tokens;
+	if (top.length === 0 || tree.length !== top.length) return review;
+	return { ...correctionsTo(tree, top, review), correctParse: undefined };
+}
+
+/**
+ * The review with corrections that turn `top` into `tree`, keeping its token
+ * notes; unchanged if the two don't line up.
+ */
+export function correctionsTo(
+	tree: UDToken[],
+	top: UDToken[],
+	review: Review,
+): Review {
 	if (top.length === 0 || tree.length !== top.length) return review;
 	const tokens: Record<number, TokenCorrection> = {};
 	for (const t of top) {

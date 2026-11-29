@@ -39,6 +39,11 @@ interface Context {
 	slot: Slot;
 	/** Inside a clause with no subject, where `o` is imperative, not jussive. */
 	imperative: boolean;
+	/**
+	 * Inside a clause about a person: its subject is mi or sina (with or
+	 * without o), or it is an imperative, about the person spoken to.
+	 */
+	personal: boolean;
 }
 
 interface Info extends Context {
@@ -51,7 +56,12 @@ interface Info extends Context {
 	fragment?: boolean;
 	/** An adjective before la (pona la), which is an adverb, "fortunately". */
 	adverb?: boolean;
+	/** A head with a pi phrase of its own (kalama sin pi ante lili). */
+	possessed?: boolean;
 }
+
+// Words that head a pi phrase of degree rather than possession.
+const DEGREES = new Set(["mute", "lili"]);
 
 const PRONOUNS: Record<string, Record<string, string>> = {
 	mi: { Person: "1", PronType: "Prs" },
@@ -77,6 +87,7 @@ const HEAD_SLOTS: Partial<Record<PhraseLabel, Slot>> = {
 // Sentence starters other than these are discourse particles (n, a).
 const STARTERS: Record<string, { deprel: string; upos: string }> = {
 	taso: { deprel: "cc", upos: "CCONJ" },
+	anu: { deprel: "cc", upos: "CCONJ" },
 	kin: { deprel: "advmod", upos: "ADV" },
 };
 
@@ -105,6 +116,16 @@ export function toUD(
 		if (tree.label === "clause_imperative") {
 			context = { ...context, imperative: true };
 		}
+		if (
+			tree.label === "clause_imperative" ||
+			tree.label === "clause_unmarked_subject" ||
+			(tree.label === "clause_optative" &&
+				["mi", "sina"].includes(
+					headWord(tree.children[0]!).text.toLowerCase(),
+				))
+		) {
+			context = { ...context, personal: true };
+		}
 		const headSlot = HEAD_SLOTS[tree.label];
 		const head = walk(
 			tree.children[tree.head]!,
@@ -112,6 +133,24 @@ export function toUD(
 		);
 		// pona la: an adjective before la is an adverb, "fortunately".
 		if (adjectivalContext(tree)) info.get(head)!.adverb = true;
+
+		// pi phrases are much much likely to modify nouns,
+		// like "ni li **kalama** sin pi ante lili"
+		// and "tenpo pi **pakala** pi telo sijelo"
+		// But pi mute and pi lili group a degree, on verbs and adjectives too:
+		// mi lape pi mute ike, ona li toki pi lili taso.
+		if (
+			tree.label === "phrase" &&
+			tree.children.some(
+				(c, i) =>
+					i !== tree.head &&
+					c.type === "phrase" &&
+					c.label === "pi" &&
+					!DEGREES.has(headWord(c).text.toLowerCase()),
+			)
+		) {
+			info.get(head)!.possessed = true;
+		}
 
 		let firstObject: Word | undefined;
 		tree.children.forEach((child, i) => {
@@ -156,7 +195,11 @@ export function toUD(
 		return head;
 	}
 
-	const root = walk(tree, { slot: "nominal", imperative: false });
+	const root = walk(tree, {
+		slot: "nominal",
+		imperative: false,
+		personal: false,
+	});
 	// A sentence that is only a phrase (pona.), past any starters and la.
 	let top = tree;
 	while (top.type === "phrase" && top.label === "clause") {
@@ -181,11 +224,15 @@ export function toUD(
 			(word.role === "content" || word.role === "emphasis")
 		) {
 			const head = info.get(i.head!)!;
-			tag = modifierUpos(
-				word,
-				resolve(i.head!),
-				head.slot === "transitive" || head.slot === "intransitive",
-			);
+			tag =
+				word.role === "content" && i.possessed && canBeNoun(word)
+					? "NOUN"
+					: modifierUpos(
+							word,
+							resolve(i.head!),
+							head.slot === "transitive" ||
+								head.slot === "intransitive",
+						);
 			if (i.deprel === "mod") i.deprel = modifierRelation(tag);
 		} else {
 			tag = uposOf(word, i);
@@ -603,6 +650,11 @@ function nounPhraseBefore(
 	return nominal;
 }
 
+/** Whether the lexicon gives `word` a noun sense. */
+function canBeNoun(word: Word): boolean {
+	return !word.name && !!lexicon[word.text.toLowerCase()]?.includes("NOUN");
+}
+
 /** A word's UPOS from its first sense in the lexicon, out of context. */
 function lexicalUpos(word: string): string {
 	if (/^\p{N}/u.test(word)) return "NUM";
@@ -747,8 +799,9 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 				STARTERS[dependent.text.toLowerCase()]?.deprel ?? "discourse"
 			);
 	}
-	// Clauses joined by punctuation: coordinated after taso, otherwise side by
-	// side, as in a run-on sentence.
+
+	// Clauses joined by punctuation: coordinated after taso or anu, otherwise
+	// side by side, as in a run-on sentence.
 	if (parent.label === "& clauses") {
 		// Past a vocative: soweli Mansamu o, taso sina wile toki.
 		let clause = child;
@@ -757,7 +810,7 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 		}
 		const [first] = words(clause);
 		return first?.role === "sentence_starter" &&
-			first.text.toLowerCase() === "taso"
+			STARTERS[first.text.toLowerCase()]?.deprel === "cc"
 			? "conj"
 			: "parataxis";
 	}
@@ -821,6 +874,8 @@ function uposOf(word: Word, info: Info): string {
 		case "deontic_marker":
 			return "AUX";
 		case "sentence_starter":
+			// An item number, as list numbers are in UD English.
+			if (/^\p{N}/u.test(text)) return "NUM";
 			return STARTERS[text]?.upos ?? "INTJ";
 	}
 	if (word.quoted) return "NOUN";
@@ -835,6 +890,18 @@ function uposOf(word: Word, info: Info): string {
 		// although Linku lists "arriving, coming" first.
 		if (text === "kama") return "VERB";
 		const classes = lexicon[text] ?? [];
+		// With a pi phrase, a predicate is a noun phrase, but a preverb's
+		// complement stays a verb (mi wile ala toki pi kalama suli), and so
+		// does the predicate of a person, who isn't a "feeling of fun": sina
+		// pilin pi musi mute, o pilin pi suno seli.
+		if (
+			info.possessed &&
+			info.deprel !== "xcomp" &&
+			!info.personal &&
+			classes.includes("NOUN")
+		) {
+			return "NOUN";
+		}
 		for (const c of classes) {
 			if (c === "VERB" || c === "PRE-VERB") return "VERB";
 			if (c === "ADJECTIVE") return "ADJ";
@@ -942,9 +1009,50 @@ function featsOf(word: Word, upos: string, info: Info): Record<string, string> {
 	if ((text === "ale" || text === "ali") && upos === "DET") {
 		return { PronType: "Tot" };
 	}
-	if (upos === "PRON" || upos === "DET") return { ...PRONOUNS[text] };
+	if (upos === "PRON") return { ...(PRONOUNS[text] ?? { PronType: "Prs" }) };
+	if (upos === "DET") return { ...PRONOUNS[text] };
 	if (upos === "NUM") {
 		return { NumType: info.ordinal ? "Ord" : "Card" };
+	}
+	return {};
+}
+
+/**
+ * The features of `token` in `tokens` as toUD gives them, for a token whose
+ * UPOS or head was corrected by hand.
+ */
+export function featuresFor(
+	token: UDToken,
+	tokens: readonly UDToken[],
+): Record<string, string> {
+	const text = token.lemma.toLowerCase();
+	switch (token.upos) {
+		case "AUX":
+			return text === "li"
+				? { Mood: "Ind" }
+				: { Mood: token.feats.Mood ?? "Opt" };
+		case "X":
+			return token.feats.Foreign ? { Foreign: "Yes" } : {};
+		case "NUM": {
+			// Ordinal under nanpa, past the other words of the numeral.
+			let at: UDToken | undefined = token;
+			while (at && ["compound", "flat"].includes(at.deprel)) {
+				at = tokens[at.head - 1];
+			}
+			const ordinal =
+				at?.deprel === "nummod" &&
+				tokens[at.head - 1]?.lemma.toLowerCase() === "nanpa";
+			return { NumType: ordinal ? "Ord" : "Card" };
+		}
+	}
+	if (text === "ala") {
+		return token.upos === "DET" ? { PronType: "Neg" } : { Polarity: "Neg" };
+	}
+	if ((text === "ale" || text === "ali") && token.upos === "DET") {
+		return { PronType: "Tot" };
+	}
+	if (token.upos === "PRON" || token.upos === "DET") {
+		return { ...PRONOUNS[text] };
 	}
 	return {};
 }
@@ -992,11 +1100,15 @@ const PAIRS: Record<string, string> = {
 	"[": "]",
 	"{": "}",
 	"“": "”",
+	"‘": "’",
+	"„": "“",
+	"‚": "‘",
 	"«": "»",
 	"‹": "›",
 	"「": "」",
 	"『": "』",
 	'"': '"',
+	"'": "'",
 };
 
 /**

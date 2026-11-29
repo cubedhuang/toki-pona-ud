@@ -45,7 +45,7 @@ export const lexicon: Record<string, readonly WordClass[]> = {
 	kalama: ["VERB", "NOUN"],
 	kama: ["ADJECTIVE", "VERB", "PRE-VERB"],
 	kasi: ["NOUN"],
-	ken: ["PRE-VERB", "NOUN", "ADJECTIVE", "VERB"],
+	ken: ["ADJECTIVE", "PRE-VERB", "NOUN", "VERB"], // ADJECTIVE > PRE-VERB
 	kepeken: ["PREPOSITION"],
 	kijetesantakalu: ["NOUN"],
 	kili: ["NOUN"],

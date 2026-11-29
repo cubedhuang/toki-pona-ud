@@ -22,6 +22,7 @@ export const phraseLabels = [
 	"e",
 	"& objects",
 	"preposition_phrase",
+	"preposition_fragment",
 	"negated_preposition",
 	"& prepositions",
 	"option",
@@ -51,7 +52,7 @@ export const wordRoles = [
 	"indicative_marker", // li
 	"deontic_marker", // o
 	"vocative_marker", // o
-	"sentence_starter", // taso, kin, n, a
+	"sentence_starter", // taso, anu, kin, n, a, and item numbers
 ] as const;
 
 export type WordRole = (typeof wordRoles)[number];
