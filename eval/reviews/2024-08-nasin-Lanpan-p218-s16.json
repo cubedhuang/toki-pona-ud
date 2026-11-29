@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p218-s16",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p218-s16\n# text = mi jan pi wile nimi ala.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\twile\twile\tADJ\t_\t_\t2\tamod\t_\t_\n5\tnimi\tnimi\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t4\tadvmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:15:31.855Z"
+}

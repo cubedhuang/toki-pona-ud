@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-mi-en-waso-kaka-p240-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-mi-en-waso-kaka-p240-s3\n# text = pilin pi jan Ensi la supa laso ni li ken supa pona.\n1\tpilin\tpilin\tNOUN\t_\t_\t10\tobl\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tjan\tjan\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tEnsi\tEnsi\tPROPN\t_\t_\t3\tcompound\t_\t_\n5\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n6\tsupa\tsupa\tNOUN\t_\t_\t10\tnsubj\t_\t_\n7\tlaso\tlaso\tADJ\t_\t_\t6\tamod\t_\t_\n8\tni\tni\tDET\t_\tPronType=Dem\t6\tdet\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n11\tsupa\tsupa\tNOUN\t_\t_\t10\txcomp\t_\t_\n12\tpona\tpona\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:03:13.998Z"
+}

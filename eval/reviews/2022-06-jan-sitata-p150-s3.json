@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p150-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p150-s3\n# text = lon la mi kin li wile sama pona ni ·\n1\tlon\tlon\tADV\t_\t_\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnsubj\t_\t_\n4\tkin\tkin\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n7\tsama\tsama\tADP\t_\t_\t8\tcase\t_\t_\n8\tpona\tpona\tNOUN\t_\t_\t6\txcomp\t_\t_\n9\tni\tni\tDET\t_\tPronType=Dem\t8\tdet\t_\t_\n10\t·\t·\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:06:24.472Z"
+}

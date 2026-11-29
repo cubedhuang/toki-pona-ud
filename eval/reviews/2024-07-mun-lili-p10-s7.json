@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-07-mun-lili-p10-s7",
+	"tokens": {
+		"1": {
+			"upos": "ADV"
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-29T01:53:45.984Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-07-mun-lili-p10-s7\n# text = ken la ona li suli sama nena suli a!\n1\tken\tken\tADV\t_\t_\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\t_\n6\tsama\tsama\tADP\t_\t_\t7\tcase\t_\t_\n7\tnena\tnena\tNOUN\t_\t_\t5\tobl\t_\t_\n8\tsuli\tsuli\tADJ\t_\t_\t7\tamod\t_\t_\n9\ta\ta\tPART\t_\t_\t5\tdiscourse\t_\tSpaceAfter=No\n10\t!\t!\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p801-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p801-s3\n# text = sina kama weka tan pakala ale, tan ma ike, tan lawa ike.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\tweka\tweka\tADJ\t_\t_\t2\txcomp\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tpakala\tpakala\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tale\tale\tDET\t_\tPronType=Tot\t5\tdet\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n8\ttan\ttan\tADP\t_\t_\t9\tcase\t_\t_\n9\tma\tma\tNOUN\t_\t_\t3\tobl\t_\t_\n10\tike\tike\tADJ\t_\t_\t9\tamod\t_\tSpaceAfter=No\n11\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n12\ttan\ttan\tADP\t_\t_\t13\tcase\t_\t_\n13\tlawa\tlawa\tNOUN\t_\t_\t3\tobl\t_\t_\n14\tike\tike\tADJ\t_\t_\t13\tamod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:05:46.132Z"
+}

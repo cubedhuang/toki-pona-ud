@@ -2,7 +2,7 @@
  * Score versions of the parser against the development gold items or against
  * the reviewed uniform sample.
  *
- * Usage: node eval/score.ts [--on dev|sample] [--parser DIST_INDEX]...
+ * Usage: node eval/score.ts [--on dev|sample] [--round N] [--parser DIST_INDEX]...
  *        [--verbose]
  *
  * Parses each sentence from its corpus tokens with the parser at DIST_INDEX
@@ -17,12 +17,14 @@
  * implements, not how accurate it is.
  *
  * --on sample scores against the trees approved in the reviews of the uniform
- * sample (eval/sample.json, `random`), with 95% intervals from resampling
+ * sample (eval/sample.json, `rounds`), with 95% intervals from resampling
  * whole sentences. Sentences reviewed as "should parse" have no tree, so they
  * only count towards how many sentences each version parses; "ill-formed"
  * ones are left out. Given two parsers, it also prints the difference between
  * them, second minus first, with its interval: the two are scored on the same
  * sentences, so the difference is narrower than either score's interval.
+ * It scores every round together, or only round N with --round N. A round is
+ * held out only from the parser as it was when the round was drawn.
  *
  * To score an older version, build it in a worktree and point --parser there:
  *
@@ -62,6 +64,7 @@ const { values } = parseArgs({
 		on: { type: "string", default: "dev" },
 		parser: { type: "string", multiple: true },
 		verbose: { type: "boolean", default: false },
+		round: { type: "string" },
 	},
 });
 if (values.on !== "dev" && values.on !== "sample") {
@@ -132,11 +135,22 @@ if (values.on === "dev") {
 	for (const [id, block] of readCoNLLU(GOLD)) gold.set(id, rows(block));
 	console.log(`${gold.size} development gold items\n`);
 } else {
-	const drawn = loadSample()?.random;
-	if (!drawn) {
+	const rounds = loadSample()?.rounds ?? [];
+	if (rounds.length === 0) {
 		console.error("No uniform sample; draw one with eval/sample.ts.");
 		process.exit(1);
 	}
+	const which = values.round === undefined ? undefined : Number(values.round);
+	if (which !== undefined && !rounds[which - 1]) {
+		console.error(`--round is 1 to ${rounds.length}`);
+		process.exit(1);
+	}
+	const drawn = which ? rounds[which - 1]!.ids : rounds.flatMap((r) => r.ids);
+	console.log(
+		which || rounds.length === 1
+			? `Round ${which ?? 1}`
+			: `Rounds 1 to ${rounds.length}`,
+	);
 	const counts = { unreviewed: 0, illFormed: 0, noTree: [] as string[] };
 	const problems: string[] = [];
 	for (const id of drawn) {

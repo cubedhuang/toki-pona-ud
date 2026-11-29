@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-toki-ma-p3-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-toki-ma-p3-s9\n# text = mi mute li ante mute e ona.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tante\tante\tVERB\t_\t_\t0\troot\t_\t_\n5\tmute\tmute\tADV\t_\t_\t4\tadvmod\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tobj\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:50:32.734Z"
+}

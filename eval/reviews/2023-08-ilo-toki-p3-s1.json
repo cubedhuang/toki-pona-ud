@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-ilo-toki-p3-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-ilo-toki-p3-s1\n# text = jan li ken toki kepeken ona.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t3\txcomp\t_\t_\n5\tkepeken\tkepeken\tADP\t_\t_\t6\tcase\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tobl\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:12:47.859Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-11-nasin-pona-lipu-p3-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-11-nasin-pona-lipu-p3-s3\n# text = ona li pana e toki la, jan pali li lawa ala e toki ona.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpana\tpana\tVERB\t_\t_\t11\tadvcl\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\ttoki\ttoki\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t11\tnsubj\t_\t_\n9\tpali\tpali\tNOUN\t_\t_\t8\tnmod\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tlawa\tlawa\tVERB\t_\t_\t0\troot\t_\t_\n12\tala\tala\tADV\t_\tPolarity=Neg\t11\tadvmod\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\ttoki\ttoki\tNOUN\t_\t_\t11\tobj\t_\t_\n15\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t14\tnmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:04:57.064Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-01-jan-li-open-len-e-ona-tan-seme-p1-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-01-jan-li-open-len-e-ona-tan-seme-p1-s6\n# text = linja mute en len li seli e jan.\n1\tlinja\tlinja\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\ten\ten\tCCONJ\t_\t_\t4\tcc\t_\t_\n4\tlen\tlen\tNOUN\t_\t_\t1\tconj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tseli\tseli\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tobj\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:36:28.160Z"
+}

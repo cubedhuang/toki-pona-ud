@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-02-tawa-sewi-tawa-anpa-p5-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-02-tawa-sewi-tawa-anpa-p5-s5\n# text = lon sina la, lon sina la pilin mi kin li kama toki sike:\n1\tlon\tlon\tADP\t_\t_\t2\tcase\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t12\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t12\tobl\t_\t_\n7\tla\tla\tADP\t_\t_\t6\tcase\t_\t_\n8\tpilin\tpilin\tNOUN\t_\t_\t12\tnsubj\t_\t_\n9\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t8\tnmod\t_\t_\n10\tkin\tkin\tADV\t_\t_\t8\tadvmod\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n13\ttoki\ttoki\tVERB\t_\t_\t12\txcomp\t_\t_\n14\tsike\tsike\tADV\t_\t_\t13\tadvmod\t_\tSpaceAfter=No\n15\t:\t:\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:16:59.903Z"
+}

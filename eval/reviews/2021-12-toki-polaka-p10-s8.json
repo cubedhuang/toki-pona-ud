@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-12-toki-polaka-p10-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-12-toki-polaka-p10-s8\n# text = sina tawa kepeken noka sina la, sina ilo e noka.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\ttawa\ttawa\tVERB\t_\t_\t9\tadvcl\t_\t_\n3\tkepeken\tkepeken\tADP\t_\t_\t4\tcase\t_\t_\n4\tnoka\tnoka\tNOUN\t_\t_\t2\tobl\t_\t_\n5\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnmod\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t9\tnsubj\t_\t_\n9\tilo\tilo\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tnoka\tnoka\tNOUN\t_\t_\t9\tobj\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:44:20.839Z"
+}

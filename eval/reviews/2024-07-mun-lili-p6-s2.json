@@ -1,0 +1,26 @@
+{
+	"sent_id": "2024-07-mun-lili-p6-s2",
+	"tokens": {
+		"12": {
+			"head": 16
+		},
+		"13": {
+			"head": 16,
+			"deprel": "nmod"
+		},
+		"15": {
+			"head": 13
+		},
+		"16": {
+			"head": 9,
+			"deprel": "appos"
+		},
+		"17": {
+			"head": 16
+		}
+	},
+	"note": "I wasn't 100% sure how to correct this one with the label",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-07-mun-lili-p6-s2\n# text = jan Sa (Zach) li pali e kulupu alasa mun (toki Tosi: Himmelspolizey).\n1\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tSa\tSa\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\t(\t(\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n4\tZach\tZach\tPROPN\t_\tForeign=Yes\t1\tappos\t_\tSpaceAfter=No\n5\t)\t)\tPUNCT\t_\t_\t4\tpunct\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tkulupu\tkulupu\tNOUN\t_\t_\t7\tobj\t_\t_\n10\talasa\talasa\tADJ\t_\t_\t9\tamod\t_\t_\n11\tmun\tmun\tNOUN\t_\t_\t9\tnmod\t_\t_\n12\t(\t(\tPUNCT\t_\t_\t16\tpunct\t_\tSpaceAfter=No\n13\ttoki\ttoki\tNOUN\t_\t_\t16\tnmod\t_\t_\n14\tTosi\tTosi\tPROPN\t_\t_\t13\tcompound\t_\tSpaceAfter=No\n15\t:\t:\tPUNCT\t_\t_\t13\tpunct\t_\t_\n16\tHimmelspolizey\tHimmelspolizey\tPROPN\t_\t_\t9\tappos\t_\tSpaceAfter=No\n17\t)\t)\tPUNCT\t_\t_\t16\tpunct\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:02:43.660Z"
+}

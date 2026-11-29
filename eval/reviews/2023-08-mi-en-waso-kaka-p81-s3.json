@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-mi-en-waso-kaka-p81-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-mi-en-waso-kaka-p81-s3\n# text = toki ona la monsuta li suli, li lukin e ona kepeken lukin jelo.”\n1\ttoki\ttoki\tNOUN\t_\t_\t6\tobl\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tmonsuta\tmonsuta\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tlukin\tlukin\tVERB\t_\t_\t6\tconj\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tobj\t_\t_\n12\tkepeken\tkepeken\tADP\t_\t_\t13\tcase\t_\t_\n13\tlukin\tlukin\tNOUN\t_\t_\t9\tobl\t_\t_\n14\tjelo\tjelo\tADJ\t_\t_\t13\tamod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\tSpaceAfter=No\n16\t”\t”\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:58:04.455Z"
+}

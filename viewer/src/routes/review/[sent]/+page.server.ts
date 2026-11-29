@@ -8,6 +8,7 @@ import {
 	inSample,
 	readReview,
 	sample,
+	uniformIds,
 } from "#lib/server/evaluation.ts";
 
 export function load({ params, url }) {
@@ -21,7 +22,7 @@ export function load({ params, url }) {
 	const context = from && construction(from) ? from : undefined;
 	// Step through the sample it was opened from, if this is in it.
 	const list = random
-		? sample()?.random
+		? uniformIds(sample())
 		: context
 			? sample()?.picks[context]
 			: undefined;

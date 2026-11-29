@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-12-sona-pi-tawa-suno-p1-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-12-sona-pi-tawa-suno-p1-s1\n# text = suno li tawa kepeken tenpo sama lon ma ale.\n1\tsuno\tsuno\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\ttenpo\ttenpo\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tsama\tsama\tADJ\t_\t_\t5\tamod\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tma\tma\tNOUN\t_\t_\t3\tobl\t_\t_\n9\tale\tale\tDET\t_\tPronType=Tot\t8\tdet\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:04:49.667Z"
+}

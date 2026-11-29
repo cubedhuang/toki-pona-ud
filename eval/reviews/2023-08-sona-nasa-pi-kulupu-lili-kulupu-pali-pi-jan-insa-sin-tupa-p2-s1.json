@@ -1,0 +1,12 @@
+{
+	"sent_id": "2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p2-s1",
+	"tokens": {
+		"9": {
+			"upos": "ADV"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p2-s1\n# text = sina lon linluwi lon tenpo suli la, ken la, sina lukin e kulupu nasa.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnsubj\t_\t_\n2\tlon\tlon\tADP\t_\t_\t3\tcase\t_\t_\n3\tlinluwi\tlinluwi\tNOUN\t_\t_\t13\tadvcl\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\ttenpo\ttenpo\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tsuli\tsuli\tADJ\t_\t_\t5\tamod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n9\tken\tken\tADV\t_\t_\t13\tobl\t_\t_\n10\tla\tla\tADP\t_\t_\t9\tcase\t_\tSpaceAfter=No\n11\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t13\tnsubj\t_\t_\n13\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n14\te\te\tADP\t_\t_\t15\tcase\t_\t_\n15\tkulupu\tkulupu\tNOUN\t_\t_\t13\tobj\t_\t_\n16\tnasa\tnasa\tADJ\t_\t_\t15\tamod\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:53:39.544Z"
+}

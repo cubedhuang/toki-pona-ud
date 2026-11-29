@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-02-o-kama-kala-a-p8-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-02-o-kama-kala-a-p8-s1\n# text = len sina li pimeja la jan ante li ken ala lukin e sina.\n1\tlen\tlen\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpimeja\tpimeja\tADJ\t_\t_\t9\tadvcl\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tante\tante\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n10\tala\tala\tADV\t_\tPolarity=Neg\t9\tadvmod\t_\t_\n11\tlukin\tlukin\tVERB\t_\t_\t9\txcomp\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t11\tobj\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:00:46.031Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p136-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p136-s3\n# text = lukin ona li jo e pilin pi pona mute e pilin awen pi ante ala ·\n1\tlukin\tlukin\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tpilin\tpilin\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n9\tmute\tmute\tADV\t_\t_\t8\tadvmod\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tpilin\tpilin\tNOUN\t_\t_\t6\tconj\t_\t_\n12\tawen\tawen\tADJ\t_\t_\t11\tamod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tante\tante\tADJ\t_\t_\t11\tamod\t_\t_\n15\tala\tala\tADV\t_\tPolarity=Neg\t14\tadvmod\t_\t_\n16\t·\t·\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:12:18.932Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p1422-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p1422-s7\n# text = o open!\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\topen\topen\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n3\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:05:00.010Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-kasi-utala-pi-ma-Tokono-p13-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-kasi-utala-pi-ma-Tokono-p13-s1\n# text = “sina wile ala wile e ijo ante?”\n1\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnsubj\t_\t_\n3\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n5\twile\twile\tVERB\t_\t_\t3\tconj\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tijo\tijo\tNOUN\t_\t_\t3\tobj\t_\t_\n8\tante\tante\tADJ\t_\t_\t7\tamod\t_\tSpaceAfter=No\n9\t?\t?\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n10\t”\t”\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:13:48.878Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-kasi-li-toki-p14-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-kasi-li-toki-p14-s3\n# text = mi toki tawa jan pi lon ala ·\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t2\tobl\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tlon\tlon\tADJ\t_\t_\t4\tamod\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\t_\n8\t·\t·\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:36:15.913Z"
+}

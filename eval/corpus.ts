@@ -93,17 +93,35 @@ export function distinctTexts(
 	});
 }
 
+/** A uniform random draw from the corpus, for per-token accuracy. */
+export interface Round {
+	seed: number;
+	created: string;
+	/** sent_ids, leaving out the gold items and every earlier round. */
+	ids: string[];
+}
+
 export interface Sample {
 	seed: number;
 	per: number;
 	created: string;
 	/** sent_ids by construction. */
 	picks: Record<string, string[]>;
-	/** sent_ids drawn uniformly from the corpus, for per-token accuracy. */
-	random?: string[];
+	/** Uniform draws, in the order drawn. */
+	rounds: Round[];
 }
 
 export function loadSample(): Sample | undefined {
 	if (!fs.existsSync(SAMPLE)) return undefined;
-	return JSON.parse(fs.readFileSync(SAMPLE, "utf8")) as Sample;
+	const { random, ...sample } = JSON.parse(fs.readFileSync(SAMPLE, "utf8"));
+	// The first sample had one uniform draw, as `random`.
+	sample.rounds ??= random
+		? [{ seed: sample.seed, created: sample.created, ids: random }]
+		: [];
+	return sample as Sample;
+}
+
+/** The sent_ids of every round of the uniform sample. */
+export function uniformIds(sample: Sample | undefined): string[] {
+	return sample?.rounds.flatMap((r) => r.ids) ?? [];
 }

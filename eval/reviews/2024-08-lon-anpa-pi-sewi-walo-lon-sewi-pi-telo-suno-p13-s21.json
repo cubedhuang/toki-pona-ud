@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p13-s21",
+	"tokens": {},
+	"note": "I would consider this a \"beginner\" toki pona mistake of calquing \"go see.\" But I think the parse is an acceptable way of looking at it and how an experienced speaker would interpret it",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p13-s21\n# text = mi wile tawa lukin.]\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tlukin\tlukin\tNOUN\t_\t_\t2\txcomp\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n6\t]\t]\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:31:40.103Z"
+}

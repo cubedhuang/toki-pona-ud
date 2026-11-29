@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p16-s431",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p16-s431\n# text = sina wile e suwi taso e kule suwi taso.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tsuwi\tsuwi\tNOUN\t_\t_\t2\tobj\t_\t_\n5\ttaso\ttaso\tADJ\t_\t_\t4\tamod\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tkule\tkule\tNOUN\t_\t_\t4\tconj\t_\t_\n8\tsuwi\tsuwi\tADJ\t_\t_\t7\tamod\t_\t_\n9\ttaso\ttaso\tADJ\t_\t_\t7\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:14:04.283Z"
+}

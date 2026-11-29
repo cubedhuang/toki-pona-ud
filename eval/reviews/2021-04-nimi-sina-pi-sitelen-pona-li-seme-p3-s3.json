@@ -1,0 +1,16 @@
+{
+	"sent_id": "2021-04-nimi-sina-pi-sitelen-pona-li-seme-p3-s3",
+	"tokens": {
+		"3": {
+			"deprel": "flat",
+			"upos": "NOUN"
+		},
+		"4": {
+			"deprel": "flat"
+		}
+	},
+	"note": "This is talking about sitelen pona names; there is no structure to 'telo ala moku' so I used flat with NOUN. Not 100% about NOUNing everything. Verify this",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-nimi-sina-pi-sitelen-pona-li-seme-p3-s3\n# text = “telo ala moku” li ken ni:\n1\t“\t“\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n2\ttelo\ttelo\tNOUN\t_\t_\t7\tnsubj\t_\t_\n3\tala\tala\tNOUN\t_\tPronType=Neg\t2\tflat\t_\t_\n4\tmoku\tmoku\tNOUN\t_\t_\t2\tflat\t_\tSpaceAfter=No\n5\t”\t”\tPUNCT\t_\t_\t2\tpunct\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n8\tni\tni\tPRON\t_\tPronType=Dem\t7\txcomp\t_\tSpaceAfter=No\n9\t:\t:\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:53:15.876Z"
+}

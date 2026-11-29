@@ -1,0 +1,22 @@
+{
+	"sent_id": "2022-06-jan-sitata-p133-s1",
+	"tokens": {
+		"9": {
+			"head": 8,
+			"deprel": "xcomp",
+			"upos": "VERB"
+		},
+		"10": {
+			"head": 9,
+			"deprel": "advmod",
+			"upos": "ADV"
+		},
+		"12": {
+			"head": 9
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-06-jan-sitata-p133-s1\n# text = tenpo suli la jan tu ni li awen tawa noka lon ma kasi ·\n1\ttenpo\ttenpo\tNOUN\t_\t_\t8\tobl\t_\t_\n2\tsuli\tsuli\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n5\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n6\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n9\ttawa\ttawa\tVERB\t_\t_\t8\txcomp\t_\t_\n10\tnoka\tnoka\tADV\t_\t_\t9\tadvmod\t_\t_\n11\tlon\tlon\tADP\t_\t_\t12\tcase\t_\t_\n12\tma\tma\tNOUN\t_\t_\t9\tobl\t_\t_\n13\tkasi\tkasi\tNOUN\t_\t_\t12\tnmod\t_\t_\n14\t·\t·\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:56:56.440Z"
+}

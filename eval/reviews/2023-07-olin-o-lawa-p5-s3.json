@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-olin-o-lawa-p5-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-olin-o-lawa-p5-s3\n# text = o pilin pona !\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n3\tpona\tpona\tADV\t_\t_\t2\tadvmod\t_\t_\n4\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:04:29.541Z"
+}

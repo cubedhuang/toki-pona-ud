@@ -1,0 +1,12 @@
+{
+	"sent_id": "2021-11-o-toki-e-ijo-pi-toki-pona-ala-p347-s1",
+	"tokens": {
+		"1": {
+			"upos": "ADV"
+		}
+	},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-11-o-toki-e-ijo-pi-toki-pona-ala-p347-s1\n# text = ken la mi mute o pini anu seme?\n1\tken\tken\tADV\t_\t_\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnsubj\t_\t_\n4\tmute\tmute\tADJ\t_\t_\t3\tamod\t_\t_\n5\to\to\tAUX\t_\tMood=Opt\t6\taux\t_\t_\n6\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n7\tanu\tanu\tCCONJ\t_\t_\t8\tcc\t_\t_\n8\tseme\tseme\tPRON\t_\tPronType=Int\t6\tconj\t_\tSpaceAfter=No\n9\t?\t?\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:12:30.367Z"
+}

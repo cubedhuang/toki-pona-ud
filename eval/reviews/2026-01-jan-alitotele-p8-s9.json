@@ -1,0 +1,36 @@
+{
+	"sent_id": "2026-01-jan-alitotele-p8-s9",
+	"tokens": {
+		"4": {
+			"head": 11
+		},
+		"9": {
+			"head": 11
+		},
+		"10": {
+			"head": 11
+		},
+		"11": {
+			"head": 0,
+			"deprel": "root",
+			"upos": "VERB"
+		},
+		"12": {
+			"deprel": "advmod",
+			"upos": "ADV",
+			"head": 11
+		},
+		"14": {
+			"head": 11,
+			"upos": "ADV",
+			"deprel": "advmod"
+		},
+		"16": {
+			"head": 11
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-29T01:39:48.017Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-01-jan-alitotele-p8-s9\n# text = sike mun li alasa sama sewi la, ona li tawa sike pi pini ala.\n1\tsike\tsike\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmun\tmun\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\talasa\talasa\tVERB\t_\t_\t11\tadvcl\t_\t_\n5\tsama\tsama\tADP\t_\t_\t6\tcase\t_\t_\n6\tsewi\tsewi\tNOUN\t_\t_\t4\txcomp\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t11\tnsubj\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\t_\n12\tsike\tsike\tADV\t_\t_\t11\tadvmod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tpini\tpini\tADV\t_\t_\t11\tadvmod\t_\t_\n15\tala\tala\tADV\t_\tPolarity=Neg\t14\tadvmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n"
+}

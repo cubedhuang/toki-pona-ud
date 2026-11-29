@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p401-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p401-s1\n# text = \"toki a!\n1\t\"\t\"\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n2\ttoki\ttoki\tINTJ\t_\t_\t0\troot\t_\t_\n3\ta\ta\tPART\t_\t_\t2\tdiscourse\t_\tSpaceAfter=No\n4\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:13:43.694Z"
+}

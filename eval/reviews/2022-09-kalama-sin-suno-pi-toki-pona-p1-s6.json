@@ -1,0 +1,20 @@
+{
+	"sent_id": "2022-09-kalama-sin-suno-pi-toki-pona-p1-s6",
+	"tokens": {
+		"8": {
+			"upos": "NOUN"
+		},
+		"9": {
+			"upos": "ADJ",
+			"deprel": "amod"
+		},
+		"11": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p1-s6\n# text = taso tenpo ni la, ni li kalama sin pi ante lili tan ni:\n1\ttaso\ttaso\tCCONJ\t_\t_\t8\tcc\t_\t_\n2\ttenpo\ttenpo\tNOUN\t_\t_\t8\tobl\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t2\tdet\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n6\tni\tni\tPRON\t_\tPronType=Dem\t8\tnsubj\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tkalama\tkalama\tNOUN\t_\t_\t0\troot\t_\t_\n9\tsin\tsin\tADJ\t_\t_\t8\tamod\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\tante\tante\tADJ\t_\t_\t8\tamod\t_\t_\n12\tlili\tlili\tADV\t_\t_\t11\tadvmod\t_\t_\n13\ttan\ttan\tADP\t_\t_\t14\tcase\t_\t_\n14\tni\tni\tPRON\t_\tPronType=Dem\t8\tobl\t_\tSpaceAfter=No\n15\t:\t:\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:39:29.487Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-ma-li-supa-p85-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-ma-li-supa-p85-s2\n# text = tenpo suno wan la ona li sike wan.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t7\tobl\t_\t_\n2\tsuno\tsuno\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\twan\twan\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n5\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t7\tnsubj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tsike\tsike\tNOUN\t_\t_\t0\troot\t_\t_\n8\twan\twan\tNUM\t_\tNumType=Card\t7\tnummod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:36:31.418Z"
+}

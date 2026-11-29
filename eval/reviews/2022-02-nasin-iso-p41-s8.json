@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-nasin-iso-p41-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-nasin-iso-p41-s8\n# text = ona o lon tenpo suli.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n3\tlon\tlon\tADP\t_\t_\t4\tcase\t_\t_\n4\ttenpo\ttenpo\tNOUN\t_\t_\t0\troot\t_\t_\n5\tsuli\tsuli\tADJ\t_\t_\t4\tamod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:03:23.930Z"
+}

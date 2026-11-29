@@ -1,0 +1,28 @@
+{
+	"sent_id": "2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p70-s6",
+	"tokens": {
+		"2": {
+			"head": 3,
+			"deprel": "case",
+			"upos": "ADP"
+		},
+		"4": {
+			"head": 3
+		},
+		"5": {
+			"head": 3
+		},
+		"6": {
+			"head": 7,
+			"deprel": "case",
+			"upos": "ADP"
+		},
+		"9": {
+			"head": 7
+		}
+	},
+	"note": "I would consider it fringe/somewhat \"unacceptable\" toki pona to have prepositional phrases modify the subject. But it is sometimes done.",
+	"reviewed": "2026-11-29T01:39:41.246Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p70-s6\n# text = kon tan kasi palisa suli lon poka pi telo Eneli li suwi pilin mute.\n1\tkon\tkon\tNOUN\t_\t_\t12\tnsubj\t_\t_\n2\ttan\ttan\tADP\t_\t_\t3\tcase\t_\t_\n3\tkasi\tkasi\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tpalisa\tpalisa\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tsuli\tsuli\tADJ\t_\t_\t3\tamod\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\tpoka\tpoka\tNOUN\t_\t_\t1\tnmod\t_\t_\n8\tpi\tpi\tPART\t_\t_\t9\tmark\t_\t_\n9\ttelo\ttelo\tNOUN\t_\t_\t7\tnmod\t_\t_\n10\tEneli\tEneli\tPROPN\t_\t_\t9\tcompound\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\tsuwi\tsuwi\tADJ\t_\t_\t0\troot\t_\t_\n13\tpilin\tpilin\tADV\t_\t_\t12\tadvmod\t_\t_\n14\tmute\tmute\tADV\t_\t_\t12\tadvmod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n"
+}

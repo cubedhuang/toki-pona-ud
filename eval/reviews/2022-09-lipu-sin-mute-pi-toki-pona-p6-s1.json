@@ -1,0 +1,26 @@
+{
+	"sent_id": "2022-09-lipu-sin-mute-pi-toki-pona-p6-s1",
+	"tokens": {
+		"3": {
+			"upos": "VERB"
+		},
+		"11": {
+			"head": 14
+		},
+		"12": {
+			"head": 14,
+			"deprel": "nsubj"
+		},
+		"14": {
+			"deprel": "appos",
+			"head": 10
+		},
+		"17": {
+			"head": 14
+		}
+	},
+	"note": "I'm not 100% sure if appos is right here.",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-09-lipu-sin-mute-pi-toki-pona-p6-s1\n# text = sina wile musi la o lukin e lipu pi nimi “ilo li wile e soweli”.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t6\tadvcl\t_\t_\n3\tmusi\tmusi\tVERB\t_\t_\t2\txcomp\t_\t_\n4\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n5\to\to\tAUX\t_\tMood=Imp\t6\taux\t_\t_\n6\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tlipu\tlipu\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tnimi\tnimi\tNOUN\t_\t_\t8\tnmod\t_\t_\n11\t“\t“\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n12\tilo\tilo\tNOUN\t_\t_\t14\tnsubj\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t14\taux\t_\t_\n14\twile\twile\tVERB\t_\t_\t10\tappos\t_\t_\n15\te\te\tADP\t_\t_\t16\tcase\t_\t_\n16\tsoweli\tsoweli\tNOUN\t_\t_\t14\tobj\t_\tSpaceAfter=No\n17\t”\t”\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:50:08.962Z"
+}

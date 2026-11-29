@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-06-tenpo-lon-ma-ante-p7-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-06-tenpo-lon-ma-ante-p7-s1\n# text = pilin la, tenpo li linja ala.\n1\tpilin\tpilin\tNOUN\t_\t_\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\ttenpo\ttenpo\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tlinja\tlinja\tNOUN\t_\t_\t0\troot\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:54:38.005Z"
+}

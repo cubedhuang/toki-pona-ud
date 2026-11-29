@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-o-moku-pona-p13-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-o-moku-pona-p13-s8\n# text = \"lupa kiwen la mani li ken ala weka tan tomo anpa.\"\n1\t\"\t\"\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n2\tlupa\tlupa\tNOUN\t_\t_\t7\tobl\t_\t_\n3\tkiwen\tkiwen\tNOUN\t_\t_\t2\tnmod\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n5\tmani\tmani\tNOUN\t_\t_\t7\tnsubj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n8\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\t_\n9\tweka\tweka\tADJ\t_\t_\t7\txcomp\t_\t_\n10\ttan\ttan\tADP\t_\t_\t11\tcase\t_\t_\n11\ttomo\ttomo\tNOUN\t_\t_\t9\tobl\t_\t_\n12\tanpa\tanpa\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n14\t\"\t\"\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:14:46.757Z"
+}

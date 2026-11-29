@@ -1,0 +1,12 @@
+{
+	"sent_id": "2021-02-wi-pi-wi-fi-p2-s6",
+	"tokens": {
+		"8": {
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-02-wi-pi-wi-fi-p2-s6\n# text = taso wawa kon pi wawa lili li ken ala.\n1\ttaso\ttaso\tCCONJ\t_\t_\t8\tcc\t_\t_\n2\twawa\twawa\tNOUN\t_\t_\t8\tnsubj\t_\t_\n3\tkon\tkon\tNOUN\t_\t_\t2\tnmod\t_\t_\n4\tpi\tpi\tPART\t_\t_\t5\tmark\t_\t_\n5\twawa\twawa\tADJ\t_\t_\t2\tamod\t_\t_\n6\tlili\tlili\tADV\t_\t_\t5\tadvmod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tken\tken\tADJ\t_\t_\t0\troot\t_\t_\n9\tala\tala\tADV\t_\tPolarity=Neg\t8\tadvmod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:03:08.863Z"
+}

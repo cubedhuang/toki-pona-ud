@@ -25,7 +25,17 @@ A test suite of constructions, checked in two phases.
 
     This prints UPOS, UAS and LAS, with 95% intervals from resampling whole sentences. A version that doesn't parse a sentence gets all of its tokens wrong. Sentences reviewed as "Should parse" have no tree, so they only count towards how many sentences each version parses; "Ill-formed" ones are left out. Given two versions, it also prints the difference between them, which is measured more precisely than either score because both are scored on the same sentences. Without `--on sample`, it scores the development gold items, which shows which decisions a version implements but isn't an evaluation.
 
+    To score one round, pass `--round N`.
+
     You are correcting the parser's own output, which tends to make you accept it. Score strictly. As a check, annotate a few sentences without looking at the parse and compare.
+
+4. **More rounds.** To grow the set of hand-checked trees, draw another 100 at random:
+
+    ```sh
+    node eval/sample.ts --round --seed <M>
+    ```
+
+    A round leaves out the gold items, every earlier round and their repeated texts, so all the rounds together are still one uniform sample. It is added to `/sample` and leaves the construction sample alone. Each round is held out only from the parser as it was when it was drawn: commit the parser first, review the round, score it with `--round N` against that commit, and only then change the parser for it.
 
 Constructions are found from tokens alone (`constructions.ts`), never from a parse, so a sentence the parser gets wrong is still reviewed as a case of its construction. A candidate that turns out not to contain the construction gets the verdict "Not a case".
 

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-09-nasin-juniko-ala-la-nasin-ucsur-li-lon-p1-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-09-nasin-juniko-ala-la-nasin-ucsur-li-lon-p1-s6\n# text = nasin sitelen Lasina en nasin sitelen ante mute li wile e sitelen taso e lipu sin ala pi sitelen ale tawa pana.\n1\tnasin\tnasin\tNOUN\t_\t_\t10\tnsubj\t_\t_\n2\tsitelen\tsitelen\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tLasina\tLasina\tPROPN\t_\t_\t1\tcompound\t_\t_\n4\ten\ten\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tnasin\tnasin\tNOUN\t_\t_\t1\tconj\t_\t_\n6\tsitelen\tsitelen\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tante\tante\tADJ\t_\t_\t5\tamod\t_\t_\n8\tmute\tmute\tADJ\t_\t_\t5\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tsitelen\tsitelen\tNOUN\t_\t_\t10\tobj\t_\t_\n13\ttaso\ttaso\tADJ\t_\t_\t12\tamod\t_\t_\n14\te\te\tADP\t_\t_\t15\tcase\t_\t_\n15\tlipu\tlipu\tNOUN\t_\t_\t12\tconj\t_\t_\n16\tsin\tsin\tADJ\t_\t_\t15\tamod\t_\t_\n17\tala\tala\tDET\t_\tPronType=Neg\t15\tdet\t_\t_\n18\tpi\tpi\tPART\t_\t_\t19\tmark\t_\t_\n19\tsitelen\tsitelen\tNOUN\t_\t_\t15\tnmod\t_\t_\n20\tale\tale\tDET\t_\tPronType=Tot\t19\tdet\t_\t_\n21\ttawa\ttawa\tADP\t_\t_\t22\tcase\t_\t_\n22\tpana\tpana\tNOUN\t_\t_\t10\tobl\t_\tSpaceAfter=No\n23\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:58:35.639Z"
+}

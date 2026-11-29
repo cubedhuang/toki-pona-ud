@@ -14,6 +14,7 @@ import {
 	loadCorpus,
 	loadSample,
 	readCoNLLU,
+	uniformIds,
 	REVIEWS,
 	type CorpusSentence,
 } from "../../../../eval/corpus.ts";
@@ -62,12 +63,14 @@ export function sample() {
 	return loadSample();
 }
 
+export { uniformIds };
+
 /** Whether the sentence is in the evaluation sample, by construction or at random. */
 export function inSample(sentId: string): boolean {
 	const s = loadSample();
 	if (!s) return false;
 	return (
-		(s.random ?? []).includes(sentId) ||
+		uniformIds(s).includes(sentId) ||
 		Object.values(s.picks).some((ids) => ids.includes(sentId))
 	);
 }

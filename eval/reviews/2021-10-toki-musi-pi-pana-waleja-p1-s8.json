@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-toki-musi-pi-pana-waleja-p1-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-toki-musi-pi-pana-waleja-p1-s8\n# text = tan ni la mi pali e toki musi pi pana waleja tawa nimi lawa ni.\n1\ttan\ttan\tADP\t_\t_\t2\tcase\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t5\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n5\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\ttoki\ttoki\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tmusi\tmusi\tADJ\t_\t_\t7\tamod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tpana\tpana\tADJ\t_\t_\t7\tamod\t_\t_\n11\twaleja\twaleja\tADV\t_\t_\t10\tadvmod\t_\t_\n12\ttawa\ttawa\tADP\t_\t_\t13\tcase\t_\t_\n13\tnimi\tnimi\tNOUN\t_\t_\t5\tobl\t_\t_\n14\tlawa\tlawa\tNOUN\t_\t_\t13\tnmod\t_\t_\n15\tni\tni\tDET\t_\tPronType=Dem\t13\tdet\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:50:50.004Z"
+}

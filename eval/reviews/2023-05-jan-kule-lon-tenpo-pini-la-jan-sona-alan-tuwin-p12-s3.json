@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-05-jan-kule-lon-tenpo-pini-la-jan-sona-alan-tuwin-p12-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-05-jan-kule-lon-tenpo-pini-la-jan-sona-alan-tuwin-p12-s3\n# text = suno mute li tawa sewi li tawa anpa.\n1\tsuno\tsuno\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tsewi\tsewi\tNOUN\t_\t_\t0\troot\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tanpa\tanpa\tNOUN\t_\t_\t5\tconj\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:13:02.790Z"
+}

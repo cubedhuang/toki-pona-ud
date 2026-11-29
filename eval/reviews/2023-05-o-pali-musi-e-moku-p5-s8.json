@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-05-o-pali-musi-e-moku-p5-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-05-o-pali-musi-e-moku-p5-s8\n# text = lukin moku li suli tawa musi kin.\n1\tlukin\tlukin\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmoku\tmoku\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tmusi\tmusi\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tkin\tkin\tADV\t_\t_\t6\tadvmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T01:51:27.607Z"
+}

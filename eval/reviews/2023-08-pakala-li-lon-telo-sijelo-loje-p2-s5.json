@@ -1,0 +1,29 @@
+{
+	"sent_id": "2023-08-pakala-li-lon-telo-sijelo-loje-p2-s5",
+	"tokens": {
+		"8": {
+			"upos": "NOUN",
+			"deprel": "nmod"
+		},
+		"10": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		},
+		"11": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		},
+		"12": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"13": {
+			"upos": "PRON",
+			"deprel": "nmod"
+		}
+	},
+	"note": "maaaaaybe pakala should get lexical NOUN?",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-08-pakala-li-lon-telo-sijelo-loje-p2-s5\n# text = mi o open toki e tenpo pi pakala pi telo sijelo loje mi.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t3\taux\t_\t_\n3\topen\topen\tVERB\t_\t_\t0\troot\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t3\txcomp\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\ttenpo\ttenpo\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tpakala\tpakala\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\ttelo\ttelo\tNOUN\t_\t_\t8\tnmod\t_\t_\n11\tsijelo\tsijelo\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tloje\tloje\tADJ\t_\t_\t10\tamod\t_\t_\n13\tmi\tmi\tPRON\t_\t_\t10\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T02:08:28.524Z"
+}
