@@ -11,7 +11,7 @@
 
 	import { untrack } from "svelte";
 
-	import { invalidateAll } from "$app/navigation";
+	import { goto, invalidateAll } from "$app/navigation";
 	import DepTree from "#lib/DepTree.svelte";
 	import { parseBlock } from "#lib/conllu.ts";
 	import {
@@ -88,7 +88,9 @@
 	let lastSaved = untrack(() => bodyOf(data.review));
 	$effect.pre(() => {
 		if (data.review !== lastLoaded) {
+			// Moving on sends a change still waiting to be saved.
 			clearTimeout(timer);
+			pending?.();
 			lastLoaded = data.review;
 			review = rebase(
 				structuredClone(data.review),
@@ -225,19 +227,27 @@
 	// Save each change, once typing pauses.
 	let status: "saved" | "saving" | "error" | undefined = $state();
 	let timer: ReturnType<typeof setTimeout> | undefined;
+	let pending: (() => Promise<void>) | undefined;
 	$effect(() => {
 		const body = bodyOf(review);
 		if (body === lastSaved) return;
 		clearTimeout(timer);
 		status = "saving";
-		timer = setTimeout(async () => {
-			const response = await fetch(`/review/${sentence.id}`, {
+		const id = sentence.id;
+		const tree = untrack(() => approved);
+		const save = async () => {
+			pending = undefined;
+			const response = await fetch(`/review/${id}`, {
 				method: "PUT",
-				body: JSON.stringify({ ...JSON.parse(body), tree: approved }),
+				body: JSON.stringify({ ...JSON.parse(body), tree }),
 			});
+			// The page may have moved on to another sentence.
+			if (id !== sentence.id) return;
 			status = response.ok ? "saved" : "error";
 			if (response.ok) lastSaved = body;
-		}, 500);
+		};
+		pending = save;
+		timer = setTimeout(save, 500);
 	});
 
 	const goldBlock = $derived(
@@ -289,14 +299,34 @@
 	const from = $derived(data.random ? RANDOM : data.context);
 	const withContext = (id: string) =>
 		`/review/${id}${from ? `?c=${from}` : ""}`;
+
+	// ← and → step through the list, except while editing a field.
+	function step(event: KeyboardEvent) {
+		if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+			return;
+		}
+		const target = event.target as HTMLElement;
+		if (target.closest("input, textarea, select, [contenteditable]")) return;
+		const id =
+			event.key === "ArrowLeft"
+				? data.previous
+				: event.key === "ArrowRight"
+					? data.next
+					: undefined;
+		if (!id) return;
+		event.preventDefault();
+		goto(withContext(id));
+	}
 </script>
+
+<svelte:window onkeydown={step} />
 
 <datalist id="deprels">
 	{#each DEPRELS as d (d)}<option value={d}></option>{/each}
 </datalist>
 
 <main class="my-12">
-	<p class="flex items-baseline gap-3 text-sm text-gray-500">
+	<p class="flex items-baseline gap-3 text-sm text-muted">
 		<a href={back.href} class="hover:underline">{back.label}</a>
 		<span>{sentence.id}</span>
 		<span class="ml-auto flex w-40 justify-end gap-3">
@@ -305,7 +335,7 @@
 					href={data.previous
 						? withContext(data.previous)
 						: undefined}
-					class={data.previous ? "hover:underline" : "text-gray-300"}
+					class={data.previous ? "hover:underline" : "text-faint"}
 				>
 					←
 				</a>
@@ -314,7 +344,7 @@
 				</span>
 				<a
 					href={data.next ? withContext(data.next) : undefined}
-					class={data.next ? "hover:underline" : "text-gray-300"}
+					class={data.next ? "hover:underline" : "text-faint"}
 				>
 					→
 				</a>
@@ -331,8 +361,8 @@
 				class={[
 					"rounded-full border px-2 py-0.5",
 					c.id === data.context
-						? "border-blue-300 bg-blue-50 text-blue-800"
-						: "border-gray-200 text-gray-600 hover:border-gray-400",
+						? "border-accent-line bg-accent-tint text-accent-ink"
+						: "border-line text-muted hover:border-line-strong",
 				]}
 			>
 				{c.label}
@@ -350,13 +380,13 @@
 						class={[
 							"rounded-md px-2 py-0.5 tabular-nums",
 							rank === i + 1
-								? "bg-gray-900 text-white"
-								: "text-gray-600 hover:bg-gray-100",
+								? "bg-ink text-page"
+								: "text-muted hover:bg-tint",
 							i > 0 &&
 								rank !== i + 1 &&
 								marked.size > 0 &&
 								same(ud(result), corrected) &&
-								"ring-2 ring-green-500",
+								"ring-2 ring-good",
 						]}
 						onclick={() => (rank = i + 1)}
 					>
@@ -364,20 +394,20 @@
 					</button>
 				{/each}
 			</div>
-			<span class="text-gray-500">
+			<span class="text-muted">
 				{results.length}
 				{results.length === 1 ? "parse" : "parses"}{#if margin}, margin {margin}{/if}
 			</span>
 			{#if rank > 1}
 				<button
-					class="ml-auto rounded-md border border-gray-300 px-2 py-0.5 hover:border-gray-500"
+					class="ml-auto rounded-md border border-line-strong px-2 py-0.5 hover:border-muted"
 					onclick={useParse}
 				>
 					Use this parse
 				</button>
 			{/if}
 		{:else}
-			<span class="text-red-600">Doesn't parse ({outcome.reason})</span>
+			<span class="text-danger">Doesn't parse ({outcome.reason})</span>
 		{/if}
 	</div>
 
@@ -394,19 +424,19 @@
 		</div>
 
 		<section
-			class="mt-2 grid max-w-3xl grid-cols-[6rem_1fr_1fr_1fr] items-end gap-3 rounded-xl border-2 border-gray-200 p-4 text-sm"
+			class="mt-2 grid max-w-3xl grid-cols-[6rem_1fr_1fr_1fr] items-end gap-3 rounded-xl border-2 border-line p-4 text-sm"
 			aria-label="Correction"
 		>
 			<p class="self-center font-semibold">
 				{selectedToken?.form ?? "—"}
-				{#if selectedToken}<span class="font-normal text-gray-400">
+				{#if selectedToken}<span class="font-normal text-faint">
 						{selectedToken.id}
 					</span>{/if}
 			</p>
 			<label class="flex flex-col gap-1">
-				<span class="text-gray-500">Head</span>
+				<span class="text-muted">Head</span>
 				<select
-					class="rounded-md border border-gray-300 px-2 py-1 disabled:bg-gray-50"
+					class="rounded-md border border-line-strong px-2 py-1 disabled:bg-tint"
 					disabled={!selectedToken}
 					value={selectedToken
 						? (review.tokens[selectedToken.id]?.head ??
@@ -426,9 +456,9 @@
 				</select>
 			</label>
 			<label class="flex flex-col gap-1">
-				<span class="text-gray-500">Relation</span>
+				<span class="text-muted">Relation</span>
 				<input
-					class="rounded-md border border-gray-300 px-2 py-1 disabled:bg-gray-50"
+					class="rounded-md border border-line-strong px-2 py-1 disabled:bg-tint"
 					list="deprels"
 					disabled={!selectedToken}
 					placeholder={selectedToken?.deprel}
@@ -442,9 +472,9 @@
 				/>
 			</label>
 			<label class="flex flex-col gap-1">
-				<span class="text-gray-500">UPOS</span>
+				<span class="text-muted">UPOS</span>
 				<select
-					class="rounded-md border border-gray-300 px-2 py-1 disabled:bg-gray-50"
+					class="rounded-md border border-line-strong px-2 py-1 disabled:bg-tint"
 					disabled={!selectedToken}
 					value={selectedToken
 						? (review.tokens[selectedToken.id]?.upos ??
@@ -459,9 +489,9 @@
 				</select>
 			</label>
 			<label class="col-span-3 col-start-2 flex flex-col gap-1">
-				<span class="text-gray-500">Note</span>
+				<span class="text-muted">Note</span>
 				<input
-					class="rounded-md border border-gray-300 px-2 py-1 disabled:bg-gray-50"
+					class="rounded-md border border-line-strong px-2 py-1 disabled:bg-tint"
 					disabled={!selectedToken}
 					value={selectedToken
 						? (review.tokens[selectedToken.id]?.note ?? "")
@@ -482,8 +512,8 @@
 					class={[
 						"rounded-lg border-2 px-3 py-1",
 						review.verdict === v.value
-							? "border-gray-900 bg-gray-900 text-white"
-							: "border-gray-200 hover:border-gray-400",
+							? "border-ink bg-ink text-page"
+							: "border-line hover:border-line-strong",
 					]}
 					aria-pressed={review.verdict === v.value}
 					onclick={() =>
@@ -493,7 +523,7 @@
 					{v.label}
 				</button>
 			{/each}
-			<span class="ml-auto w-16 text-right text-xs text-gray-400">
+			<span class="ml-auto w-16 text-right text-xs text-faint">
 				{status === "saving"
 					? "Saving"
 					: status === "error"
@@ -504,7 +534,7 @@
 			</span>
 		</div>
 		<textarea
-			class="mt-3 h-20 w-full rounded-lg border-2 border-gray-200 px-3 py-2 text-sm outline-none focus:border-gray-400"
+			class="mt-3 h-20 w-full rounded-lg border-2 border-line px-3 py-2 text-sm outline-none focus:border-line-strong"
 			aria-label="Note"
 			bind:value={review.note}></textarea>
 	</section>
@@ -514,14 +544,14 @@
 			{#if !data.heldOut}
 				<div class="mb-3 flex items-center gap-3">
 					<button
-						class="rounded-lg border-2 border-gray-200 px-3 py-1 hover:border-gray-400"
+						class="rounded-lg border-2 border-line px-3 py-1 hover:border-line-strong"
 						onclick={saveGold}
 					>
 						{inGold ? "Update gold" : "Save as gold"}
 					</button>
 					{#if inGold}
 						<button
-							class="text-gray-500 hover:text-red-600"
+							class="text-muted hover:text-danger"
 							onclick={removeGold}
 						>
 							Remove from gold
@@ -530,16 +560,16 @@
 				</div>
 			{/if}
 			<details>
-				<summary class="cursor-pointer text-gray-500">CoNLL-U</summary>
+				<summary class="cursor-pointer text-muted">CoNLL-U</summary>
 				<pre
-					class="mt-2 overflow-x-auto rounded-lg bg-gray-50 p-3 text-xs">{goldBlock}</pre>
+					class="mt-2 overflow-x-auto rounded-lg bg-tint p-3 text-xs">{goldBlock}</pre>
 			</details>
 		</section>
 	{/if}
 
 	<!-- Last, so that it appearing moves nothing above it. -->
 	{#if marked.size > 0}
-		<h2 class="mt-8 text-sm font-semibold text-gray-500">Corrected</h2>
+		<h2 class="mt-8 text-sm font-semibold text-muted">Corrected</h2>
 		<div class="mt-2 overflow-x-auto pb-4">
 			<DepTree tokens={corrected} {marked} />
 		</div>

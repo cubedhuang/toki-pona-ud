@@ -23,19 +23,19 @@
 
 {#if tree.type === "word"}
 	<div
-		class="relative top-3 -mt-3 w-fit rounded-lg border-2 border-blue-300 bg-blue-50 p-1"
+		class="relative top-3 -mt-3 w-fit rounded-lg border-2 border-accent-line bg-accent-tint p-1"
 	>
 		<p
 			class={[
 				"text-xs whitespace-nowrap",
-				isHead ? "font-semibold text-blue-900" : "text-blue-600",
+				isHead ? "font-semibold text-accent-ink" : "text-accent",
 			]}
 		>
 			{readable(tree.role)}
 		</p>
 		<div class="mt-0.5 flex justify-center">
 			<p
-				class="relative top-3 -mt-3 rounded-lg border-2 border-green-300 bg-green-50 px-1 py-0.5 text-sm"
+				class="relative top-3 -mt-3 rounded-lg border-2 border-good-line bg-good-tint px-1 py-0.5 text-sm"
 			>
 				{written(tree)}
 			</p>
@@ -43,12 +43,12 @@
 	</div>
 {:else}
 	<div
-		class="relative top-3 -mt-3 w-fit rounded-lg border-2 border-gray-200 bg-white p-1"
+		class="relative top-3 -mt-3 w-fit rounded-lg border-2 border-line bg-page p-1"
 	>
 		<p
 			class={[
 				"text-xs whitespace-nowrap",
-				isHead ? "font-semibold text-gray-900" : "text-gray-500",
+				isHead ? "font-semibold text-ink" : "text-muted",
 			]}
 		>
 			{readable(tree.label)}

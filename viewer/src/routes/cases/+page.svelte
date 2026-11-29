@@ -31,22 +31,22 @@
 				<tr>
 					<th
 						colspan="6"
-						class="pt-4 pb-1 text-left text-xs font-semibold tracking-wide text-gray-500 uppercase"
+						class="pt-4 pb-1 text-left text-xs font-semibold tracking-wide text-muted uppercase"
 					>
 						{group}
 					</th>
 				</tr>
 				{#each rows as row (row.id)}
-					<tr class="border-t border-gray-100">
+					<tr class="border-t border-line">
 						<td class="py-1">
 							<a
 								href="/cases/{row.id}"
-								class="text-blue-700 hover:underline"
+								class="text-accent hover:underline"
 							>
 								{row.label}
 							</a>
 						</td>
-						<td class="py-1 text-gray-600 italic">
+						<td class="py-1 text-muted italic">
 							{row.example}
 						</td>
 						<td class="py-1 text-right tabular-nums">
@@ -56,7 +56,7 @@
 							class={[
 								"py-1 text-right tabular-nums",
 								row.parsed < row.candidates * 0.9 &&
-									"text-red-600",
+									"text-danger",
 							]}
 						>
 							{percent(row.parsed, row.candidates)}
@@ -64,7 +64,7 @@
 						<td
 							class={[
 								"py-1 text-right tabular-nums",
-								row.gold === 0 && "text-gray-300",
+								row.gold === 0 && "text-faint",
 							]}
 						>
 							{row.gold}

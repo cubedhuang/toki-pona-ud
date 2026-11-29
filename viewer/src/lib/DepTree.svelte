@@ -162,14 +162,14 @@
 	<path
 		d="M {x - 3} {layout.top - ARROW} L {x} {layout.top} L {x +
 			3} {layout.top - ARROW} Z"
-		class="fill-gray-400"
+		class="fill-faint"
 	/>
 {/snippet}
 
 {#snippet label(text: string, x: number, y: number)}
 	{@const width = measure(text, SMALL) + 8}
-	<rect x={x - width / 2} y={y - 7} {width} height={14} class="fill-white" />
-	<text {x} y={y + 4} text-anchor="middle" class="fill-gray-600 text-[11px]">
+	<rect x={x - width / 2} y={y - 7} {width} height={14} class="fill-page" />
+	<text {x} y={y + 4} text-anchor="middle" class="fill-muted text-[11px]">
 		{text}
 	</text>
 {/snippet}
@@ -186,7 +186,7 @@
 		{@const [head, dep] = token.id < token.head ? [x2, x1] : [x1, x2]}
 		<path
 			d="M {head} {layout.top} V {y} H {dep} V {layout.top - ARROW}"
-			class="fill-none stroke-gray-400"
+			class="fill-none stroke-faint"
 			stroke-width="1.5"
 		/>
 		{@render arrow(dep)}
@@ -198,7 +198,7 @@
 			x2={layout.rootX}
 			y1={14}
 			y2={layout.top - ARROW}
-			class="stroke-gray-400"
+			class="stroke-faint"
 			stroke-width="1.5"
 		/>
 		{@render arrow(layout.rootX)}
@@ -216,7 +216,7 @@
 			text-anchor="middle"
 			class={[
 				"text-sm",
-				marked.has(token.id) ? "fill-red-600" : "fill-gray-900",
+				marked.has(token.id) ? "fill-danger" : "fill-ink",
 				selected === token.id && "font-semibold underline",
 			]}
 		>
@@ -226,7 +226,7 @@
 			x={center(token.id)}
 			y={layout.top + 34}
 			text-anchor="middle"
-			class="fill-blue-600 text-[11px]"
+			class="fill-accent text-[11px]"
 		>
 			{token.upos}
 		</text>
@@ -252,39 +252,39 @@
 	{@const feats = sorted(t.feats)}
 	{@const misc = sorted(t.misc)}
 	<div
-		class="pointer-events-none fixed z-10 rounded-lg border-2 border-gray-200 bg-white px-3 py-2 text-xs shadow-md"
+		class="pointer-events-none fixed z-10 rounded-lg border-2 border-line bg-page px-3 py-2 text-xs shadow-md"
 		style:left="{popupLeft}px"
 		bind:offsetWidth={popupWidth}
 		style:top="{hovered.y}px"
 	>
-		<p class="text-sm font-semibold text-gray-900">
+		<p class="text-sm font-semibold text-ink">
 			{t.form}
-			<span class="font-normal text-gray-400">{t.id}</span>
+			<span class="font-normal text-faint">{t.id}</span>
 		</p>
 		<dl class="mt-1 grid grid-cols-[auto_auto] gap-x-3 gap-y-0.5">
-			<dt class="text-gray-500">Lemma</dt>
+			<dt class="text-muted">Lemma</dt>
 			<dd>{t.lemma}</dd>
-			<dt class="text-gray-500">UPOS</dt>
-			<dd class="text-blue-600">{t.upos}</dd>
+			<dt class="text-muted">UPOS</dt>
+			<dd class="text-accent">{t.upos}</dd>
 			{#if t.xpos !== "_"}
-				<dt class="text-gray-500">XPOS</dt>
+				<dt class="text-muted">XPOS</dt>
 				<dd>{t.xpos}</dd>
 			{/if}
 			{#if feats.length || misc.length}
-				<hr class="my-1 border-gray-200 col-span-2" />
+				<hr class="my-1 border-line col-span-2" />
 			{/if}
 			{#each feats as [key, value] (key)}
-				<dt class="text-gray-500">{key}</dt>
+				<dt class="text-muted">{key}</dt>
 				<dd>{value}</dd>
 			{/each}
 			{#each misc as [key, value] (key)}
-				<dt class="text-gray-500">{key}</dt>
+				<dt class="text-muted">{key}</dt>
 				<dd>{value}</dd>
 			{/each}
-			<hr class="my-1 border-gray-200 col-span-2" />
-			<dt class="text-gray-500">Head</dt>
+			<hr class="my-1 border-line col-span-2" />
+			<dt class="text-muted">Head</dt>
 			<dd>{headOf(t)}</dd>
-			<dt class="text-gray-500">Relation</dt>
+			<dt class="text-muted">Relation</dt>
 			<dd>{t.deprel}</dd>
 		</dl>
 	</div>

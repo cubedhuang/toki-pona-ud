@@ -89,7 +89,7 @@
 	<h1 class="text-3xl font-bold">ilo nasin</h1>
 
 	<input
-		class="mt-4 w-full rounded-xl border-2 border-gray-200 px-4 py-2 text-lg outline-none transition placeholder:text-gray-400 focus:border-gray-400"
+		class="mt-4 w-full rounded-xl border-2 border-line px-4 py-2 text-lg outline-none transition placeholder:text-faint focus:border-line-strong"
 		type="text"
 		bind:value={text}
 		placeholder="o toki pona..."
@@ -109,7 +109,7 @@
 		{:else if outcome.kind === "unexpected"}
 			Can't parse “{outcome.word}” here:
 			{text.slice(0, outcome.offset)}<mark
-				class="bg-transparent text-red-600 underline decoration-wavy underline-offset-[0.2em]"
+				class="bg-transparent text-danger underline decoration-wavy underline-offset-[0.2em]"
 			>
 				{outcome.word}
 			</mark>{text.slice(outcome.offset + outcome.word.length)}
@@ -122,7 +122,7 @@
 			{#if results.length > 1}
 				<h2 class="text-xl font-bold">
 					Parse {i + 1}
-					<span class="text-xs font-normal text-gray-500">
+					<span class="text-xs font-normal text-muted">
 						{formatScore(result.score)}
 					</span>
 				</h2>
@@ -138,12 +138,12 @@
 			</div>
 			<details class="mt-2">
 				<summary
-					class="cursor-pointer text-sm font-semibold text-gray-500 select-none"
+					class="cursor-pointer text-sm font-semibold text-muted select-none"
 				>
 					CoNLL-U
 				</summary>
 				<pre
-					class="mt-2 overflow-x-auto tab-8 rounded-lg bg-gray-50 p-3 text-xs">{formatCoNLLU(
+					class="mt-2 overflow-x-auto tab-8 rounded-lg bg-tint p-3 text-xs">{formatCoNLLU(
 						ud,
 						{ text: parsed!.text },
 					).trimEnd()}</pre>
@@ -153,7 +153,7 @@
 
 	{#if results.length > SHOWN}
 		<button
-			class="mt-4 cursor-pointer border-b-2 border-transparent font-semibold text-blue-500 outline-none transition hover:border-blue-500 focus-visible:border-blue-500"
+			class="mt-4 cursor-pointer border-b-2 border-transparent font-semibold text-accent outline-none transition hover:border-accent focus-visible:border-accent"
 			onclick={() => (showAll = !showAll)}
 		>
 			{showAll ? "Show less" : `Show ${results.length - SHOWN} more`}

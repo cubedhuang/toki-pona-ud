@@ -19,12 +19,12 @@
 	<h1 class="text-3xl font-bold">Random sample</h1>
 
 	{#if data.rounds?.length}
-		<p class="mt-2 flex gap-4 text-gray-600">
+		<p class="mt-2 flex gap-4 text-muted">
 			<span class="tabular-nums">{reviewed} / {all.length} reviewed</span>
 			{#if firstOpen}
 				<a
 					href="/review/{firstOpen.id}?c={RANDOM}"
-					class="text-blue-700 hover:underline"
+					class="text-accent hover:underline"
 				>
 					Next unreviewed
 				</a>
@@ -33,17 +33,17 @@
 		{#each data.rounds as sentences, r (r)}
 			<h2 class="mt-8 flex items-baseline gap-4 text-xl font-semibold">
 				Round {r + 1}
-				<span class="text-sm font-normal text-gray-500 tabular-nums">
+				<span class="text-sm font-normal text-muted tabular-nums">
 					{sentences.filter((s) => s.verdict).length} / {sentences.length}
 				</span>
 			</h2>
 			<ol class="mt-2">
 				{#each sentences as s, i (s.id)}
 					<li
-						class="flex items-baseline gap-3 border-t border-gray-200 py-1"
+						class="flex items-baseline gap-3 border-t border-line py-1"
 					>
 						<span
-							class="w-8 shrink-0 text-right text-xs text-gray-400 tabular-nums"
+							class="w-8 shrink-0 text-right text-xs text-faint tabular-nums"
 						>
 							{i + 1}
 						</span>
@@ -54,7 +54,7 @@
 							{s.text}
 						</a>
 						<span
-							class="w-24 shrink-0 text-right text-xs text-gray-500"
+							class="w-24 shrink-0 text-right text-xs text-muted"
 						>
 							{#if s.verdict}{verdictLabel[s.verdict]}{/if}
 						</span>
@@ -63,6 +63,6 @@
 			</ol>
 		{/each}
 	{:else}
-		<p class="mt-2 text-gray-400">Not drawn yet</p>
+		<p class="mt-2 text-faint">Not drawn yet</p>
 	{/if}
 </main>

@@ -28,15 +28,15 @@
 	<a
 		{href}
 		class="font-medium underline decoration-2 underline-offset-4 transition {active
-			? 'cursor-default text-black decoration-current'
-			: 'decoration-transparent hover:text-black hover:decoration-current'}"
+			? 'cursor-default text-ink decoration-current'
+			: 'decoration-transparent hover:text-ink hover:decoration-current'}"
 	>
 		{name}
 	</a>
 {/snippet}
 
 <div class="mb-20 mt-8 px-8">
-	<nav class="mb-8 flex flex-wrap gap-x-8 gap-y-2 text-gray-500">
+	<nav class="mb-8 flex flex-wrap gap-x-8 gap-y-2 text-muted">
 		{#each links as l (l.href)}
 			{@render link(l.href, l.label, current(l.href))}
 		{/each}

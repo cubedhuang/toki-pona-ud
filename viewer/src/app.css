@@ -2,4 +2,69 @@
 
 @theme {
 	--font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+	--color-*: initial;
+	--color-page: light-dark(white, oklch(15% 0.03 262));
+	--color-tint: light-dark(oklch(96.7% 0.003 264.5), oklch(21% 0.034 264.7));
+	--color-line: light-dark(
+		oklch(92.8% 0.006 264.5),
+		oklch(27.8% 0.033 256.8)
+	);
+	--color-line-strong: light-dark(
+		oklch(70.7% 0.022 261.3),
+		oklch(44.6% 0.03 256.8)
+	);
+	--color-faint: light-dark(
+		oklch(70.7% 0.022 261.3),
+		oklch(55.1% 0.027 264.4)
+	);
+	--color-muted: light-dark(
+		oklch(55.1% 0.027 264.4),
+		oklch(70.7% 0.022 261.3)
+	);
+	--color-ink: light-dark(oklch(21% 0.034 264.7), oklch(96.7% 0.003 264.5));
+
+	--color-accent: light-dark(
+		oklch(54.6% 0.245 262.9),
+		oklch(70.7% 0.165 254.6)
+	);
+	--color-accent-ink: light-dark(
+		oklch(42.4% 0.199 265.6),
+		oklch(88.2% 0.059 254.1)
+	);
+	--color-accent-tint: light-dark(
+		oklch(97% 0.014 254.6),
+		oklch(28.2% 0.091 267.9)
+	);
+	--color-accent-line: light-dark(
+		oklch(80.9% 0.105 251.8),
+		oklch(42.4% 0.199 265.6)
+	);
+
+	--color-good: light-dark(
+		oklch(52.7% 0.154 150.1),
+		oklch(79.2% 0.209 151.7)
+	);
+	--color-good-tint: light-dark(
+		oklch(98.2% 0.018 155.8),
+		oklch(26.6% 0.065 152.9)
+	);
+	--color-good-line: light-dark(
+		oklch(87.1% 0.15 154.4),
+		oklch(44.8% 0.119 151.3)
+	);
+
+	--color-danger: light-dark(
+		oklch(57.7% 0.245 27.3),
+		oklch(70.4% 0.191 22.2)
+	);
+}
+
+@layer base {
+	:root {
+		color-scheme: light dark;
+	}
+	body {
+		@apply bg-page text-ink;
+	}
 }

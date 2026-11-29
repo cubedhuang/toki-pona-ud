@@ -44,24 +44,24 @@
 	verdict?: string;
 	gold: boolean;
 })}
-	<li class="flex items-baseline gap-3 border-t border-gray-200 py-1">
+	<li class="flex items-baseline gap-3 border-t border-line py-1">
 		<a href="/review/{s.id}?c={c.id}" class="flex-1 hover:underline">
 			{s.text}
 		</a>
-		<span class="w-24 shrink-0 text-right text-xs text-gray-500">
+		<span class="w-24 shrink-0 text-right text-xs text-muted">
 			{#if s.gold}gold{:else if s.verdict}{verdictLabel[s.verdict]}{/if}
 		</span>
 	</li>
 {/snippet}
 
 <main class="mb-12 max-w-5xl">
-	<p class="text-sm text-gray-500">
+	<p class="text-sm text-muted">
 		<a href="/cases" class="hover:underline">Cases</a> / {c.group}
 	</p>
 	<h1 class="mt-1 text-3xl font-bold">{c.label}</h1>
-	<p class="mt-1 text-gray-600">
+	<p class="mt-1 text-muted">
 		<span class="italic">{c.example}</span>
-		{#if c.decision}<span class="text-gray-400"> · {c.decision}</span>{/if}
+		{#if c.decision}<span class="text-faint"> · {c.decision}</span>{/if}
 	</p>
 
 	<h2 class="mt-10 text-lg font-semibold">Gold</h2>
@@ -75,8 +75,8 @@
 					class={[
 						"ml-2 text-xs",
 						item.differ?.length === 0
-							? "text-green-700"
-							: "text-red-600",
+							? "text-good"
+							: "text-danger",
 					]}
 				>
 					{#if !item.differ}
@@ -93,7 +93,7 @@
 			</div>
 		</div>
 	{:else}
-		<p class="mt-2 text-sm text-gray-400">None yet</p>
+		<p class="mt-2 text-sm text-faint">None yet</p>
 	{/each}
 
 	{#if data.sample}
@@ -107,7 +107,7 @@
 
 	<h2 class="mt-10 text-lg font-semibold">
 		Candidates
-		<span class="font-normal text-gray-400">{data.total}</span>
+		<span class="font-normal text-faint">{data.total}</span>
 	</h2>
 	<ul class="mt-2">
 		{#each data.candidates as s (s.id)}
@@ -119,19 +119,19 @@
 			<a
 				href="?page={data.page - 1}"
 				class={data.page === 0
-					? "pointer-events-none text-gray-300"
-					: "text-blue-700 hover:underline"}
+					? "pointer-events-none text-faint"
+					: "text-accent hover:underline"}
 			>
 				Previous
 			</a>
-			<span class="text-gray-500 tabular-nums">
+			<span class="text-muted tabular-nums">
 				{data.page + 1} / {data.pages}
 			</span>
 			<a
 				href="?page={data.page + 1}"
 				class={data.page + 1 >= data.pages
-					? "pointer-events-none text-gray-300"
-					: "text-blue-700 hover:underline"}
+					? "pointer-events-none text-faint"
+					: "text-accent hover:underline"}
 			>
 				Next
 			</a>
