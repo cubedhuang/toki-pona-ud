@@ -81,7 +81,8 @@
 		return `calc(${0.75 + levels * 0.5}rem - ${levels * 2}px)`;
 	};
 
-	const formatScore = (p: number) => (p >= 0 ? `+${p}` : `${p}`);
+	const formatScore = (p: number) =>
+		p >= 0 ? `+${p.toFixed(2)}` : `${p.toFixed(2)}`;
 </script>
 
 <main>
@@ -122,7 +123,7 @@
 				<h2 class="text-xl font-bold">
 					Parse {i + 1}
 					<span class="text-xs font-normal text-gray-500">
-						({formatScore(result.score)} score)
+						{formatScore(result.score)}
 					</span>
 				</h2>
 			{/if}
