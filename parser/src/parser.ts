@@ -358,6 +358,23 @@ function scoreTree(tree: Tree, modifier = false): number {
 		}
 	}
 
+	// a right after a sentence starter emphasizes it, rather than starting the
+	// sentence again: in ala a, mi lon tomo mi, a is on ala "no!", and in
+	// toki a, on toki. The reading with two starters would otherwise score
+	// higher, one point for each.
+	if (tree.label === "emphasized" && tree.children.length === 2) {
+		const [starter, emphasis] = tree.children;
+		if (
+			starter?.type === "word" &&
+			starter.role === "sentence_starter" &&
+			starter.text.toLowerCase() !== "a" &&
+			emphasis?.type === "word" &&
+			emphasis.role === "emphasis"
+		) {
+			score += 1.5;
+		}
+	}
+
 	// sama lili mi is "a little like me", not "like my little one". Only by
 	// half a point, so that before another preposition, sama lili is still
 	// "a little similar": ona li sama lili tawa ma Kanse.

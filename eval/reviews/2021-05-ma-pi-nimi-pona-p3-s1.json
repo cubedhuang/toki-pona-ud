@@ -2,6 +2,7 @@
 	"sent_id": "2021-05-ma-pi-nimi-pona-p3-s1",
 	"tokens": {},
 	"note": "We should allow \"sentence, taso sentence\"",
-	"verdict": "should-parse",
-	"reviewed": "2026-11-28T22:16:07.707Z"
+	"verdict": "correct",
+	"reviewed": "2026-11-29T21:28:23.444Z",
+	"tree": "# sent_id = 2021-05-ma-pi-nimi-pona-p3-s1\n# text = nimi Soweli li wile musi e sina, taso mi en sina li wile tawa nena.\n1\tnimi\tnimi\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tSoweli\tSoweli\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n5\tmusi\tmusi\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tobj\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t14\tpunct\t_\t_\n9\ttaso\ttaso\tCCONJ\t_\t_\t14\tcc\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t14\tnsubj\t_\t_\n11\ten\ten\tCCONJ\t_\t_\t12\tcc\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t10\tconj\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t14\taux\t_\t_\n14\twile\twile\tVERB\t_\t_\t4\tconj\t_\t_\n15\ttawa\ttawa\tADP\t_\t_\t16\tcase\t_\t_\n16\tnena\tnena\tNOUN\t_\t_\t14\txcomp\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
 }

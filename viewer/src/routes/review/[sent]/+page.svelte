@@ -149,6 +149,20 @@
 		delete review.correctParse;
 		rank = 1;
 	}
+	// Drop the corrections and go back to the parser's tree, keeping notes.
+	const edited = $derived(
+		Object.values(review.tokens).some(
+			(c) => c.head !== undefined || !!c.deprel || !!c.upos,
+		),
+	);
+	function resetParse() {
+		const tokens: Review["tokens"] = {};
+		for (const [id, c] of Object.entries(review.tokens)) {
+			if (c.note?.trim()) tokens[Number(id)] = { note: c.note };
+		}
+		review.tokens = tokens;
+		delete review.correctParse;
+	}
 	const margin = $derived(
 		results.length > 1
 			? (results[0]!.score - results[1]!.score).toFixed(2)
@@ -306,7 +320,8 @@
 			return;
 		}
 		const target = event.target as HTMLElement;
-		if (target.closest("input, textarea, select, [contenteditable]")) return;
+		if (target.closest("input, textarea, select, [contenteditable]"))
+			return;
 		const id =
 			event.key === "ArrowLeft"
 				? data.previous
@@ -404,6 +419,13 @@
 					onclick={useParse}
 				>
 					Use this parse
+				</button>
+			{:else if edited}
+				<button
+					class="ml-auto rounded-md border border-line-strong px-2 py-0.5 hover:border-muted"
+					onclick={resetParse}
+				>
+					Reset to parse
 				</button>
 			{/if}
 		{:else}

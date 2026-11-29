@@ -829,3 +829,15 @@
 11	kin	kin	ADV	_	_	10	advmod	_	SpaceAfter=No
 12	.	.	PUNCT	_	_	5	punct	_	_
 
+# sent_id = 2021-06-wawa-ante-pi-toki-pona-p5-s4
+# text = ala, ni li ijo ante.
+# source = poki:2021/06/wawa-ante-pi-toki-pona.md#5
+# construction = ala-no
+1	ala	ala	INTJ	_	Polarity=Neg	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	ni	ni	PRON	_	PronType=Dem	5	nsubj	_	_
+4	li	li	AUX	_	Mood=Ind	5	aux	_	_
+5	ijo	ijo	NOUN	_	_	0	root	_	_
+6	ante	ante	ADJ	_	_	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	5	punct	_	_
+

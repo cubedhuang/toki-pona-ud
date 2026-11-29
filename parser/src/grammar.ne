@@ -19,6 +19,7 @@ const lexer = new TokiPonaLexer();
 // "X ala X" token
 const question = { test: (token) => token.question === true };
 const intj = { test: (token) => token.value === "toki" && token.pause === true };
+const no = { test: (token) => token.value === "ala" && token.pause === true };
 // NON-toki pona word in all caps
 const name = {
 	test: (token) =>
@@ -42,6 +43,8 @@ const itemNumber = {
 Main -> Utterance {% id %}
 Main -> ItemNumber Utterance {% makeNode("clause", 1) %}
 Main -> WordExclamation:+ {% makeOptionalList("emphasized", 0) %}
+Main -> WordNo {% id %}
+Main -> WordNo Utterance {% makeNode("clause", 1) %}
 
 Utterance -> Vocative {% id %}
 Utterance -> Sentence {% id %}
@@ -240,4 +243,5 @@ WordSentenceStarter -> "n" WordEmphasis:? {% makeWord("sentence_starter") %}
 WordSentenceStarter -> "a" {% makeWord("sentence_starter") %}
 
 WordInterjection -> %intj WordEmphasis:? {% makeWord("sentence_starter") %}
+WordNo -> %no WordEmphasis:? {% makeWord("sentence_starter") %}
 WordExclamation -> "a" {% makeWord("sentence_starter") %}

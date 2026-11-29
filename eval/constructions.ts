@@ -885,6 +885,14 @@ export const constructions: Construction[] = [
 			),
 	},
 	{
+		id: "ala-no",
+		group: "Discourse",
+		label: "ala as the answer no",
+		example: "ala, mi wile!",
+		decision: "Greetings",
+		test: (s) => s.w[0] === "ala" && s.pauseAfter(0),
+	},
+	{
 		id: "sama-degree",
 		group: "Phrases",
 		label: "A degree on sama",

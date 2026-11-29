@@ -549,10 +549,31 @@ export function toUD(
 		}
 	}
 
+	markRepeatedNo(result);
 	attachPunctuation(result);
 	markNnpNumerals(result);
 	if (text !== undefined) markSpaces(result, text);
 	return result;
+}
+
+/**
+ * A sentence of only ala, ala ala! "no, no!", is one interjection repeated,
+ * like a a a: the first ala is the root and the rest compound:redup on it.
+ */
+function markRepeatedNo(result: UDToken[]) {
+	const words = result.filter((t) => t.upos !== "PUNCT");
+	if (words.length < 2 || !words.every((t) => t.lemma === "ala")) return;
+	const [first, ...rest] = words as [UDToken, ...UDToken[]];
+	const feats = { Polarity: "Neg" };
+	Object.assign(first, { upos: "INTJ", feats, head: 0, deprel: "root" });
+	for (const t of rest) {
+		Object.assign(t, {
+			upos: "INTJ",
+			feats,
+			head: first.id,
+			deprel: "compound:redup",
+		});
+	}
 }
 
 // A numeral in nasin nanpa pona, written in capitals: A ale 100, M mute 20,
@@ -1487,7 +1508,15 @@ function attachPunctuation(tokens: UDToken[]) {
 				(i) =>
 					tokens[i]!.deprel === "vocative" && leftmost(i) === right,
 			);
-		attach(p, conjunct ?? vocative ?? ended ?? common);
+		// Before la, it goes to the phrase or clause la ends (pali sama ni, la),
+		// whose last word is then la itself.
+		const marked =
+			tokens[right]!.lemma === "la" &&
+			["case", "mark"].includes(tokens[right]!.deprel) &&
+			above.includes(parent(right))
+				? parent(right)
+				: undefined;
+		attach(p, conjunct ?? vocative ?? marked ?? ended ?? common);
 	}
 }
 
