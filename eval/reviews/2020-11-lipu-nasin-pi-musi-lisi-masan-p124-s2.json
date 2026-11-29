@@ -1,8 +1,8 @@
 {
 	"sent_id": "2020-11-lipu-nasin-pi-musi-lisi-masan-p124-s2",
 	"tokens": {},
-	"note": "I'm not sure whether 7 should be Ord, so I'm tentatively marking it as with errors.",
-	"verdict": "errors",
+	"note": "I'm not sure whether 7 should be Ord.",
+	"verdict": "correct",
 	"tree": "# sent_id = 2020-11-lipu-nasin-pi-musi-lisi-masan-p124-s2\n# text = ijo pi nanpa 7 li lon.\n1\tijo\tijo\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tnanpa\tnanpa\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\t7\t7\tNUM\t_\tNumType=Ord\t3\tnummod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
-	"reviewed": "2026-11-29T04:32:21.313Z"
+	"reviewed": "2026-11-29T06:07:05.808Z"
 }

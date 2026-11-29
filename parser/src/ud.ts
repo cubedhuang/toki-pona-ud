@@ -58,10 +58,22 @@ interface Info extends Context {
 	adverb?: boolean;
 	/** A head with a pi phrase of its own (kalama sin pi ante lili). */
 	possessed?: boolean;
+	/** The head of a pi phrase with modifiers of its own (nasin pi kama suno). */
+	grouped?: boolean;
+	/** A modifier in quotation marks of its own (nimi “pakala”). */
+	mention?: boolean;
 }
 
-// Words that head a pi phrase of degree rather than possession.
-const DEGREES = new Set(["mute", "lili"]);
+// Words that head a pi phrase of degree rather than possession: ona li pona
+// pi wawa suli keeps pona an adjective.
+const DEGREES = new Set(["mute", "lili", "suli", "wawa"]);
+
+// Modifiers that leave the head of a pi phrase an adjective, as degrees
+// (pi pona mute, jan pi pona suli, tomo pi suli wawa, pi suwi taso), and the
+// senses an adjective is described by (pi pona lukin "good-looking", pi ike
+// sijelo).
+const GRADERS = new Set([...DEGREES, "ala", "kin", "taso"]);
+const SENSES = new Set(["lukin", "oko", "kute", "pilin", "sijelo"]);
 
 const PRONOUNS: Record<string, Record<string, string>> = {
 	mi: { Person: "1", PronType: "Prs" },
@@ -137,8 +149,9 @@ export function toUD(
 		// pi phrases are much much likely to modify nouns,
 		// like "ni li **kalama** sin pi ante lili"
 		// and "tenpo pi **pakala** pi telo sijelo"
-		// But pi mute and pi lili group a degree, on verbs and adjectives too:
-		// mi lape pi mute ike, ona li toki pi lili taso.
+		// But pi mute, pi lili, pi suli and pi wawa group a degree, on verbs
+		// and adjectives too: mi lape pi mute ike, ona li toki pi lili taso,
+		// ona li pona pi wawa suli.
 		if (
 			tree.label === "phrase" &&
 			tree.children.some(
@@ -150,6 +163,12 @@ export function toUD(
 			)
 		) {
 			info.get(head)!.possessed = true;
+		}
+		// The head of a pi phrase with content modifiers of its own heads a
+		// noun phrase, "of the arrival of the sun": nasin pi kama suno, ijo pi
+		// wile mi, kiwen pi suli ni.
+		if (tree.label === "pi" && gradesNoun(tree.children[tree.head]!)) {
+			info.get(head)!.grouped = true;
 		}
 
 		let firstObject: Word | undefined;
@@ -166,6 +185,12 @@ export function toUD(
 				let deprel = relation(tree, member, dependent);
 				if (tree.label === "& clauses") lastClause = dependent;
 				let to = head;
+				if (sharesPreverb(tree, i)) {
+					to =
+						[...info].find(
+							([, d]) => d.head === head && d.deprel === "xcomp",
+						)?.[0] ?? head;
+				}
 				// Repeated `e` coordinates the objects.
 				if (deprel === "obj") {
 					cluster = undefined;
@@ -214,18 +239,27 @@ export function toUD(
 	// in jan pi pona mute. Function words inside a modifier, like pi, keep
 	// their own tags.
 	const upos = new Map<Word, string>();
+	for (const word of mentions(info, tokens)) info.get(word)!.mention = true;
 	function resolve(word: Word): string {
 		const known = upos.get(word);
 		if (known) return known;
 		const i = info.get(word)!;
 		let tag: string;
-		if (
+		// A word or phrase in quotation marks names what the noun before it
+		// is: nimi “pakala” "the word pakala", sitelen "X". It is appos, like
+		// a gloss in brackets, and a nominal, whatever the word is in use.
+		if (i.mention && ["NOUN", "PROPN"].includes(resolve(i.head!))) {
+			tag = mentionUpos(word);
+			i.deprel = "appos";
+		} else if (
 			i.slot === "modifier" &&
 			(word.role === "content" || word.role === "emphasis")
 		) {
 			const head = info.get(i.head!)!;
 			tag =
-				word.role === "content" && i.possessed && canBeNoun(word)
+				word.role === "content" &&
+				((i.possessed && canBeNoun(word)) ||
+					(i.grouped && canBeNominal(word)))
 					? "NOUN"
 					: modifierUpos(
 							word,
@@ -287,13 +321,12 @@ export function toUD(
 	}
 
 	// A determiner can't head a pi group (pi ale), since determiners have no
-	// dependents: there it is the noun "everything" or "nothing", or a pronoun
-	// (pi ni).
+	// dependents: there it is the pronoun "everything", "nothing" or "this"
+	// (pi ale, pi ala, pi ni).
 	for (const [word, i] of info) {
 		if (word.role !== "regrouper" || upos.get(i.head!) !== "DET") continue;
 		const head = i.head!;
-		const text = head.text.toLowerCase();
-		upos.set(head, ["ale", "ali", "ala"].includes(text) ? "NOUN" : "PRON");
+		upos.set(head, "PRON");
 		const headInfo = info.get(head)!;
 		if (headInfo.deprel === "det") headInfo.deprel = "nmod";
 	}
@@ -305,7 +338,10 @@ export function toUD(
 		[...info]
 			.filter(
 				([w, i]) =>
-					i.slot === "modifier" && w.role === "content" && i.head,
+					i.slot === "modifier" &&
+					w.role === "content" &&
+					i.head &&
+					i.deprel !== "appos",
 			)
 			.sort(([a], [b]) => a.position - b.position),
 		([, i]) => i.head!,
@@ -650,6 +686,88 @@ function nounPhraseBefore(
 	return nominal;
 }
 
+/**
+ * Modifiers whose words, with their own dependents, are exactly what a pair
+ * of quotation marks right after the head encloses: “pakala” in nimi
+ * “pakala”, toki in nimi “toki pona”.
+ */
+function mentions(info: Map<Word, Info>, tokens: readonly string[]): Word[] {
+	const dependents = Map.groupBy(
+		[...info].filter(([, i]) => i.head),
+		([, i]) => i.head!,
+	);
+	const span = (word: Word): number[] => [
+		word.position,
+		...(dependents.get(word) ?? []).flatMap(([w]) => span(w)),
+	];
+	return [...info]
+		.filter(([word, i]) => {
+			if (i.slot !== "modifier" || !i.head || word.role !== "content") {
+				return false;
+			}
+			const positions = span(word).sort((a, b) => a - b);
+			const first = positions[0]!;
+			const last = positions.at(-1)!;
+			const open = tokens[first - 1] ?? "";
+			return (
+				last - first === positions.length - 1 &&
+				QUOTES.has(open) &&
+				PAIRS[open] === tokens[last + 1] &&
+				i.head.position < first - 1
+			);
+		})
+		.map(([word]) => word);
+}
+
+function mentionUpos(word: Word): string {
+	const text = word.text.toLowerCase();
+	if (word.name) return "PROPN";
+	if (/^\p{N}/u.test(text)) return "NUM";
+	if (text in PRONOUNS || ["ale", "ali", "ala"].includes(text)) {
+		return "PRON";
+	}
+	return "NOUN";
+}
+
+/**
+ * Whether the head of `phrase`, the phrase after pi, has a modifier that
+ * makes it a noun: one that isn't a degree (pi pona mute), or a sense of an
+ * adjective (pi pona lukin).
+ */
+function gradesNoun(phrase: Tree): boolean {
+	const head = headWord(phrase);
+	const adjective = lexicon[head.text.toLowerCase()]?.[0] === "ADJECTIVE";
+	const modifiers: Tree[] = [];
+	let at = phrase;
+	while (at.type === "phrase" && at.label === "phrase") {
+		const head = at.head;
+		modifiers.push(...at.children.filter((_, i) => i !== head));
+		at = at.children[head!]!;
+	}
+	return modifiers.some((modifier) => {
+		const word = headWord(modifier);
+		const text = word.text.toLowerCase();
+		if (word.role !== "content" || GRADERS.has(text)) return false;
+		return !(adjective && SENSES.has(text));
+	});
+}
+
+/**
+ * Whether `word` can head a noun phrase: a noun, or a verb as its action
+ * (kama "arrival").
+ */
+function canBeNominal(word: Word): boolean {
+	const classes = lexicon[word.text.toLowerCase()] ?? [];
+	return (
+		!word.name &&
+		!/^\p{N}/u.test(word.text) &&
+		!(word.text.toLowerCase() in PRONOUNS) &&
+		// pi ale ni is the pronoun "all of this", as pi ale is.
+		!["ale", "ali", "ala"].includes(word.text.toLowerCase()) &&
+		classes.some((c) => ["NOUN", "VERB", "PRE-VERB"].includes(c))
+	);
+}
+
 /** Whether the lexicon gives `word` a noun sense. */
 function canBeNoun(word: Word): boolean {
 	return !word.name && !!lexicon[word.text.toLowerCase()]?.includes("NOUN");
@@ -750,6 +868,29 @@ function gappedObjects(tree: Tree): Set<Tree> {
 	return gapped;
 }
 
+/**
+ * Whether predicate `index` of `& predicates` is an option, after anu, for
+ * the complement of the first predicate's preverb: in mi ken pimeja anu walo,
+ * walo is an option for pimeja, not for ken pimeja. A preverb of its own
+ * (ken pimeja anu ken walo) and anu seme keep the option on the first
+ * predicate.
+ */
+function sharesPreverb(tree: Phrase, index: number): boolean {
+	if (tree.label !== "& predicates" || index === 0) return false;
+	const option = tree.children[index]!;
+	const first = tree.children[0]!;
+	if (option.type !== "phrase" || first.type !== "phrase") return false;
+	const [marker, content] = option.children;
+	return (
+		marker?.type === "word" &&
+		marker.role === "disjunct_marker" &&
+		!(content?.type === "phrase" && content.label === "preverb_phrase") &&
+		headWord(option).text.toLowerCase() !== "seme" &&
+		first.children[first.head!]?.type === "phrase" &&
+		(first.children[first.head!] as Phrase).label === "preverb_phrase"
+	);
+}
+
 /** Children of a headless group each depend on the enclosing phrase's head. */
 function members(tree: Tree): Tree[] {
 	return tree.type === "phrase" && tree.head === null
@@ -824,7 +965,8 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 		case "e":
 			return "obj";
 		case "preposition_phrase":
-			return "obl";
+			// nasin usawi lon lipu ni li sin
+			return parent.label === "subject" ? "nmod" : "obl";
 		case "context_phrase":
 			return "obl";
 		case "context_clause":
@@ -883,6 +1025,17 @@ function uposOf(word: Word, info: Info): string {
 	if (/^\p{N}/u.test(text)) return "NUM";
 	if (info.adverb) return "ADV";
 	if (text in PRONOUNS) return "PRON";
+	// ale "everything" and ala "nothing" heading a phrase are pronouns, as
+	// English everything and nothing are, and as ni is a pronoun there but a
+	// determiner as a modifier. Alone, they keep their first sense, so ala.
+	// is still the answer "no".
+	if (
+		["ale", "ali", "ala"].includes(text) &&
+		info.slot === "nominal" &&
+		!info.fragment
+	) {
+		return "PRON";
+	}
 	if (info.slot === "transitive") return "VERB";
 	if (info.slot === "intransitive") {
 		// The intransitive predicate keeps its lexical class: its first verb or
@@ -955,8 +1108,8 @@ function modifierUpos(
 	// ala negates a predicate (mi moku ala, mi jan ala) like English not, and
 	// a nominal (jan ala li kama) like no, a determiner.
 	if (text === "ala") return verbal || predicate ? "ADV" : "DET";
-	// Like English also and even, on any head.
-	if (text === "kin") return "ADV";
+	// Like English also, even and only, on any head: ona taso "only them".
+	if (text === "kin" || text === "taso") return "ADV";
 	if (verbal) return "ADV";
 	if (text === "ni" || text === "seme") return "DET";
 	if (text in PRONOUNS) return "PRON";
@@ -1004,9 +1157,11 @@ function featsOf(word: Word, upos: string, info: Info): Record<string, string> {
 		return { Mood: info.imperative ? "Imp" : "Opt" };
 	}
 	if (text === "ala") {
-		return upos === "DET" ? { PronType: "Neg" } : { Polarity: "Neg" };
+		return ["DET", "PRON"].includes(upos)
+			? { PronType: "Neg" }
+			: { Polarity: "Neg" };
 	}
-	if ((text === "ale" || text === "ali") && upos === "DET") {
+	if ((text === "ale" || text === "ali") && ["DET", "PRON"].includes(upos)) {
 		return { PronType: "Tot" };
 	}
 	if (upos === "PRON") return { ...(PRONOUNS[text] ?? { PronType: "Prs" }) };
@@ -1046,9 +1201,14 @@ export function featuresFor(
 		}
 	}
 	if (text === "ala") {
-		return token.upos === "DET" ? { PronType: "Neg" } : { Polarity: "Neg" };
+		return ["DET", "PRON"].includes(token.upos)
+			? { PronType: "Neg" }
+			: { Polarity: "Neg" };
 	}
-	if ((text === "ale" || text === "ali") && token.upos === "DET") {
+	if (
+		(text === "ale" || text === "ali") &&
+		["DET", "PRON"].includes(token.upos)
+	) {
 		return { PronType: "Tot" };
 	}
 	if (token.upos === "PRON" || token.upos === "DET") {
@@ -1094,6 +1254,8 @@ function skipped(
 	}
 	return { ...token, upos: "X", feats: { Foreign: "Yes" }, deprel: "dep" };
 }
+
+const QUOTES = new Set(["“", "‘", "„", "‚", "«", "‹", "「", "『", '"', "'"]);
 
 const PAIRS: Record<string, string> = {
 	"(": ")",

@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p22-s3\n# text = weka ijo o lon tan ken taso.\n1\tweka\tweka\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tijo\tijo\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tlon\tlon\tADJ\t_\t_\t0\troot\t_\t_\n5\ttan\ttan\tADP\t_\t_\t6\tcase\t_\t_\n6\tken\tken\tNOUN\t_\t_\t4\tobl\t_\t_\n7\ttaso\ttaso\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p22-s3\n# text = weka ijo o lon tan ken taso.\n1\tweka\tweka\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tijo\tijo\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tlon\tlon\tADJ\t_\t_\t0\troot\t_\t_\n5\ttan\ttan\tADP\t_\t_\t6\tcase\t_\t_\n6\tken\tken\tNOUN\t_\t_\t4\tobl\t_\t_\n7\ttaso\ttaso\tADV\t_\t_\t6\tadvmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T02:13:30.664Z"
 }

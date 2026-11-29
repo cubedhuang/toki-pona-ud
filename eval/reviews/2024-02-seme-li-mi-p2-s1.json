@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2024-02-seme-li-mi-p2-s1\n# text = luka mi li sama palisa, li tawa sike\n1\tluka\tluka\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tsama\tsama\tADP\t_\t_\t5\tcase\t_\t_\n5\tpalisa\tpalisa\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tsike\tsike\tNOUN\t_\t_\t5\tconj\t_\t_\n\n",
+	"tree": "# sent_id = 2024-02-seme-li-mi-p2-s1\n# text = luka mi li sama palisa, li tawa sike\n1\tluka\tluka\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tsama\tsama\tADP\t_\t_\t5\tcase\t_\t_\n5\tpalisa\tpalisa\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t8\tpunct\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\ttawa\ttawa\tVERB\t_\t_\t5\tconj\t_\t_\n9\tsike\tsike\tADV\t_\t_\t8\tadvmod\t_\t_\n\n",
 	"reviewed": "2026-11-29T02:13:37.794Z"
 }

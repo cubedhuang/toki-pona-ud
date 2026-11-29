@@ -42,7 +42,6 @@ Utterance -> Sentence {% id %}
 Utterance -> Vocative Utterance {% makeNode("main", 1) %}
 # requires a pause, as in "mi sona, ilo nanpa o"
 Utterance -> Sentence Vocative {% afterPause(makeNode("main", 0)) %}
-# toki! and toki, ale o!
 Utterance -> WordInterjection {% id %}
 Utterance -> WordInterjection Utterance {% makeNode("clause", 1) %}
 
@@ -70,10 +69,13 @@ Context -> Clause<strict> WordContextMarker {% makeNode("context_clause", 0) %}
 
 # P {any/strict} is whether or not a predicate is required
 Clause<any> -> GeneralSubject {% id %}
+Clause<any> -> SubjectWithPrepositions {% id %}
 Clause<P> -> MarkedSubject Predicates<li> {% makeNode("clause_marked_subject", 1) %}
 Clause<P> -> (UnmarkedSubject {% makeNode("subject", 0) %}) Predicates<none> {% makeNode("clause_unmarked_subject", 1) %}
 Clause<P> -> (EmphasizedUnmarkedSubject {% makeNode("subject", 0) %}) Predicates<none> {% makeNode("clause_unmarked_subject", 1) %}
 Clause<P> -> GeneralSubject Predicates<o> {% makeNode("clause_optative", 1) %}
+Clause<P> -> SubjectWithPrepositions Predicates<li> {% makeNode("clause_marked_subject", 1) %}
+Clause<P> -> SubjectWithPrepositions Predicates<o> {% makeNode("clause_optative", 1) %}
 Clause<P> -> Predicates<o> {% makeNode("clause_imperative", 0) %}
 
 GeneralSubject -> MarkedSubject {% id %}
@@ -82,6 +84,9 @@ GeneralSubject -> UnmarkedSubject {% id %}
 MarkedSubject -> WordMarkedSubjectHead {% makeNode("subject", 0) %}
 MarkedSubject -> PiPhrase<multiple> {% makeNode("subject", 0) %}
 MarkedSubject -> MultipleSubjects<none> {% id %}
+
+# nonstandard in a normal sentence but it happens
+SubjectWithPrepositions -> Phrase Prepositions {% makeNode("subject", 0) %}
 
 # M {none/marked} is whether or not the subject is preceded by "en"
 MultipleSubjects<none> -> (Phrase {% makeNode("subject", 0) %}) MultipleSubjects<marked> {% makeCoordination("& subjects") %}

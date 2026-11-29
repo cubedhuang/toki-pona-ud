@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2021-08-mi-seli-p4-s1\n# text = mi jo e nasin wan taso.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t2\tobj\t_\t_\n5\twan\twan\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n6\ttaso\ttaso\tADJ\t_\t_\t4\tamod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2021-08-mi-seli-p4-s1\n# text = mi jo e nasin wan taso.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t2\tobj\t_\t_\n5\twan\twan\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n6\ttaso\ttaso\tADV\t_\t_\t4\tadvmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T05:27:07.411Z"
 }

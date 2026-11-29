@@ -16,7 +16,7 @@ import {
 	TokiPonaLexer,
 } from "./lex.js";
 import { headWord, isModifier, words } from "./tree.js";
-import type { PhraseLabel, Tree, Word } from "./types.js";
+import type { Phrase, PhraseLabel, Tree, Word } from "./types.js";
 import { lexicon } from "./wordClasses.js";
 
 export interface Result {
@@ -220,6 +220,80 @@ function isCountedPronoun(subject: Tree): boolean {
 	);
 }
 
+/** The preposition phrases of `tree`, one or a list of them. */
+function prepositionList(tree: Tree): Tree[] {
+	if (tree.type !== "phrase") return [];
+	if (tree.label === "& prepositions") return tree.children;
+	return tree.label === "preposition_phrase" ? [tree] : [];
+}
+
+// Degrees, "again" and "only", which modify a preposition used as a verb or
+// adjective: sama mute "very alike", lon mute "be plentiful", kama lon sin,
+// ni li lon taso "it only exists".
+const DEGREES = new Set(["mute", "lili", "sin", "taso"]);
+// How something moves, after the verb tawa: o tawa pona "fare well", tenpo li
+// tawa suli, suno li awen tawa sama. Not tawa pakala "go to ruin", a
+// destination.
+const MANNERS = new Set([
+	...DEGREES,
+	"sike",
+	"wawa",
+	"weka",
+	"nasa",
+	"suli",
+	"ike",
+	"pona",
+	"sama",
+	"suwi",
+]);
+
+/**
+ * Whether `tree`, or the first of a list of preposition phrases, is a
+ * preposition with only a degree (sama mute), or tawa with noka or a manner
+ * (tawa sike).
+ */
+function isPrepositionManner(tree: Tree): boolean {
+	if (tree.type !== "phrase") return false;
+	if (tree.label === "& prepositions") {
+		return isPrepositionManner(tree.children[0]!);
+	}
+	if (tree.label !== "preposition_phrase") return false;
+	const preposition = leftmostWord(tree.children[0]!).text.toLowerCase();
+	const object = tree.children[1]!;
+	const head = headWord(object).text.toLowerCase();
+	const bare = object.type === "word" ? head : undefined;
+	// Also with a later preposition phrase read into the degree (lon mute lon
+	// tomo poki), but not with a real object after it: sama lili kulupu Epesi.
+	const [, next] = words(object);
+	if (
+		DEGREES.has(head) &&
+		(bare !== undefined ||
+			(next !== undefined && prepositions.has(next.text.toLowerCase())))
+	) {
+		return true;
+	}
+	return (
+		preposition === "tawa" &&
+		(head === "noka" || (bare !== undefined && MANNERS.has(bare)))
+	);
+}
+
+/** Whether `phrase` is the verb tawa with a manner only: tawa sike, tawa noka. */
+function isMovingManner(phrase: Phrase): boolean {
+	const [verb] = phrase.children;
+	if (verb?.type !== "phrase" || verb.label !== "phrase") return false;
+	const [head, manner, ...rest] = verb.children;
+	return (
+		phrase.children.length === 1 &&
+		rest.length === 0 &&
+		head?.type === "word" &&
+		head.text.toLowerCase() === "tawa" &&
+		manner?.type === "word" &&
+		(MANNERS.has(manner.text.toLowerCase()) ||
+			manner.text.toLowerCase() === "noka")
+	);
+}
+
 function scoreTree(tree: Tree, modifier = false): number {
 	if (tree.type === "word") {
 		if (tree.role === "sentence_starter") return 1;
@@ -255,6 +329,17 @@ function scoreTree(tree: Tree, modifier = false): number {
 			score -= 1.5;
 		}
 
+		// The same for lukin before a bare word, with no object: meli li lukin
+		// sewi "looks up", mi lukin lili "I look a little". With an object,
+		// lukin pona e is still "try to fix".
+		if (
+			preverb.text.toLowerCase() === "lukin" &&
+			!classes.includes("VERB") &&
+			words(tree.children[1]!).length === 1
+		) {
+			score -= 1.5;
+		}
+
 		const complement = tree.children[1]!;
 		const verbPrepositions = VERB_PREPOSITIONS[preverb.text.toLowerCase()];
 		if (
@@ -262,7 +347,9 @@ function scoreTree(tree: Tree, modifier = false): number {
 			complement.type === "phrase" &&
 			(complement.label === "verb_phrase_prepositional" ||
 				(complement.label === "verb_phrase_intransitive" &&
-					words(complement).length > 1)) &&
+					words(complement).length > 1 &&
+					// kama tawa lili "start moving a little"
+					!isMovingManner(complement))) &&
 			verbPrepositions.includes(
 				leftmostWord(complement).text.toLowerCase(),
 			)
@@ -277,6 +364,49 @@ function scoreTree(tree: Tree, modifier = false): number {
 		const first = leftmostWord(tree.children[1]!);
 		if (prepositions.has(first.text.toLowerCase())) score -= 1;
 	}
+
+	// In a subject, tawa and sama are much more often modifiers than
+	// prepositions: tomo tawa waso "airplane", sitelen tawa ona "their video",
+	// jan sama mi "my sibling". lon, tan and kepeken start preposition phrases
+	// there: kasi lon poka telo, jan tan ma Nijon.
+	if (tree.label === "subject") {
+		const phrases = tree.children.slice(1).flatMap(prepositionList);
+		for (const child of phrases) {
+			const preposition = leftmostWord(child).text.toLowerCase();
+			if (preposition === "tawa" || preposition === "sama") score -= 1.5;
+		}
+		// Not on mi or sina, which take a predicate without li (mi taso ala,
+		// tan ni), or on a preposition, which starts a phrase of its own (lon
+		// sewi, lon ma kin).
+		const head = headWord(tree.children[0]!).text.toLowerCase();
+		if (
+			phrases.length > 0 &&
+			(PRONOUNS_COUNTED.has(head) || prepositions.has(head))
+		) {
+			score -= 2;
+		}
+	}
+
+	// As a predicate or after a preverb, tawa noka is "walk", the verb tawa
+	// with noka, not "to the foot": mi tawa noka, mi wile tawa noka. All 58
+	// such readings with the preposition in poki were wrong. So is tawa with a
+	// word for how something moves (wile tawa sike "rotate", open tawa wawa,
+	// ken tawa weka "go away"), and any preposition with only a degree (ona li
+	// sama mute "they're very alike", ijo li lon mute, kama lon sin). After
+	// an object or another verb they can still be preposition phrases: pana e
+	// ijo tawa noka ona, ni li pona tawa mute "good for many". tawa sewi and
+	// tawa anpa "upward, downward" stay preposition phrases, as do tawa tomo,
+	// tawa pona, tawa musi "for fun", lon weka and kepeken wawa.
+	const firstPreposition =
+		tree.label === "verb_phrase_prepositional"
+			? tree.children[0]
+			: tree.label === "verb_phrase_intransitive" &&
+				  (
+						lexicon[leftmostWord(tree).text.toLowerCase()] ?? []
+				  ).includes("PRE-VERB")
+				? tree.children[1]
+				: undefined;
+	if (firstPreposition && isPrepositionManner(firstPreposition)) score -= 2;
 
 	// A sentence of only a preposition phrase has a noun or pronoun as its
 	// object (tan seme?, sama ni), not an adjective: tawa pona! is a farewell,

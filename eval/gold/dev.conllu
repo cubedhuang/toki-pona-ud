@@ -114,7 +114,7 @@
 # construction = pi-ale
 1	poka	poka	NOUN	_	_	9	obl	_	_
 2	pi	pi	PART	_	_	3	mark	_	_
-3	ale	ale	NOUN	_	_	1	nmod	_	_
+3	ale	ale	PRON	_	PronType=Tot	1	nmod	_	_
 4	ni	ni	DET	_	PronType=Dem	3	det	_	_
 5	la	la	ADP	_	_	1	case	_	SpaceAfter=No
 6	,	,	PUNCT	_	_	1	punct	_	_
@@ -125,7 +125,7 @@
 11	li	li	AUX	_	Mood=Ind	12	aux	_	_
 12	awen	awen	VERB	_	_	9	conj	_	_
 13	e	e	ADP	_	_	14	case	_	_
-14	ale	ale	NOUN	_	_	12	obj	_	_
+14	ale	ale	PRON	_	PronType=Tot	12	obj	_	_
 15	insa	insa	ADJ	_	_	14	amod	_	SpaceAfter=No
 16	.	.	PUNCT	_	_	9	punct	_	_
 
@@ -194,7 +194,7 @@
 19	kepeken	kepeken	ADP	_	_	20	case	_	_
 20	toki	toki	NOUN	_	_	14	obl	_	_
 21	pona	pona	ADJ	_	_	20	amod	_	_
-22	taso	taso	ADJ	_	_	20	amod	_	SpaceAfter=No
+22	taso	taso	ADV	_	_	20	advmod	_	SpaceAfter=No
 23	.	.	PUNCT	_	_	12	punct	_	_
 
 # sent_id = 2021-06-nasin-juni-pi-ilo-kon-p7-s3

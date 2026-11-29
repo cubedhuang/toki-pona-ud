@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2024-08-mi-jan-p247-s1\n# text = ijo mute li lon ale.\n1\tijo\tijo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tale\tale\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2024-08-mi-jan-p247-s1\n# text = ijo mute li lon ale.\n1\tijo\tijo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tale\tale\tPRON\t_\tPronType=Tot\t0\troot\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T01:23:20.044Z"
 }

@@ -11,6 +11,6 @@
 	},
 	"note": "",
 	"verdict": "errors",
-	"tree": "# sent_id = 2021-12-tenpo-santa-li-kama-p3-s1\n# text = tenpo Santa li kama a, la ale tomo la ala li tawa.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tSanta\tSanta\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t13\tadvcl\t_\t_\n5\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n8\tale\tale\tNOUN\t_\t_\t13\tobl\t_\t_\n9\ttomo\ttomo\tADJ\t_\t_\t8\tamod\t_\t_\n10\tla\tla\tADP\t_\t_\t8\tcase\t_\t_\n11\tala\tala\tNOUN\t_\tPolarity=Neg\t13\tnsubj\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2021-12-tenpo-santa-li-kama-p3-s1\n# text = tenpo Santa li kama a, la ale tomo la ala li tawa.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tSanta\tSanta\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t13\tadvcl\t_\t_\n5\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n8\tale\tale\tNOUN\t_\t_\t13\tobl\t_\t_\n9\ttomo\ttomo\tADJ\t_\t_\t8\tamod\t_\t_\n10\tla\tla\tADP\t_\t_\t8\tcase\t_\t_\n11\tala\tala\tPRON\t_\tPronType=Neg\t13\tnsubj\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T01:55:43.395Z"
 }
