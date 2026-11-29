@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-nasin-telo-suli-nile-p2-s10",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-nasin-telo-suli-nile-p2-s10\n# text = nasin Nile laso li nasin lili, li jo e telo suli.\n1\tnasin\tnasin\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tNile\tNile\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tlaso\tlaso\tADJ\t_\t_\t1\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tnasin\tnasin\tNOUN\t_\t_\t0\troot\t_\t_\n6\tlili\tlili\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tjo\tjo\tVERB\t_\t_\t5\tconj\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\ttelo\ttelo\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tsuli\tsuli\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:45:23.757Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-08-wawa-pi-pakala-pona-p2-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-08-wawa-pi-pakala-pona-p2-s4\n# text = taso, ona li suli nanpa wan li wile e wawa mute lon tenpo mute.\n1\ttaso\ttaso\tCCONJ\t_\t_\t5\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\t_\n6\tnanpa\tnanpa\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\twan\twan\tNUM\t_\tNumType=Ord\t6\tnummod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\twile\twile\tVERB\t_\t_\t5\tconj\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\twawa\twawa\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tmute\tmute\tADJ\t_\t_\t11\tamod\t_\t_\n13\tlon\tlon\tADP\t_\t_\t14\tcase\t_\t_\n14\ttenpo\ttenpo\tNOUN\t_\t_\t9\tobl\t_\t_\n15\tmute\tmute\tADJ\t_\t_\t14\tamod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:01:34.641Z"
+}

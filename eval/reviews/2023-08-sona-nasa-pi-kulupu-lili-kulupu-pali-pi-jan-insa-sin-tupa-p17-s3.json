@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p17-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p17-s3\n# text = mama mute pi jan insa li pali lon nasin ni.\n1\tmama\tmama\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tinsa\tinsa\tADJ\t_\t_\t4\tamod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n8\tlon\tlon\tADP\t_\t_\t9\tcase\t_\t_\n9\tnasin\tnasin\tNOUN\t_\t_\t7\tobl\t_\t_\n10\tni\tni\tDET\t_\tPronType=Dem\t9\tdet\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:23:34.048Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-moku-pi-telo-loje-p3-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-moku-pi-telo-loje-p3-s3\n# text = jan li lon poka nasin, o pini e tawa!”\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\tlon\tlon\tADP\t_\t_\t4\tcase\t_\t_\n4\tpoka\tpoka\tNOUN\t_\t_\t0\troot\t_\t_\n5\tnasin\tnasin\tNOUN\t_\t_\t4\tnmod\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t8\tpunct\t_\t_\n7\to\to\tAUX\t_\tMood=Opt\t8\taux\t_\t_\n8\tpini\tpini\tVERB\t_\t_\t4\tconj\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\ttawa\ttawa\tNOUN\t_\t_\t8\tobj\t_\tSpaceAfter=No\n11\t!\t!\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n12\t”\t”\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:01:59.366Z"
+}

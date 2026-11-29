@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-monsuta-loje-p4-s75",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-monsuta-loje-p4-s75\n# text = “o pilin pona lon jan pona sin sina.\n1\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\to\to\tAUX\t_\tMood=Imp\t3\taux\t_\t_\n3\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n4\tpona\tpona\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t3\tobl\t_\t_\n7\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n8\tsin\tsin\tADJ\t_\t_\t6\tamod\t_\t_\n9\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tnmod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:22:22.518Z"
+}

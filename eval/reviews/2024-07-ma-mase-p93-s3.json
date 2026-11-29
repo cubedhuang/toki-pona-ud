@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-ma-mase-p93-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-ma-mase-p93-s3\n# text = ante la sina wile toki e ijo ante la sina ken.\n1\tante\tante\tADV\t_\t_\t11\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n4\twile\twile\tVERB\t_\t_\t11\tadvcl\t_\t_\n5\ttoki\ttoki\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tijo\tijo\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tante\tante\tADJ\t_\t_\t7\tamod\t_\t_\n9\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n10\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t11\tnsubj\t_\t_\n11\tken\tken\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:01:20.908Z"
+}

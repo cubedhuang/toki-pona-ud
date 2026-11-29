@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-ni-li-pona-tawa-sina-la-ni-kin-li-pona-p4-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-ni-li-pona-tawa-sina-la-ni-kin-li-pona-p4-s4\n# text = nasin nanpa tu la wile pi jan sama li sama wile sina.\n1\tnasin\tnasin\tNOUN\t_\t_\t11\tobl\t_\t_\n2\tnanpa\tnanpa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\ttu\ttu\tNUM\t_\tNumType=Ord\t2\tnummod\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n5\twile\twile\tNOUN\t_\t_\t11\tnsubj\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t5\tnmod\t_\t_\n8\tsama\tsama\tADJ\t_\t_\t7\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n10\tsama\tsama\tADP\t_\t_\t11\tcase\t_\t_\n11\twile\twile\tNOUN\t_\t_\t0\troot\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t11\tnmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:53:49.195Z"
+}

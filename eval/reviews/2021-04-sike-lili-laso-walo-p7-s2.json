@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-04-sike-lili-laso-walo-p7-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-sike-lili-laso-walo-p7-s2\n# text = sona mun li weka e pilin suli li pona e jan.\n1\tsona\tsona\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmun\tmun\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tweka\tweka\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tpilin\tpilin\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tsuli\tsuli\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpona\tpona\tVERB\t_\t_\t4\tconj\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t9\tobj\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:15:06.899Z"
+}

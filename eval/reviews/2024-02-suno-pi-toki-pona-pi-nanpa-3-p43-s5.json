@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-02-suno-pi-toki-pona-pi-nanpa-3-p43-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-02-suno-pi-toki-pona-pi-nanpa-3-p43-s5\n# text = tenpo pini la jan li toki kepeken tenpo suli.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t6\tobl\t_\t_\n2\tpini\tpini\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n7\tkepeken\tkepeken\tADP\t_\t_\t8\tcase\t_\t_\n8\ttenpo\ttenpo\tNOUN\t_\t_\t6\tobl\t_\t_\n9\tsuli\tsuli\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:11:08.168Z"
+}

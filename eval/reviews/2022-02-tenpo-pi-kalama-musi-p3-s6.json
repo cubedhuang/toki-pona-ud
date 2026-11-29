@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-tenpo-pi-kalama-musi-p3-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-tenpo-pi-kalama-musi-p3-s6\n# text = jan pi ante kin li pakala e ona lon tenpo sike ante mute.\n1\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n4\tkin\tkin\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tpakala\tpakala\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t6\tobj\t_\t_\n9\tlon\tlon\tADP\t_\t_\t10\tcase\t_\t_\n10\ttenpo\ttenpo\tNOUN\t_\t_\t6\tobl\t_\t_\n11\tsike\tsike\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tante\tante\tADJ\t_\t_\t10\tamod\t_\t_\n13\tmute\tmute\tADJ\t_\t_\t10\tamod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:03:17.359Z"
+}

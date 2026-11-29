@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p1225-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p1225-s3\n# text = sina pilin pona li lukin ala e jan ante nasa!\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n3\tpona\tpona\tADV\t_\t_\t2\tadvmod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tlukin\tlukin\tVERB\t_\t_\t2\tconj\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t5\tobj\t_\t_\n9\tante\tante\tADJ\t_\t_\t8\tamod\t_\t_\n10\tnasa\tnasa\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n11\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:22:10.157Z"
+}

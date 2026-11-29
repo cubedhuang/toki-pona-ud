@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-05-mi-lukin-e-nimi-mute-pi-kon-wan-p12-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-05-mi-lukin-e-nimi-mute-pi-kon-wan-p12-s2\n# text = ‘mi olin e jan lili.\n1\t‘\t‘\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n3\tolin\tolin\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tlili\tlili\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:08:50.046Z"
+}

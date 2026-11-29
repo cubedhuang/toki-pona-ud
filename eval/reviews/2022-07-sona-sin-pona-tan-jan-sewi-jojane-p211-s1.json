@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p211-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p211-s1\n# text = tan ni la, jan Pilato li pana e jan Jesu tawa ona mute, tawa ni:\n1\ttan\ttan\tADP\t_\t_\t2\tcase\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t8\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n6\tPilato\tPilato\tPROPN\t_\t_\t5\tcompound\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t8\tobj\t_\t_\n11\tJesu\tJesu\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\ttawa\ttawa\tADP\t_\t_\t13\tcase\t_\t_\n13\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tobl\t_\t_\n14\tmute\tmute\tADJ\t_\t_\t13\tamod\t_\tSpaceAfter=No\n15\t,\t,\tPUNCT\t_\t_\t13\tpunct\t_\t_\n16\ttawa\ttawa\tADP\t_\t_\t17\tcase\t_\t_\n17\tni\tni\tPRON\t_\tPronType=Dem\t8\tobl\t_\tSpaceAfter=No\n18\t:\t:\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:01:08.514Z"
+}

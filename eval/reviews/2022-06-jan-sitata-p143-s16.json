@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p143-s16",
+	"tokens": {},
+	"note": "I'm tagging this as errors for now just to talk about it: should these repeated prepositions be coordinated with each other? i'm not sure if there's a semantic difference so i think this should be fine",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-06-jan-sitata-p143-s16\n# text = sina kama sona e ni tan alasa sina, tan nasin sina, tan toki sina, tan awen, tan sona ale ·\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\tsona\tsona\tVERB\t_\t_\t2\txcomp\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tni\tni\tPRON\t_\tPronType=Dem\t3\tobj\t_\t_\n6\ttan\ttan\tADP\t_\t_\t7\tcase\t_\t_\n7\talasa\talasa\tNOUN\t_\t_\t3\tobl\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t7\tnmod\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t7\tpunct\t_\t_\n10\ttan\ttan\tADP\t_\t_\t11\tcase\t_\t_\n11\tnasin\tnasin\tNOUN\t_\t_\t3\tobl\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t11\tnmod\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t11\tpunct\t_\t_\n14\ttan\ttan\tADP\t_\t_\t15\tcase\t_\t_\n15\ttoki\ttoki\tNOUN\t_\t_\t3\tobl\t_\t_\n16\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t15\tnmod\t_\tSpaceAfter=No\n17\t,\t,\tPUNCT\t_\t_\t15\tpunct\t_\t_\n18\ttan\ttan\tADP\t_\t_\t19\tcase\t_\t_\n19\tawen\tawen\tNOUN\t_\t_\t3\tobl\t_\tSpaceAfter=No\n20\t,\t,\tPUNCT\t_\t_\t19\tpunct\t_\t_\n21\ttan\ttan\tADP\t_\t_\t22\tcase\t_\t_\n22\tsona\tsona\tNOUN\t_\t_\t3\tobl\t_\t_\n23\tale\tale\tDET\t_\tPronType=Tot\t22\tdet\t_\t_\n24\t·\t·\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:48:39.058Z"
+}

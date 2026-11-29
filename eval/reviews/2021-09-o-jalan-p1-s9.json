@@ -1,0 +1,19 @@
+{
+	"sent_id": "2021-09-o-jalan-p1-s9",
+	"tokens": {
+		"2": {
+			"deprel": "case",
+			"upos": "ADP",
+			"head": 3
+		},
+		"3": {
+			"deprel": "nmod",
+			"upos": "PRON"
+		},
+		"4": {
+			"head": 1
+		}
+	},
+	"note": "maybe we allow subjects with prepositions before la",
+	"reviewed": "2026-11-29T07:10:59.013Z"
+}

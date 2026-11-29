@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-02-monsuta-li-lon-p7-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-02-monsuta-li-lon-p7-s8\n# text = sitelen nimi pi ma ni li jo e kon wawa ·\n1\tsitelen\tsitelen\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tnimi\tnimi\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tma\tma\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tkon\tkon\tNOUN\t_\t_\t7\tobj\t_\t_\n10\twawa\twawa\tADJ\t_\t_\t9\tamod\t_\t_\n11\t·\t·\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:48:55.357Z"
+}

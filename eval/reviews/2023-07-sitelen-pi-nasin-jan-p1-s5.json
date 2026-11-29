@@ -1,0 +1,7 @@
+{
+	"sent_id": "2023-07-sitelen-pi-nasin-jan-p1-s5",
+	"tokens": {},
+	"note": "this should be fine; maybe names in general should be allowed in the predicate as in \"nimi mi li Tani\". not sure if that'd cover this though",
+	"verdict": "should-parse",
+	"reviewed": "2026-11-29T07:28:02.889Z"
+}

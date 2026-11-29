@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p312-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p312-s2\n# text = ilo mute li lon tomo jan.\n1\tilo\tilo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t5\tnmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:03:57.620Z"
+}

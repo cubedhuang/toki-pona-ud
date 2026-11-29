@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-o-moku-pona-p6-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-o-moku-pona-p6-s5\n# text = taso jan awen ante li lukin e sina li toki e ni:\n1\ttaso\ttaso\tCCONJ\t_\t_\t6\tcc\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n3\tawen\tawen\tADJ\t_\t_\t2\tamod\t_\t_\n4\tante\tante\tADJ\t_\t_\t2\tamod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tobj\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\ttoki\ttoki\tVERB\t_\t_\t6\tconj\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tni\tni\tPRON\t_\tPronType=Dem\t10\tobj\t_\tSpaceAfter=No\n13\t:\t:\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:45:38.172Z"
+}

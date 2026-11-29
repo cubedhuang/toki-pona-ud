@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-08-kasi-utala-pi-ma-Tokono-p43-s5",
+	"tokens": {
+		"9": {
+			"deprel": "obl"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-kasi-utala-pi-ma-Tokono-p43-s5\n# text = lukin la, telo li kama ala lon tenpo suno ni.\n1\tlukin\tlukin\tNOUN\t_\t_\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\ttelo\ttelo\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\t_\n8\tlon\tlon\tADP\t_\t_\t9\tcase\t_\t_\n9\ttenpo\ttenpo\tNOUN\t_\t_\t6\tobl\t_\t_\n10\tsuno\tsuno\tNOUN\t_\t_\t9\tnmod\t_\t_\n11\tni\tni\tDET\t_\tPronType=Dem\t9\tdet\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:26:44.002Z"
+}

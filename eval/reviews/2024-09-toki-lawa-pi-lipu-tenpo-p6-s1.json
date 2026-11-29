@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-toki-lawa-pi-lipu-tenpo-p6-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-09-toki-lawa-pi-lipu-tenpo-p6-s1\n# text = 3 seme la jan li kama lon kulupu\n1\t3\t3\tNUM\t_\tNumType=Card\t6\tdiscourse\t_\t_\n2\tseme\tseme\tPRON\t_\tPronType=Int\t6\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tkulupu\tkulupu\tNOUN\t_\t_\t6\txcomp\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:15:24.410Z"
+}

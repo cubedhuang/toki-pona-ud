@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p147-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p147-s2\n# text = luka pi kalama ala la ona li toki e ni :\n1\tluka\tluka\tNOUN\t_\t_\t8\tobl\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tkalama\tkalama\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tala\tala\tDET\t_\tPronType=Neg\t3\tdet\t_\t_\n5\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tnsubj\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tni\tni\tPRON\t_\tPronType=Dem\t8\tobj\t_\t_\n11\t:\t:\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:23:15.183Z"
+}

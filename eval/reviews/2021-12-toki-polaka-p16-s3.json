@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-12-toki-polaka-p16-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-12-toki-polaka-p16-s3\n# text = “toki!”\n1\t“\t“\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n2\ttoki\ttoki\tINTJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n3\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n4\t”\t”\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:21:35.392Z"
+}

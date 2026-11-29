@@ -1,0 +1,16 @@
+{
+	"sent_id": "2026-03-poki-pi-insa-ala-li-ijo-musi-p3-s13",
+	"tokens": {
+		"3": {
+			"upos": "NOUN"
+		},
+		"4": {
+			"deprel": "nmod",
+			"upos": "PROPN"
+		}
+	},
+	"note": "not sure how to annotate 'ni li nasa ona'. \"this is their strangeness\"? \"this is what is strange about them\"? probably NOUN",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-03-poki-pi-insa-ala-li-ijo-musi-p3-s13\n# text = ni li nasa ona, ona li kepeken nasin ante wan, li sama ala ijo lon.\n1\tni\tni\tPRON\t_\tPronType=Dem\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tnasa\tnasa\tNOUN\t_\t_\t0\troot\t_\t_\n4\tona\tona\tPROPN\t_\t_\t3\tnmod\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tnsubj\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n8\tkepeken\tkepeken\tADP\t_\t_\t9\tcase\t_\t_\n9\tnasin\tnasin\tNOUN\t_\t_\t3\tparataxis\t_\t_\n10\tante\tante\tADJ\t_\t_\t9\tamod\t_\t_\n11\twan\twan\tNUM\t_\tNumType=Card\t9\tnummod\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t16\tpunct\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t16\taux\t_\t_\n14\tsama\tsama\tADP\t_\t_\t16\tcase\t_\t_\n15\tala\tala\tADV\t_\tPolarity=Neg\t14\tadvmod\t_\t_\n16\tijo\tijo\tNOUN\t_\t_\t9\tconj\t_\t_\n17\tlon\tlon\tADJ\t_\t_\t16\tamod\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:13:09.892Z"
+}

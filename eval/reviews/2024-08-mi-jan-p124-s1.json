@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-jan-p124-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-jan-p124-s1\n# text = kule li lon tomo.\n1\tkule\tkule\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\tlon\tlon\tADP\t_\t_\t4\tcase\t_\t_\n4\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:15:01.701Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-02-sitelen-pona-li-ken-ala-ken-lon-nasin-juniko-p10-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-02-sitelen-pona-li-ken-ala-ken-lon-nasin-juniko-p10-s1\n# text = a, taso sitelen sin ante li tan toki sin pali, li lon ala nasin Juniko.\n1\ta\ta\tINTJ\t_\t_\t9\tdiscourse\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\ttaso\ttaso\tCCONJ\t_\t_\t9\tcc\t_\t_\n4\tsitelen\tsitelen\tNOUN\t_\t_\t9\tnsubj\t_\t_\n5\tsin\tsin\tADJ\t_\t_\t4\tamod\t_\t_\n6\tante\tante\tADJ\t_\t_\t4\tamod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n8\ttan\ttan\tADP\t_\t_\t9\tcase\t_\t_\n9\ttoki\ttoki\tNOUN\t_\t_\t0\troot\t_\t_\n10\tsin\tsin\tADJ\t_\t_\t9\tamod\t_\t_\n11\tpali\tpali\tNOUN\t_\t_\t9\tnmod\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t16\tpunct\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t16\taux\t_\t_\n14\tlon\tlon\tADP\t_\t_\t16\tcase\t_\t_\n15\tala\tala\tADV\t_\tPolarity=Neg\t14\tadvmod\t_\t_\n16\tnasin\tnasin\tNOUN\t_\t_\t9\tconj\t_\t_\n17\tJuniko\tJuniko\tPROPN\t_\t_\t16\tcompound\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:23:06.973Z"
+}

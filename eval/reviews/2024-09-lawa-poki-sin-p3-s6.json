@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-lawa-poki-sin-p3-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-09-lawa-poki-sin-p3-s6\n# text = taso lawa sin ni li ike ala.\n1\ttaso\ttaso\tCCONJ\t_\t_\t6\tcc\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t6\tnsubj\t_\t_\n3\tsin\tsin\tADJ\t_\t_\t2\tamod\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t2\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:45:58.664Z"
+}

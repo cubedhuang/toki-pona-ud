@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-11-o-toki-e-ijo-pi-toki-pona-ala-p329-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-11-o-toki-e-ijo-pi-toki-pona-ala-p329-s2\n# text = insa li walo.\n1\tinsa\tinsa\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\twalo\twalo\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:13:28.574Z"
+}

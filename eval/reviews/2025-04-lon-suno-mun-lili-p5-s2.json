@@ -1,0 +1,13 @@
+{
+	"sent_id": "2025-04-lon-suno-mun-lili-p5-s2",
+	"tokens": {
+		"2": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "I'm noticing it now but am not sure whether I've missed it before: 'poka' should definitely have ADJECTIVE",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-04-lon-suno-mun-lili-p5-s2\n# text = jan poka li toki\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tpoka\tpoka\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:57:34.845Z"
+}

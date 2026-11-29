@@ -1,0 +1,16 @@
+{
+	"sent_id": "2025-12-jan-paton-p8-s5",
+	"tokens": {
+		"6": {
+			"upos": "NOUN"
+		},
+		"7": {
+			"upos": "NOUN",
+			"deprel": "nmod"
+		}
+	},
+	"note": "kipisi should be noun before adj",
+	"verdict": "errors",
+	"tree": "# sent_id = 2025-12-jan-paton-p8-s5\n# text = kipisi nanpa wan ona li kipisi sona.\n1\tkipisi\tkipisi\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tnanpa\tnanpa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\twan\twan\tNUM\t_\tNumType=Ord\t2\tnummod\t_\t_\n4\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkipisi\tkipisi\tNOUN\t_\t_\t0\troot\t_\t_\n7\tsona\tsona\tNOUN\t_\t_\t6\tnmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:14:54.142Z"
+}

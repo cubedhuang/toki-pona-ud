@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p185-s73",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p185-s73\n# text = o musi lon poka suno.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tmusi\tmusi\tADJ\t_\t_\t0\troot\t_\t_\n3\tlon\tlon\tADP\t_\t_\t4\tcase\t_\t_\n4\tpoka\tpoka\tNOUN\t_\t_\t2\tobl\t_\t_\n5\tsuno\tsuno\tNOUN\t_\t_\t4\tnmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:25:06.691Z"
+}

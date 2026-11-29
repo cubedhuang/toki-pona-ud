@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-06-esun-supa-p9-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-06-esun-supa-p9-s4\n# text = mi la kiwen kasi ko li ike.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tkiwen\tkiwen\tNOUN\t_\t_\t7\tnsubj\t_\t_\n4\tkasi\tkasi\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tko\tko\tADJ\t_\t_\t3\tamod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tike\tike\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:03:53.763Z"
+}

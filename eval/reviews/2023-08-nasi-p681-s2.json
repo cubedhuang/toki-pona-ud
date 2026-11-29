@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p681-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p681-s2\n# text = jan ale li sama ni.\n1\tjan\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tsama\tsama\tADP\t_\t_\t5\tcase\t_\t_\n5\tni\tni\tPRON\t_\tPronType=Dem\t0\troot\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:23:19.244Z"
+}

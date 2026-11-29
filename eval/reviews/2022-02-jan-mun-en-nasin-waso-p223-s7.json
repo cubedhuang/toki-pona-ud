@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-jan-mun-en-nasin-waso-p223-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-jan-mun-en-nasin-waso-p223-s7\n# text = ona o kama sona e toki Inli, o sona e ni:\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\tsona\tsona\tVERB\t_\t_\t3\txcomp\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\ttoki\ttoki\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tInli\tInli\tPROPN\t_\t_\t6\tcompound\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t10\tpunct\t_\t_\n9\to\to\tAUX\t_\tMood=Opt\t10\taux\t_\t_\n10\tsona\tsona\tVERB\t_\t_\t3\tconj\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tni\tni\tPRON\t_\tPronType=Dem\t10\tobj\t_\tSpaceAfter=No\n13\t:\t:\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:16:15.310Z"
+}

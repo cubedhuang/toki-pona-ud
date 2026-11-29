@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-toki-sonko-li-kama-toki-lon-p4-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-09-toki-sonko-li-kama-toki-lon-p4-s1\n# text = toki lawa li seme?\n1\ttoki\ttoki\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tseme\tseme\tPRON\t_\tPronType=Int\t0\troot\t_\tSpaceAfter=No\n5\t?\t?\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:45:17.349Z"
+}

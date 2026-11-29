@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-12-musi-palisa-p9-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-12-musi-palisa-p9-s1\n# text = o linja e palisa sin o wan e ona tawa open linja.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tlinja\tlinja\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tpalisa\tpalisa\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tsin\tsin\tADJ\t_\t_\t4\tamod\t_\t_\n6\to\to\tAUX\t_\tMood=Imp\t7\taux\t_\t_\n7\twan\twan\tVERB\t_\t_\t2\tconj\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t7\tobj\t_\t_\n10\ttawa\ttawa\tADP\t_\t_\t11\tcase\t_\t_\n11\topen\topen\tNOUN\t_\t_\t7\tobl\t_\t_\n12\tlinja\tlinja\tNOUN\t_\t_\t11\tnmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:50:43.549Z"
+}

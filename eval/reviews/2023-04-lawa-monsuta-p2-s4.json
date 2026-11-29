@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-04-lawa-monsuta-p2-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-04-lawa-monsuta-p2-s4\n# text = kalama musi kin li lon ·\n1\tkalama\tkalama\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tmusi\tmusi\tADJ\t_\t_\t1\tamod\t_\t_\n3\tkin\tkin\tADV\t_\t_\t1\tadvmod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tlon\tlon\tADJ\t_\t_\t0\troot\t_\t_\n6\t·\t·\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:45:11.370Z"
+}

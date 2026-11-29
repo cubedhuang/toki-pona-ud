@@ -1,0 +1,20 @@
+{
+	"sent_id": "2022-12-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-ma-lanka-p6-s2",
+	"tokens": {
+		"11": {
+			"head": 10,
+			"upos": "ADJ",
+			"deprel": "amod"
+		},
+		"12": {
+			"head": 10,
+			"deprel": "num",
+			"upos": "NUM"
+		},
+		"13": {
+			"head": 10
+		}
+	},
+	"note": "is there a nice heuristic for cases like this? also tu needs to get Card",
+	"reviewed": "2026-11-29T07:24:48.721Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p12-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p12-s2\n# text = mi tu li toki tawa soweli ni lon tenpo lili la, soweli olin mi li kama nasa lili li toki e ni.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t17\tadvcl\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tsoweli\tsoweli\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tni\tni\tDET\t_\tPronType=Dem\t6\tdet\t_\t_\n8\tlon\tlon\tADP\t_\t_\t9\tcase\t_\t_\n9\ttenpo\ttenpo\tNOUN\t_\t_\t4\tobl\t_\t_\n10\tlili\tlili\tADJ\t_\t_\t9\tamod\t_\t_\n11\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n13\tsoweli\tsoweli\tNOUN\t_\t_\t17\tnsubj\t_\t_\n14\tolin\tolin\tNOUN\t_\t_\t13\tnmod\t_\t_\n15\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tnmod\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n18\tnasa\tnasa\tADJ\t_\t_\t17\txcomp\t_\t_\n19\tlili\tlili\tADV\t_\t_\t18\tadvmod\t_\t_\n20\tli\tli\tAUX\t_\tMood=Ind\t21\taux\t_\t_\n21\ttoki\ttoki\tVERB\t_\t_\t17\tconj\t_\t_\n22\te\te\tADP\t_\t_\t23\tcase\t_\t_\n23\tni\tni\tPRON\t_\tPronType=Dem\t21\tobj\t_\tSpaceAfter=No\n24\t.\t.\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T06:51:02.439Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p333-s73",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p333-s73\n# text = jan Apeja o ni a!\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tApeja\tApeja\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tni\tni\tPRON\t_\tPronType=Dem\t0\troot\t_\t_\n5\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n6\t!\t!\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:27:10.387Z"
+}

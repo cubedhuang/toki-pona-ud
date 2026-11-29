@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-jan-pi-toki-sonko-li-toki-pona-la-seme-li-sin-lon-kulupu-ona-p3-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-jan-pi-toki-sonko-li-toki-pona-la-seme-li-sin-lon-kulupu-ona-p3-s3\n# text = tenpo sike pini tu la ona li utala sin e ijo pi suli ala.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t8\tobl\t_\t_\n2\tsike\tsike\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tpini\tpini\tADJ\t_\t_\t1\tamod\t_\t_\n4\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n5\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tnsubj\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tutala\tutala\tVERB\t_\t_\t0\troot\t_\t_\n9\tsin\tsin\tADV\t_\t_\t8\tadvmod\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tijo\tijo\tNOUN\t_\t_\t8\tobj\t_\t_\n12\tpi\tpi\tPART\t_\t_\t13\tmark\t_\t_\n13\tsuli\tsuli\tADJ\t_\t_\t11\tamod\t_\t_\n14\tala\tala\tADV\t_\tPolarity=Neg\t13\tadvmod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:11:17.086Z"
+}
