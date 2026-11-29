@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-05-alasa-nimi-ma-elopa-nanpa-wan-p2-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-05-alasa-nimi-ma-elopa-nanpa-wan-p2-s9\n# text = Esalasi\n1\tEsalasi\tesalasi\tNOUN\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:14:16.967Z"
+}

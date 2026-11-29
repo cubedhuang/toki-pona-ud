@@ -1,0 +1,16 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p10-s11",
+	"tokens": {
+		"2": {
+			"upos": "VERB"
+		},
+		"3": {
+			"deprel": "advmod",
+			"upos": "ADV"
+		}
+	},
+	"note": "telo as a verb meaning baptize. this is kind of interesting because i'd like to make \"telo sewi\" kind of a noun phrase that's used alongside a covert light verb, like \"do baptization\"",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p10-s11\n# text = mi telo sewi kepeken telo tawa ni:\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\ttelo\ttelo\tVERB\t_\t_\t0\troot\t_\t_\n3\tsewi\tsewi\tADV\t_\t_\t2\tadvmod\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\ttelo\ttelo\tNOUN\t_\t_\t2\tobl\t_\t_\n6\ttawa\ttawa\tADP\t_\t_\t7\tcase\t_\t_\n7\tni\tni\tPRON\t_\tPronType=Dem\t2\tobl\t_\tSpaceAfter=No\n8\t:\t:\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:49:23.796Z"
+}

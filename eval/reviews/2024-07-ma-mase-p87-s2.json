@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-07-ma-mase-p87-s2",
+	"tokens": {
+		"5": {
+			"upos": "VERB"
+		}
+	},
+	"note": "kulupu as 'gathered'",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-07-ma-mase-p87-s2\n# text = ona la, mi kulupu lon poka pi jan mute pi toki pona kin.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n5\tkulupu\tkulupu\tVERB\t_\t_\t0\troot\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\tpoka\tpoka\tNOUN\t_\t_\t5\tobl\t_\t_\n8\tpi\tpi\tPART\t_\t_\t9\tmark\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t7\tnmod\t_\t_\n10\tmute\tmute\tADJ\t_\t_\t9\tamod\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\ttoki\ttoki\tNOUN\t_\t_\t9\tnmod\t_\t_\n13\tpona\tpona\tADJ\t_\t_\t12\tamod\t_\t_\n14\tkin\tkin\tADV\t_\t_\t12\tadvmod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:55:22.642Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-tu-ma-nepali-p4-s6",
+	"tokens": {},
+	"note": "not sure if this is an error with the intended reading of \"kama lon ma Lunpini\" as one constituent",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-tu-ma-nepali-p4-s6\n# text = mi kepeken tenpo suno nanpa wan tawa kama lon ma Lunpini.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n2\tkepeken\tkepeken\tADP\t_\t_\t3\tcase\t_\t_\n3\ttenpo\ttenpo\tNOUN\t_\t_\t0\troot\t_\t_\n4\tsuno\tsuno\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tnanpa\tnanpa\tNOUN\t_\t_\t3\tnmod\t_\t_\n6\twan\twan\tNUM\t_\tNumType=Ord\t5\tnummod\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tkama\tkama\tNOUN\t_\t_\t3\tobl\t_\t_\n9\tlon\tlon\tADP\t_\t_\t10\tcase\t_\t_\n10\tma\tma\tNOUN\t_\t_\t3\tobl\t_\t_\n11\tLunpini\tLunpini\tPROPN\t_\t_\t10\tcompound\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:13:35.903Z"
+}

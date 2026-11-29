@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-11-ma-pi-lipu-tun-p3-s16",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-11-ma-pi-lipu-tun-p3-s16\n# text = ken la sina pilin e ni:\n1\tken\tken\tADV\t_\t_\t4\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n4\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tni\tni\tPRON\t_\tPronType=Dem\t4\tobj\t_\tSpaceAfter=No\n7\t:\t:\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:41:39.231Z"
+}

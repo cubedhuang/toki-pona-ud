@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-03-toki-10000000000-pi-nasin-limili-p4-s88",
+	"tokens": {},
+	"note": "semantically pretty weird but it's syntactically fine",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-03-toki-10000000000-pi-nasin-limili-p4-s88\n# text = 92 tan seme la, o kama sona\n1\t92\t92\tNUM\t_\tNumType=Card\t7\tdiscourse\t_\t_\n2\ttan\ttan\tADP\t_\t_\t3\tcase\t_\t_\n3\tseme\tseme\tPRON\t_\tPronType=Int\t7\tobl\t_\t_\n4\tla\tla\tADP\t_\t_\t3\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n6\to\to\tAUX\t_\tMood=Imp\t7\taux\t_\t_\n7\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n8\tsona\tsona\tVERB\t_\t_\t7\txcomp\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:51:07.228Z"
+}

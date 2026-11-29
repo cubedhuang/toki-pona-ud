@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-toki-pakala-p6-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-09-toki-pakala-p6-s9\n# text = ni la ken ni li suli :\n1\tni\tni\tPRON\t_\tPronType=Dem\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tken\tken\tNOUN\t_\t_\t6\tnsubj\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\t_\n7\t:\t:\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:47:22.583Z"
+}

@@ -1,0 +1,13 @@
+{
+	"sent_id": "2023-08-mi-en-waso-kaka-p70-s2",
+	"tokens": {
+		"13": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-mi-en-waso-kaka-p70-s2\n# text = ona li lon nasin la ona li kute e toki pi jan tawa.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\tlon\tlon\tADP\t_\t_\t4\tcase\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t8\tadvcl\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tnsubj\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tkute\tkute\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\ttoki\ttoki\tNOUN\t_\t_\t8\tobj\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\tjan\tjan\tNOUN\t_\t_\t10\tnmod\t_\t_\n13\ttawa\ttawa\tADJ\t_\t_\t12\tamod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:10:19.079Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-04-tenpo-kama-pi-toki-pona-p1-s26",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-tenpo-kama-pi-toki-pona-p1-s26\n# text = anu tomo ante.\n1\tanu\tanu\tCCONJ\t_\t_\t2\tcc\t_\t_\n2\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\t_\n3\tante\tante\tADJ\t_\t_\t2\tamod\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:05:27.266Z"
+}

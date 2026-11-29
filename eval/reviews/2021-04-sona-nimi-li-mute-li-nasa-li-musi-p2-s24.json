@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-04-sona-nimi-li-mute-li-nasa-li-musi-p2-s24",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-sona-nimi-li-mute-li-nasa-li-musi-p2-s24\n# text = ona li pakala e mani.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpakala\tpakala\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tmani\tmani\tNOUN\t_\t_\t3\tobj\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:12:40.769Z"
+}

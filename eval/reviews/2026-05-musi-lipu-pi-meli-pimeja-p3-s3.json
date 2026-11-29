@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-05-musi-lipu-pi-meli-pimeja-p3-s3",
+	"tokens": {},
+	"note": "original had emojis: sina wile weka tan lipu pilin (♥️) tan lipu ilo pi meli lawa (Q♠️) a!",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-05-musi-lipu-pi-meli-pimeja-p3-s3\n# text = sina wile weka tan lipu pilin () tan lipu ilo pi meli lawa (Q) a!\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n3\tweka\tweka\tADJ\t_\t_\t2\txcomp\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tpilin\tpilin\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\t(\t(\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n8\t)\t)\tPUNCT\t_\t_\t5\tpunct\t_\t_\n9\ttan\ttan\tADP\t_\t_\t10\tcase\t_\t_\n10\tlipu\tlipu\tNOUN\t_\t_\t3\tobl\t_\t_\n11\tilo\tilo\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tpi\tpi\tPART\t_\t_\t13\tmark\t_\t_\n13\tmeli\tmeli\tNOUN\t_\t_\t10\tnmod\t_\t_\n14\tlawa\tlawa\tNOUN\t_\t_\t13\tnmod\t_\t_\n15\t(\t(\tPUNCT\t_\t_\t16\tpunct\t_\tSpaceAfter=No\n16\tQ\tQ\tPROPN\t_\tForeign=Yes\t13\tappos\t_\tSpaceAfter=No\n17\t)\t)\tPUNCT\t_\t_\t16\tpunct\t_\t_\n18\ta\ta\tPART\t_\t_\t2\tdiscourse\t_\tSpaceAfter=No\n19\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:39:16.351Z"
+}

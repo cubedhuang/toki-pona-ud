@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-08-seme-li-mi-nanpa-pilin-p3-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-08-seme-li-mi-nanpa-pilin-p3-s4\n# text = sina lukin e lipu la mi awen\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tlukin\tlukin\tVERB\t_\t_\t7\tadvcl\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tlipu\tlipu\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n6\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tnsubj\t_\t_\n7\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:55:55.660Z"
+}

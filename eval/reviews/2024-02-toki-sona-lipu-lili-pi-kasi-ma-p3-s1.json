@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-02-toki-sona-lipu-lili-pi-kasi-ma-p3-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-02-toki-sona-lipu-lili-pi-kasi-ma-p3-s1\n# text = kipisi wan pi lipu ona li suli mute.\n1\tkipisi\tkipisi\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\twan\twan\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tlipu\tlipu\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tnmod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\t_\n8\tmute\tmute\tADV\t_\t_\t7\tadvmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:20:06.588Z"
+}

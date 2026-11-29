@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-12-sitelen-emosi-p5-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-12-sitelen-emosi-p5-s3\n# text = kin la, ona li jo e sitelen pi nimi pi pu ala!\n1\tkin\tkin\tADV\t_\t_\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tsitelen\tsitelen\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tnimi\tnimi\tNOUN\t_\t_\t8\tnmod\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\tpu\tpu\tADJ\t_\t_\t10\tamod\t_\t_\n13\tala\tala\tADV\t_\tPolarity=Neg\t12\tadvmod\t_\tSpaceAfter=No\n14\t!\t!\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:47:20.072Z"
+}

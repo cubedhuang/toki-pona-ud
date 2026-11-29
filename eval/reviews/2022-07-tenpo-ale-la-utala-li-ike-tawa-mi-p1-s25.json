@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-tenpo-ale-la-utala-li-ike-tawa-mi-p1-s25",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-tenpo-ale-la-utala-li-ike-tawa-mi-p1-s25\n# text = jan lawa pi tenpo pini?\n1\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\ttenpo\ttenpo\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tpini\tpini\tADJ\t_\t_\t4\tamod\t_\tSpaceAfter=No\n6\t?\t?\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:09:28.227Z"
+}

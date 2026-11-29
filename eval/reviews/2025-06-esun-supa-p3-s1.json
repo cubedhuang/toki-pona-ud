@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-06-esun-supa-p3-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-06-esun-supa-p3-s1\n# text = taso supa li tan seme?\n1\ttaso\ttaso\tCCONJ\t_\t_\t5\tcc\t_\t_\n2\tsupa\tsupa\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tseme\tseme\tPRON\t_\tPronType=Int\t0\troot\t_\tSpaceAfter=No\n6\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:41:21.883Z"
+}

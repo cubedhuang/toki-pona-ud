@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-wan-ma-malasija-p5-s12",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-wan-ma-malasija-p5-s12\n# text = ni li pona mute mute a!\n1\tni\tni\tPRON\t_\tPronType=Dem\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n4\tmute\tmute\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tmute\tmute\tADV\t_\t_\t3\tadvmod\t_\t_\n6\ta\ta\tPART\t_\t_\t3\tdiscourse\t_\tSpaceAfter=No\n7\t!\t!\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:38:30.295Z"
+}

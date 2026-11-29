@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-lete-kama-seli-p2-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-lete-kama-seli-p2-s4\n# text = ni la lete o pini\n1\tni\tni\tPRON\t_\tPronType=Dem\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tlete\tlete\tNOUN\t_\t_\t5\tnsubj\t_\t_\n4\to\to\tAUX\t_\tMood=Opt\t5\taux\t_\t_\n5\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:17:16.555Z"
+}

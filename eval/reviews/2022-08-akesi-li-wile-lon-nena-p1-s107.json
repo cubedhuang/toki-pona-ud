@@ -1,0 +1,12 @@
+{
+	"sent_id": "2022-08-akesi-li-wile-lon-nena-p1-s107",
+	"tokens": {
+		"5": {
+			"deprel": "obl"
+		}
+	},
+	"note": "\"wait for the soweli\"",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-08-akesi-li-wile-lon-nena-p1-s107\n# text = ona li awen tawa soweli\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tsoweli\tsoweli\tNOUN\t_\t_\t3\tobl\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:15:04.536Z"
+}

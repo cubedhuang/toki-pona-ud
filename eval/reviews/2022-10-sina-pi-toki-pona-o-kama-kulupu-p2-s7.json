@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-sina-pi-toki-pona-o-kama-kulupu-p2-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-sina-pi-toki-pona-o-kama-kulupu-p2-s7\n# text = taso toki en musi en kulupu a li pona kin.\n1\ttaso\ttaso\tCCONJ\t_\t_\t9\tcc\t_\t_\n2\ttoki\ttoki\tNOUN\t_\t_\t9\tnsubj\t_\t_\n3\ten\ten\tCCONJ\t_\t_\t4\tcc\t_\t_\n4\tmusi\tmusi\tNOUN\t_\t_\t2\tconj\t_\t_\n5\ten\ten\tCCONJ\t_\t_\t6\tcc\t_\t_\n6\tkulupu\tkulupu\tNOUN\t_\t_\t2\tconj\t_\t_\n7\ta\ta\tPART\t_\t_\t6\tdiscourse\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n10\tkin\tkin\tADV\t_\t_\t9\tadvmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:09:22.789Z"
+}

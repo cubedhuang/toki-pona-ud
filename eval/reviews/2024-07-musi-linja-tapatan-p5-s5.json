@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-musi-linja-tapatan-p5-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-musi-linja-tapatan-p5-s5\n# text = sike ale li lon lipu la sina ken tawa e sike sina.\n1\tsike\tsike\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t8\tadvcl\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t5\tmark\t_\t_\n7\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t8\tnsubj\t_\t_\n8\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n9\ttawa\ttawa\tVERB\t_\t_\t8\txcomp\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tsike\tsike\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t11\tnmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:59:24.899Z"
+}

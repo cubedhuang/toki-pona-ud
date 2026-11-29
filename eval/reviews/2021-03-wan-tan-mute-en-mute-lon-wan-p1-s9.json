@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-03-wan-tan-mute-en-mute-lon-wan-p1-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-03-wan-tan-mute-en-mute-lon-wan-p1-s9\n# text = mi mute li ken pakala e jan ante.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\tpakala\tpakala\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tante\tante\tADJ\t_\t_\t7\tamod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:43:59.392Z"
+}

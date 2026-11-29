@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-02-ali-li-ale-namako-p14-s1",
+	"tokens": {
+		"9": {
+			"upos": "ADJ"
+		}
+	},
+	"note": "this is more like \"gone\", not \"nothing\"",
+	"reviewed": "2026-11-29T23:01:25.749Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-02-ali-li-ale-namako-p14-s1\n# text = kasi en soweli en kala en pipi li ala la jan li moku ala.\n1\tkasi\tkasi\tNOUN\t_\t_\t9\tnsubj\t_\t_\n2\ten\ten\tCCONJ\t_\t_\t3\tcc\t_\t_\n3\tsoweli\tsoweli\tNOUN\t_\t_\t1\tconj\t_\t_\n4\ten\ten\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tkala\tkala\tNOUN\t_\t_\t1\tconj\t_\t_\n6\ten\ten\tCCONJ\t_\t_\t7\tcc\t_\t_\n7\tpipi\tpipi\tNOUN\t_\t_\t1\tconj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tala\tala\tADJ\t_\tPolarity=Neg\t13\tadvcl\t_\t_\n10\tla\tla\tSCONJ\t_\t_\t9\tmark\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t13\tnsubj\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tmoku\tmoku\tVERB\t_\t_\t0\troot\t_\t_\n14\tala\tala\tADV\t_\tPolarity=Neg\t13\tadvmod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-wile-e-sona-sin-p109-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-wile-e-sona-sin-p109-s3\n# text = mi tawa ala la mi lukin ala e jan mun e sona sin.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\ttawa\ttawa\tVERB\t_\t_\t6\tadvcl\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\t_\n4\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n5\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnsubj\t_\t_\n6\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t6\tobj\t_\t_\n10\tmun\tmun\tNOUN\t_\t_\t9\tnmod\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tsona\tsona\tNOUN\t_\t_\t9\tconj\t_\t_\n13\tsin\tsin\tADJ\t_\t_\t12\tamod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:15:55.007Z"
+}

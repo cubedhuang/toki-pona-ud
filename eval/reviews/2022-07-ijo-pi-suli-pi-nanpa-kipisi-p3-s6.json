@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-ijo-pi-suli-pi-nanpa-kipisi-p3-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-ijo-pi-suli-pi-nanpa-kipisi-p3-s6\n# text = ona li nanpa kipisi.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tnanpa\tnanpa\tNOUN\t_\t_\t0\troot\t_\t_\n4\tkipisi\tkipisi\tADJ\t_\t_\t3\tamod\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:35:57.901Z"
+}

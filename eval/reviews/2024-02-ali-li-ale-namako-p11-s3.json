@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-02-ali-li-ale-namako-p11-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-02-ali-li-ale-namako-p11-s3\n# text = ali li kama lete.\n1\tali\tali\tPRON\t_\tPronType=Tot\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\tlete\tlete\tADJ\t_\t_\t3\txcomp\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:09:32.483Z"
+}

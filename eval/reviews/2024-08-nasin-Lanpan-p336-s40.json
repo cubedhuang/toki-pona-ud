@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p336-s40",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p336-s40\n# text = taso, ona li ken jaki ala!\n1\ttaso\ttaso\tCCONJ\t_\t_\t5\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n6\tjaki\tjaki\tADJ\t_\t_\t5\txcomp\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\tSpaceAfter=No\n8\t!\t!\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:47:25.409Z"
+}

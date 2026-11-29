@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-ijo-pi-suli-pi-nanpa-kipisi-p4-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-ijo-pi-suli-pi-nanpa-kipisi-p4-s4\n# text = linja en lipu en leko li jo e nanpa pi suli ante.\n1\tlinja\tlinja\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\ten\ten\tCCONJ\t_\t_\t3\tcc\t_\t_\n3\tlipu\tlipu\tNOUN\t_\t_\t1\tconj\t_\t_\n4\ten\ten\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tleko\tleko\tNOUN\t_\t_\t1\tconj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tnanpa\tnanpa\tNOUN\t_\t_\t7\tobj\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\tsuli\tsuli\tADJ\t_\t_\t9\tamod\t_\t_\n12\tante\tante\tADV\t_\t_\t11\tadvmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:43:09.623Z"
+}

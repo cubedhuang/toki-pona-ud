@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-sitelen-pi-nasin-jan-p5-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-sitelen-pi-nasin-jan-p5-s2\n# text = mani suli li ike mute.\n1\tmani\tmani\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsuli\tsuli\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n5\tmute\tmute\tADV\t_\t_\t4\tadvmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:07:04.721Z"
+}

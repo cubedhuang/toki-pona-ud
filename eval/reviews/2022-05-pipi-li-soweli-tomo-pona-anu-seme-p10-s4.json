@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-pipi-li-soweli-tomo-pona-anu-seme-p10-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-pipi-li-soweli-tomo-pona-anu-seme-p10-s4\n# text = pipi li ken weka tan poki ona.\n1\tpipi\tpipi\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\tweka\tweka\tADJ\t_\t_\t3\txcomp\t_\t_\n5\ttan\ttan\tADP\t_\t_\t6\tcase\t_\t_\n6\tpoki\tpoki\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t6\tnmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:36:02.771Z"
+}

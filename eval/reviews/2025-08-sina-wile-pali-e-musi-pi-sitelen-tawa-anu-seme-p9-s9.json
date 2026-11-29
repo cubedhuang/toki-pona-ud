@@ -1,0 +1,13 @@
+{
+	"sent_id": "2025-08-sina-wile-pali-e-musi-pi-sitelen-tawa-anu-seme-p9-s9",
+	"tokens": {
+		"3": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2025-08-sina-wile-pali-e-musi-pi-sitelen-tawa-anu-seme-p9-s9\n# text = tawa pali musi la, mi olin e ni.\n1\ttawa\ttawa\tADP\t_\t_\t2\tcase\t_\t_\n2\tpali\tpali\tNOUN\t_\t_\t7\tobl\t_\t_\n3\tmusi\tmusi\tNOUN\t_\t_\t2\tnmod\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n6\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tnsubj\t_\t_\n7\tolin\tolin\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tni\tni\tPRON\t_\tPronType=Dem\t7\tobj\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:40:11.112Z"
+}

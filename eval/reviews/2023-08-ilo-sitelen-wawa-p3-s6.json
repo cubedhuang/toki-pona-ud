@@ -1,0 +1,16 @@
+{
+	"sent_id": "2023-08-ilo-sitelen-wawa-p3-s6",
+	"tokens": {
+		"4": {
+			"upos": "ADV",
+			"deprel": "advmod"
+		},
+		"6": {
+			"head": 3
+		}
+	},
+	"note": "from the original text this seems to mean \"secretly watches\"",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-08-ilo-sitelen-wawa-p3-s6\n# text = ona li lukin len e jan ante, li lukin e lipu mute, li suli e sona ona.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n4\tlen\tlen\tADV\t_\t_\t3\tadvmod\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t3\tobj\t_\t_\n7\tante\tante\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t10\tpunct\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tlukin\tlukin\tVERB\t_\t_\t3\tconj\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tlipu\tlipu\tNOUN\t_\t_\t10\tobj\t_\t_\n13\tmute\tmute\tADJ\t_\t_\t12\tamod\t_\tSpaceAfter=No\n14\t,\t,\tPUNCT\t_\t_\t16\tpunct\t_\t_\n15\tli\tli\tAUX\t_\tMood=Ind\t16\taux\t_\t_\n16\tsuli\tsuli\tVERB\t_\t_\t3\tconj\t_\t_\n17\te\te\tADP\t_\t_\t18\tcase\t_\t_\n18\tsona\tsona\tNOUN\t_\t_\t16\tobj\t_\t_\n19\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t18\tnmod\t_\tSpaceAfter=No\n20\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:52:52.559Z"
+}

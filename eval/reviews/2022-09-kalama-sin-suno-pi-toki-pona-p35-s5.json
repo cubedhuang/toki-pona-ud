@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-09-kalama-sin-suno-pi-toki-pona-p35-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p35-s5\n# text = ijo li ike suli la sina o toki pona ala e ona, anu seme?\n1\tijo\tijo\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tike\tike\tADJ\t_\t_\t8\tadvcl\t_\t_\n4\tsuli\tsuli\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n6\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t8\tnsubj\t_\t_\n7\to\to\tAUX\t_\tMood=Opt\t8\taux\t_\t_\n8\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n9\tpona\tpona\tADV\t_\t_\t8\tadvmod\t_\t_\n10\tala\tala\tADV\t_\tPolarity=Neg\t8\tadvmod\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tobj\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t15\tpunct\t_\t_\n14\tanu\tanu\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tseme\tseme\tPRON\t_\tPronType=Int\t8\tconj\t_\tSpaceAfter=No\n16\t?\t?\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:12:47.333Z"
+}

@@ -1,0 +1,18 @@
+{
+	"sent_id": "2024-12-sike-pi-mun-Satunu-p5-s8",
+	"tokens": {
+		"7": {
+			"deprel": "case",
+			"upos": "ADP",
+			"head": 8
+		},
+		"8": {
+			"deprel": "obl",
+			"upos": "NOUN"
+		}
+	},
+	"note": "interesting case of prepositional phrase before e phrase. wonder how common this is",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-12-sike-pi-mun-Satunu-p5-s8\n# text = suli la, ona li toki tawa kulupu e ijo lukin ale.\n1\tsuli\tsuli\tADV\t_\t_\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tkulupu\tkulupu\tNOUN\t_\t_\t6\tobl\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tijo\tijo\tNOUN\t_\t_\t6\tobj\t_\t_\n11\tlukin\tlukin\tADJ\t_\t_\t10\tamod\t_\t_\n12\tale\tale\tDET\t_\tPronType=Tot\t10\tdet\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:11:29.608Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-12-nasin-kule-pona-p1-s16",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-12-nasin-kule-pona-p1-s16\n# text = taso mute la ona li pona li ken ike.\n1\ttaso\ttaso\tCCONJ\t_\t_\t6\tcc\t_\t_\n2\tmute\tmute\tADV\t_\t_\t6\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tken\tken\tVERB\t_\t_\t6\tconj\t_\t_\n9\tike\tike\tADJ\t_\t_\t8\txcomp\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:07:25.475Z"
+}

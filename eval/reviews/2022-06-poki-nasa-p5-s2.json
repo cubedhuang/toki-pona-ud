@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-poki-nasa-p5-s2",
+	"tokens": {},
+	"note": "context:\n\njan Tepo: tenpo poka la mi ale li pali e kalama sin ante. taso, a! wile pali sin li kama. mi open sin.\n\njan Lakuse: lon. open sin. mi kama toki e seme?\n\nseems fine \"a new beginning\" this could be bias though. will be address in limitations section",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-poki-nasa-p5-s2\n# text = open sin.\n1\topen\topen\tNOUN\t_\t_\t0\troot\t_\t_\n2\tsin\tsin\tADJ\t_\t_\t1\tamod\t_\tSpaceAfter=No\n3\t.\t.\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:17:11.789Z"
+}

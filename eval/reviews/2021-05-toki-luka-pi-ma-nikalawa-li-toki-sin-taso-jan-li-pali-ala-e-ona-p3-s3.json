@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-05-toki-luka-pi-ma-nikalawa-li-toki-sin-taso-jan-li-pali-ala-e-ona-p3-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-05-toki-luka-pi-ma-nikalawa-li-toki-sin-taso-jan-li-pali-ala-e-ona-p3-s3\n# text = lawa pi ma Nikalawa li ike tawa jan pi kute ala li weka e jan lili pi kute ala tan kulupu mama ona.\n1\tlawa\tlawa\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tma\tma\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tNikalawa\tNikalawa\tPROPN\t_\t_\t3\tcompound\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tobl\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tkute\tkute\tNOUN\t_\t_\t8\tnmod\t_\t_\n11\tala\tala\tDET\t_\tPronType=Neg\t10\tdet\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tweka\tweka\tVERB\t_\t_\t6\tconj\t_\t_\n14\te\te\tADP\t_\t_\t15\tcase\t_\t_\n15\tjan\tjan\tNOUN\t_\t_\t13\tobj\t_\t_\n16\tlili\tlili\tADJ\t_\t_\t15\tamod\t_\t_\n17\tpi\tpi\tPART\t_\t_\t18\tmark\t_\t_\n18\tkute\tkute\tNOUN\t_\t_\t15\tnmod\t_\t_\n19\tala\tala\tDET\t_\tPronType=Neg\t18\tdet\t_\t_\n20\ttan\ttan\tADP\t_\t_\t21\tcase\t_\t_\n21\tkulupu\tkulupu\tNOUN\t_\t_\t13\tobl\t_\t_\n22\tmama\tmama\tNOUN\t_\t_\t21\tnmod\t_\t_\n23\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t21\tnmod\t_\tSpaceAfter=No\n24\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:10:42.731Z"
+}

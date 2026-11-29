@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-03-pali-kulupu-pi-lipu-tenpo-li-seme-p9-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-03-pali-kulupu-pi-lipu-tenpo-li-seme-p9-s1\n# text = nanpa tu wan la, nasin pi lipu tenpo li seme?\n1\tnanpa\tnanpa\tNOUN\t_\t_\t11\tobl\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Ord\t1\tnummod\t_\t_\n3\twan\twan\tNUM\t_\tNumType=Ord\t2\tcompound\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n6\tnasin\tnasin\tNOUN\t_\t_\t11\tnsubj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tlipu\tlipu\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\ttenpo\ttenpo\tNOUN\t_\t_\t8\tnmod\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tseme\tseme\tPRON\t_\tPronType=Int\t0\troot\t_\tSpaceAfter=No\n12\t?\t?\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:16:18.943Z"
+}

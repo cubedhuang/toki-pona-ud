@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p192-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p192-s2\n# text = ona tu li kepeken kon sama anu kon ante anu seme?\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\tkon\tkon\tNOUN\t_\t_\t0\troot\t_\t_\n6\tsama\tsama\tADJ\t_\t_\t5\tamod\t_\t_\n7\tanu\tanu\tCCONJ\t_\t_\t8\tcc\t_\t_\n8\tkon\tkon\tNOUN\t_\t_\t5\tconj\t_\t_\n9\tante\tante\tADJ\t_\t_\t8\tamod\t_\t_\n10\tanu\tanu\tCCONJ\t_\t_\t11\tcc\t_\t_\n11\tseme\tseme\tPRON\t_\tPronType=Int\t5\tconj\t_\tSpaceAfter=No\n12\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:36:45.183Z"
+}

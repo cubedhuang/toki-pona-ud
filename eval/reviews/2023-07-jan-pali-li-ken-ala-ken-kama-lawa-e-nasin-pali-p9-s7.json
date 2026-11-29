@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p9-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p9-s7\n# text = taso, nasin mani la, jan li pali ala la, jan li moku ala.\n1\ttaso\ttaso\tCCONJ\t_\t_\t15\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tnasin\tnasin\tNOUN\t_\t_\t15\tobl\t_\t_\n4\tmani\tmani\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tla\tla\tADP\t_\t_\t3\tcase\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpali\tpali\tVERB\t_\t_\t15\tadvcl\t_\t_\n10\tala\tala\tADV\t_\tPolarity=Neg\t9\tadvmod\t_\t_\n11\tla\tla\tSCONJ\t_\t_\t9\tmark\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n13\tjan\tjan\tNOUN\t_\t_\t15\tnsubj\t_\t_\n14\tli\tli\tAUX\t_\tMood=Ind\t15\taux\t_\t_\n15\tmoku\tmoku\tVERB\t_\t_\t0\troot\t_\t_\n16\tala\tala\tADV\t_\tPolarity=Neg\t15\tadvmod\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t15\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:18:25.512Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-05-nimi-kijetesantakalu-p3-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-05-nimi-kijetesantakalu-p3-s1\n# text = soweli ante li sama kijetesantakalu la, ona li kijetesantakalu kin!\n1\tsoweli\tsoweli\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tsama\tsama\tADP\t_\t_\t5\tcase\t_\t_\n5\tkijetesantakalu\tkijetesantakalu\tNOUN\t_\t_\t10\tadvcl\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t5\tmark\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n8\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t10\tnsubj\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkijetesantakalu\tkijetesantakalu\tNOUN\t_\t_\t0\troot\t_\t_\n11\tkin\tkin\tADV\t_\t_\t10\tadvmod\t_\tSpaceAfter=No\n12\t!\t!\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:38:28.138Z"
+}

@@ -1,0 +1,16 @@
+{
+	"sent_id": "2026-11-tenpo-ni-la-toki-10-tawa-nasin-pi-jan-maku-p1-s6",
+	"tokens": {
+		"1": {
+			"upos": "NOUN"
+		},
+		"2": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "not sure how to analyze this; the \"becoming different\". but this is definitely a noun at least. seems like a bug",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-11-tenpo-ni-la-toki-10-tawa-nasin-pi-jan-maku-p1-s6\n# text = kama ante pi nasin kepeken en ni pi ma kepeken la ona li awen pona tawa tenpo ni.\n1\tkama\tkama\tNOUN\t_\t_\t14\tobl\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tkepeken\tkepeken\tADJ\t_\t_\t4\tamod\t_\t_\n6\ten\ten\tCCONJ\t_\t_\t7\tcc\t_\t_\n7\tni\tni\tPRON\t_\tPronType=Dem\t1\tconj\t_\t_\n8\tpi\tpi\tPART\t_\t_\t9\tmark\t_\t_\n9\tma\tma\tNOUN\t_\t_\t7\tnmod\t_\t_\n10\tkepeken\tkepeken\tADJ\t_\t_\t9\tamod\t_\t_\n11\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n12\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t14\tnsubj\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t14\taux\t_\t_\n14\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n15\tpona\tpona\tADJ\t_\t_\t14\txcomp\t_\t_\n16\ttawa\ttawa\tADP\t_\t_\t17\tcase\t_\t_\n17\ttenpo\ttenpo\tNOUN\t_\t_\t15\tobl\t_\t_\n18\tni\tni\tDET\t_\tPronType=Dem\t17\tdet\t_\tSpaceAfter=No\n19\t.\t.\tPUNCT\t_\t_\t14\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:41:02.491Z"
+}

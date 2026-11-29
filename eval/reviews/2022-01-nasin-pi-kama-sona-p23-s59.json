@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-01-nasin-pi-kama-sona-p23-s59",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-01-nasin-pi-kama-sona-p23-s59\n# text = mi kama sona tan ale toki, tan nimi wan ala.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\tsona\tsona\tVERB\t_\t_\t2\txcomp\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tale\tale\tPRON\t_\tPronType=Tot\t3\tobl\t_\t_\n6\ttoki\ttoki\tNOUN\t_\t_\t5\tnmod\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n8\ttan\ttan\tADP\t_\t_\t9\tcase\t_\t_\n9\tnimi\tnimi\tNOUN\t_\t_\t3\tobl\t_\t_\n10\twan\twan\tNUM\t_\tNumType=Card\t9\tnummod\t_\t_\n11\tala\tala\tDET\t_\tPronType=Neg\t9\tdet\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:18:11.808Z"
+}

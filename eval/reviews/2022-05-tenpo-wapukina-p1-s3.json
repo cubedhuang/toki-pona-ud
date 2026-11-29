@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-tenpo-wapukina-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-tenpo-wapukina-p1-s3\n# text = nasin sewi Kolisu la, jan sewi Wapuka li utala e jaki, e ike, e monsuta.\n1\tnasin\tnasin\tNOUN\t_\t_\t10\tobl\t_\t_\n2\tsewi\tsewi\tADJ\t_\t_\t1\tamod\t_\t_\n3\tKolisu\tKolisu\tPROPN\t_\t_\t1\tcompound\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t10\tnsubj\t_\t_\n7\tsewi\tsewi\tADJ\t_\t_\t6\tamod\t_\t_\n8\tWapuka\tWapuka\tPROPN\t_\t_\t6\tcompound\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tutala\tutala\tVERB\t_\t_\t0\troot\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tjaki\tjaki\tNOUN\t_\t_\t10\tobj\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t15\tpunct\t_\t_\n14\te\te\tADP\t_\t_\t15\tcase\t_\t_\n15\tike\tike\tNOUN\t_\t_\t12\tconj\t_\tSpaceAfter=No\n16\t,\t,\tPUNCT\t_\t_\t18\tpunct\t_\t_\n17\te\te\tADP\t_\t_\t18\tcase\t_\t_\n18\tmonsuta\tmonsuta\tNOUN\t_\t_\t12\tconj\t_\tSpaceAfter=No\n19\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T23:01:02.364Z"
+}

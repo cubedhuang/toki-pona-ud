@@ -1,0 +1,13 @@
+{
+	"sent_id": "2024-07-pipi-linja-pi-noka-ala-p2-s9",
+	"tokens": {
+		"2": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "perhaps linja and shape words should become adjectives that describe shape. maybe this is a convention change?",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-07-pipi-linja-pi-noka-ala-p2-s9\n# text = pipi linja li tan kulupu pipi mute.\n1\tpipi\tpipi\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tlinja\tlinja\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tkulupu\tkulupu\tNOUN\t_\t_\t0\troot\t_\t_\n6\tpipi\tpipi\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tmute\tmute\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:05:22.853Z"
+}

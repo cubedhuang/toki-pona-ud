@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-08-pini-ike-pi-jan-ike-p1-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-08-pini-ike-pi-jan-ike-p1-s7\n# text = jan lawa o weka e jan ni tan poka ona.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tweka\tweka\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tni\tni\tDET\t_\tPronType=Dem\t6\tdet\t_\t_\n8\ttan\ttan\tADP\t_\t_\t9\tcase\t_\t_\n9\tpoka\tpoka\tNOUN\t_\t_\t4\tobl\t_\t_\n10\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:41:36.609Z"
+}

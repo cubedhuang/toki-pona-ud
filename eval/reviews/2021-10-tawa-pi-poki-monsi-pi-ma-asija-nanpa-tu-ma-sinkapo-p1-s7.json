@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-tu-ma-sinkapo-p1-s7",
+	"tokens": {},
+	"note": "i think this is an error by the writer and should be \"pi suli nanpa wan\" but this reading is also valid and what many speakers would interpret",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-tu-ma-sinkapo-p1-s7\n# text = taso ma Malasija la kulupu jan suli nanpa wan li jan Male.\n1\ttaso\ttaso\tCCONJ\t_\t_\t11\tcc\t_\t_\n2\tma\tma\tNOUN\t_\t_\t11\tobl\t_\t_\n3\tMalasija\tMalasija\tPROPN\t_\t_\t2\tcompound\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n5\tkulupu\tkulupu\tNOUN\t_\t_\t11\tnsubj\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tsuli\tsuli\tADJ\t_\t_\t5\tamod\t_\t_\n8\tnanpa\tnanpa\tNOUN\t_\t_\t5\tnmod\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Ord\t8\tnummod\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n12\tMale\tMale\tPROPN\t_\t_\t11\tcompound\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:35:49.549Z"
+}

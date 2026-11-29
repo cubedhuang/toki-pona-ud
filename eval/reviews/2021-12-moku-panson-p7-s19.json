@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-12-moku-panson-p7-s19",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-12-moku-panson-p7-s19\n# text = ni la sina ken moku e ona.\n1\tni\tni\tPRON\t_\tPronType=Dem\t4\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\tmoku\tmoku\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tobj\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:36:04.938Z"
+}

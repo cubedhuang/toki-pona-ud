@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p134-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p134-s8\n# text = ' 57 tenpo pini la, jan sewi mute en jan Palise mute li lawa e ni:\n1\t'\t'\tPUNCT\t_\t_\t15\tpunct\t_\t_\n2\t57\t57\tNUM\t_\tNumType=Card\t15\tdiscourse\t_\t_\n3\ttenpo\ttenpo\tNOUN\t_\t_\t15\tobl\t_\t_\n4\tpini\tpini\tADJ\t_\t_\t3\tamod\t_\t_\n5\tla\tla\tADP\t_\t_\t3\tcase\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t15\tnsubj\t_\t_\n8\tsewi\tsewi\tADJ\t_\t_\t7\tamod\t_\t_\n9\tmute\tmute\tADJ\t_\t_\t7\tamod\t_\t_\n10\ten\ten\tCCONJ\t_\t_\t11\tcc\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t7\tconj\t_\t_\n12\tPalise\tPalise\tPROPN\t_\t_\t11\tcompound\t_\t_\n13\tmute\tmute\tADJ\t_\t_\t11\tamod\t_\t_\n14\tli\tli\tAUX\t_\tMood=Ind\t15\taux\t_\t_\n15\tlawa\tlawa\tVERB\t_\t_\t0\troot\t_\t_\n16\te\te\tADP\t_\t_\t17\tcase\t_\t_\n17\tni\tni\tPRON\t_\tPronType=Dem\t15\tobj\t_\tSpaceAfter=No\n18\t:\t:\tPUNCT\t_\t_\t15\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:55:44.134Z"
+}

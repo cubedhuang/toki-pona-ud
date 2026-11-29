@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-tenpo-pini-weka-p16-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-tenpo-pini-weka-p16-s1\n# text = ale li kama ante!\n1\tale\tale\tPRON\t_\tPronType=Tot\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\tante\tante\tADJ\t_\t_\t3\txcomp\t_\tSpaceAfter=No\n5\t!\t!\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:36:16.649Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-06-nasin-sewi-puta-p3-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-06-nasin-sewi-puta-p3-s2\n# text = open la ona li kama sona e jan tu pi pana pi sona sewi.\n1\topen\topen\tNOUN\t_\t_\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\tsona\tsona\tVERB\t_\t_\t5\txcomp\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tobj\t_\t_\n9\ttu\ttu\tNUM\t_\tNumType=Card\t8\tnummod\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\tpana\tpana\tNOUN\t_\t_\t8\tnmod\t_\t_\n12\tpi\tpi\tPART\t_\t_\t13\tmark\t_\t_\n13\tsona\tsona\tNOUN\t_\t_\t11\tnmod\t_\t_\n14\tsewi\tsewi\tADJ\t_\t_\t13\tamod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:41:15.189Z"
+}

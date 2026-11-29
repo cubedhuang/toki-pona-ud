@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p1614-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p1614-s4\n# text = MI LUKIN E LIPU SINA.\n1\tMI\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tLUKIN\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n3\tE\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tLIPU\tlipu\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tSINA\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:17:23.910Z"
+}

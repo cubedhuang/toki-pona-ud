@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p4-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p4-s8\n# text = nasin wan li nasin taso ala ·\n1\tnasin\tnasin\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\twan\twan\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t0\troot\t_\t_\n5\ttaso\ttaso\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t4\tadvmod\t_\t_\n7\t·\t·\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:55:31.517Z"
+}

@@ -1,0 +1,17 @@
+{
+	"sent_id": "2026-11-ken-p1-s2",
+	"tokens": {
+		"7": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"8": {
+			"deprel": "advmod",
+			"upos": "ADV"
+		}
+	},
+	"note": "",
+	"reviewed": "2026-11-29T23:01:22.743Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-11-ken-p1-s2\n# text = tenpo ni la, jan pi pona ale li kama, li toki e suwi ona.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t10\tobl\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t10\tnsubj\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\tpona\tpona\tADJ\t_\t_\t5\tamod\t_\t_\n8\tale\tale\tADV\t_\t_\t7\tadvmod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n11\t,\t,\tPUNCT\t_\t_\t13\tpunct\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\ttoki\ttoki\tVERB\t_\t_\t10\tconj\t_\t_\n14\te\te\tADP\t_\t_\t15\tcase\t_\t_\n15\tsuwi\tsuwi\tNOUN\t_\t_\t13\tobj\t_\t_\n16\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t15\tnmod\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n"
+}

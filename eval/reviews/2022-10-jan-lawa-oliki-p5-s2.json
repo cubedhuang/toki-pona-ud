@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-jan-lawa-oliki-p5-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-jan-lawa-oliki-p5-s2\n# text = tenpo sike mute li pini la jan Oliki en jan utala mute ona li moku li toki.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tsike\tsike\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tpini\tpini\tVERB\t_\t_\t15\tadvcl\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t5\tmark\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t15\tnsubj\t_\t_\n8\tOliki\tOliki\tPROPN\t_\t_\t7\tcompound\t_\t_\n9\ten\ten\tCCONJ\t_\t_\t10\tcc\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t7\tconj\t_\t_\n11\tutala\tutala\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tmute\tmute\tADJ\t_\t_\t10\tamod\t_\t_\n13\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t10\tnmod\t_\t_\n14\tli\tli\tAUX\t_\tMood=Ind\t15\taux\t_\t_\n15\tmoku\tmoku\tVERB\t_\t_\t0\troot\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\ttoki\ttoki\tVERB\t_\t_\t15\tconj\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t15\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T23:00:26.718Z"
+}

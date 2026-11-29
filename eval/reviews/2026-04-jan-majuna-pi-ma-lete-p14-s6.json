@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-04-jan-majuna-pi-ma-lete-p14-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-04-jan-majuna-pi-ma-lete-p14-s6\n# text = lipu pi mute lili li toki e nasin sewi li toki musi e tenpo utala e jan suli pini.\n1\tlipu\tlipu\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n4\tlili\tlili\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tnasin\tnasin\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tsewi\tsewi\tADJ\t_\t_\t8\tamod\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\ttoki\ttoki\tVERB\t_\t_\t6\tconj\t_\t_\n12\tmusi\tmusi\tADV\t_\t_\t11\tadvmod\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\ttenpo\ttenpo\tNOUN\t_\t_\t11\tobj\t_\t_\n15\tutala\tutala\tNOUN\t_\t_\t14\tnmod\t_\t_\n16\te\te\tADP\t_\t_\t17\tcase\t_\t_\n17\tjan\tjan\tNOUN\t_\t_\t14\tconj\t_\t_\n18\tsuli\tsuli\tADJ\t_\t_\t17\tamod\t_\t_\n19\tpini\tpini\tADJ\t_\t_\t17\tamod\t_\tSpaceAfter=No\n20\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T22:07:02.069Z"
+}

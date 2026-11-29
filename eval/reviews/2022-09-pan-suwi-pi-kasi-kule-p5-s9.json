@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-09-pan-suwi-pi-kasi-kule-p5-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-09-pan-suwi-pi-kasi-kule-p5-s9\n# text = ona li ko la, o pana kin.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tko\tko\tADJ\t_\t_\t7\tadvcl\t_\t_\n4\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n6\to\to\tAUX\t_\tMood=Imp\t7\taux\t_\t_\n7\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n8\tkin\tkin\tADV\t_\t_\t7\tadvmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T21:46:29.495Z"
+}
