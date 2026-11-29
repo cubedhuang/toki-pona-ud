@@ -122,8 +122,7 @@ class BudgetedLexer extends TokiPonaLexer {
 	override next() {
 		// nearley asks for the next token once the current column is done.
 		const parser = this.parser as
-			| (nearley.Parser & { table: { states: unknown[] }[] })
-			| undefined;
+			(nearley.Parser & { table: { states: unknown[] }[] }) | undefined;
 		if (
 			parser &&
 			parser.table[parser.current]!.states.length > MAX_STATES
@@ -185,6 +184,39 @@ function stacksPi(tree: Tree): boolean {
 	);
 }
 
+// Preverbs that are also verbs of motion or staying, and the prepositions
+// that start their own phrase after them instead of their complement.
+const VERB_PREPOSITIONS: Record<string, string[]> = {
+	kama: ["tan", "tawa"],
+	awen: ["tan", "lon"],
+};
+
+const PRONOUNS_COUNTED = new Set(["mi", "sina"]);
+const QUANTITIES = new Set(["wan", "tu", "mute", "ale", "ali"]);
+
+/** Whether `subject` is mi or sina with a number or quantity: mi tu ni. */
+function isCountedPronoun(subject: Tree): boolean {
+	let phrase = subject;
+	if (phrase.type === "phrase" && phrase.label === "subject") {
+		phrase = phrase.children[phrase.head!]!;
+	}
+	while (
+		phrase.type === "phrase" &&
+		phrase.label === "phrase" &&
+		phrase.children[0]?.type === "phrase"
+	) {
+		phrase = phrase.children[0];
+	}
+	if (phrase.type !== "phrase" || phrase.label !== "phrase") return false;
+	const [pronoun, modifier] = phrase.children;
+	return (
+		pronoun?.type === "word" &&
+		PRONOUNS_COUNTED.has(pronoun.text.toLowerCase()) &&
+		modifier !== undefined &&
+		QUANTITIES.has(leftmostWord(modifier).text.toLowerCase())
+	);
+}
+
 function scoreTree(tree: Tree, modifier = false): number {
 	if (tree.type === "word") {
 		if (tree.role === "sentence_starter") return 1;
@@ -219,15 +251,16 @@ function scoreTree(tree: Tree, modifier = false): number {
 		) {
 			score -= 1.5;
 		}
-		// kama tan / kama tawa preverb bad
+
 		const complement = tree.children[1]!;
+		const verbPrepositions = VERB_PREPOSITIONS[preverb.text.toLowerCase()];
 		if (
-			preverb.text.toLowerCase() === "kama" &&
+			verbPrepositions &&
 			complement.type === "phrase" &&
 			(complement.label === "verb_phrase_prepositional" ||
 				(complement.label === "verb_phrase_intransitive" &&
 					words(complement).length > 1)) &&
-			["tan", "tawa"].includes(
+			verbPrepositions.includes(
 				leftmostWord(complement).text.toLowerCase(),
 			)
 		) {
@@ -241,6 +274,32 @@ function scoreTree(tree: Tree, modifier = false): number {
 		const first = leftmostWord(tree.children[1]!);
 		if (prepositions.has(first.text.toLowerCase())) score -= 1;
 	}
+	// After a clause with o, another o continues it with a predicate rather
+	// than starting an imperative: sina o pana e ona, o tawa.
+	if (tree.label === "& clauses") {
+		tree.children.forEach((child, i) => {
+			const before =
+				i > 0 ? innerClause(tree.children[i - 1]!) : undefined;
+			const clause = innerClause(child);
+			if (
+				clause.type === "phrase" &&
+				clause.label === "clause_imperative" &&
+				before?.type === "phrase" &&
+				(before.label === "clause_optative" ||
+					before.label === "clause_imperative")
+			) {
+				score -= 0.5;
+			}
+		});
+	}
+	// A modifier rarely follows punctuation: in lawa li ike, jan lawa li ike,
+	// jan lawa starts a clause rather than modifying ike.
+	if (
+		tree.label === "phrase" &&
+		words(tree.children[0]!).at(-1)!.punctuated
+	) {
+		score -= 1;
+	}
 	// A vocative rarely spans punctuation: sina pona, ilo Tani o has ilo Tani
 	// as the vocative, not sina pona ilo Tani. It can, though, as in
 	// linja sina pi jelo suno, Makalete o.
@@ -251,6 +310,16 @@ function scoreTree(tree: Tree, modifier = false): number {
 			.some((w) => w.punctuated)
 	) {
 		score -= 1;
+	}
+	// mi and sina are often counted: in mi tu ni li sama, mi tu ni is the
+	// subject, not mi with the predicate tu ni. Only before li or o, since
+	// mi wan taso on its own is "I'm alone".
+	if (
+		(tree.label === "clause_marked_subject" ||
+			tree.label === "clause_optative") &&
+		isCountedPronoun(tree.children[0]!)
+	) {
+		score += 2;
 	}
 	// A vocative before a clause (jan o, sina pona), not one after it.
 	if (tree.label === "main" && tree.head === 1) {

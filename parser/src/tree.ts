@@ -1,6 +1,6 @@
 // Tree constructors used by grammar.ne, and helpers for reading trees.
 
-import type { Token } from "./lex.js";
+import { isNumber, type Token } from "./lex.js";
 import {
 	phraseLabels,
 	wordRoles,
@@ -41,6 +41,7 @@ export function makeWord(roleName: string) {
 			position: token.position,
 			...(token.offset !== undefined && { offset: token.offset }),
 			...(token.type === "word_modifier_only" && { name: true }),
+			...(token.quoted && { quoted: true }),
 			...(token.question && { question: true }),
 			...(token.alternatives && {
 				alternatives: token.alternatives.map((a) => ({
@@ -107,6 +108,26 @@ export function words(tree: Tree): Word[] {
 export function afterPause(build: (d: [Tree, Tree]) => Tree) {
 	return (d: [Tree, Tree], _location: number, reject: object) =>
 		words(d[0]).at(-1)!.punctuated ? build(d) : reject;
+}
+
+/**
+ * Joins clauses (`X -> X Clause`) into one `& clauses` phrase headed by the
+ * first.
+ */
+export function joinClauses([first, next]: [Tree, Tree]): Tree {
+	const clauses =
+		first.type === "phrase" && first.label === "& clauses"
+			? first.children
+			: [first];
+	return phrase("& clauses", [...clauses, next], 0);
+}
+
+/** Builds the node with `build` unless the rule's last symbol is a number word. */
+export function notNumber(build: (d: Tree[]) => Tree) {
+	return (d: Tree[], _location: number, reject: object) => {
+		const last = d.at(-1)!;
+		return last.type === "word" && isNumber(last.text) ? reject : build(d);
+	};
 }
 
 /** Follows head children down to the word that heads `tree`. */

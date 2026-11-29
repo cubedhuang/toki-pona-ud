@@ -14,7 +14,7 @@ import {
 } from "./lex.js";
 import { parse } from "./parser.js";
 import { lexicon } from "./wordClasses.js";
-import { headWord, isModifier } from "./tree.js";
+import { headWord, isModifier, words } from "./tree.js";
 import type { Phrase, PhraseLabel, Tree, Word } from "./types.js";
 
 export interface UDToken {
@@ -92,6 +92,8 @@ export function toUD(
 	text?: string,
 ): UDToken[] {
 	const info = new Map<Word, Info>();
+	// The head of the last of several joined clauses (mi pona, sina pona).
+	let lastClause: Word | undefined;
 
 	function walk(tree: Tree, context: Context): Word {
 		if (tree.type === "word") {
@@ -123,6 +125,7 @@ export function toUD(
 			for (const member of members(child)) {
 				const dependent = walk(member, childContext);
 				let deprel = relation(tree, member, dependent);
+				if (tree.label === "& clauses") lastClause = dependent;
 				let to = head;
 				// Repeated `e` coordinates the objects.
 				if (deprel === "obj") {
@@ -222,7 +225,9 @@ export function toUD(
 		}
 	}
 
-	// Emphasis ending the sentence (sina ken kama a) is on the whole of it.
+	// Emphasis ending the sentence (sina ken kama a) is on the whole of it, or
+	// on the last clause, if clauses are joined (ale li pona tawa mi, mi pilin
+	// pona mute a!).
 	const last = Math.max(...[...info.keys()].map((w) => w.position));
 	for (const [word, i] of info) {
 		if (
@@ -230,7 +235,7 @@ export function toUD(
 			word.position === last &&
 			word !== root
 		) {
-			i.head = root;
+			i.head = lastClause ?? root;
 		}
 	}
 
@@ -288,6 +293,13 @@ export function toUD(
 	const id = (word: Word) => word.position + 1;
 	const rootId = id(root);
 
+	// A number on nanpa as a head is ordinal too: nanpa wan la "firstly",
+	// ona li nanpa tu "she is second".
+	for (const i of info.values()) {
+		if (i.deprel === "nummod" && i.head?.text.toLowerCase() === "nanpa") {
+			i.ordinal = true;
+		}
+	}
 	// The rest of an ordinal numeral (nanpa tu wan) is ordinal too.
 	for (const i of info.values()) {
 		if (i.deprel === "compound" && i.head && info.get(i.head)!.ordinal) {
@@ -735,6 +747,20 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 				STARTERS[dependent.text.toLowerCase()]?.deprel ?? "discourse"
 			);
 	}
+	// Clauses joined by punctuation: coordinated after taso, otherwise side by
+	// side, as in a run-on sentence.
+	if (parent.label === "& clauses") {
+		// Past a vocative: soweli Mansamu o, taso sina wile toki.
+		let clause = child;
+		while (clause.type === "phrase" && clause.label === "main") {
+			clause = clause.children[clause.head!]!;
+		}
+		const [first] = words(clause);
+		return first?.role === "sentence_starter" &&
+			first.text.toLowerCase() === "taso"
+			? "conj"
+			: "parataxis";
+	}
 	if (parent.label.startsWith("clause_")) return "nsubj";
 	switch (kind) {
 		case "subject":
@@ -797,6 +823,7 @@ function uposOf(word: Word, info: Info): string {
 		case "sentence_starter":
 			return STARTERS[text]?.upos ?? "INTJ";
 	}
+	if (word.quoted) return "NOUN";
 	if (word.name) return "PROPN";
 	if (/^\p{N}/u.test(text)) return "NUM";
 	if (info.adverb) return "ADV";
@@ -853,6 +880,8 @@ function modifierUpos(
 ): string {
 	const text = word.text.toLowerCase();
 	if (word.role === "emphasis") return "INTJ";
+	// nimi „pi“ "the word pi"
+	if (word.quoted) return "NOUN";
 	if (word.name) return "PROPN";
 	if (/^\p{N}/u.test(text)) return "NUM";
 	const verbal = ["VERB", "ADJ", "ADV"].includes(headUpos);
@@ -1061,11 +1090,13 @@ function attachPunctuation(tokens: UDToken[]) {
 		const above = ancestors(left);
 		const path = ancestors(right);
 		const common = path.find((i) => above.includes(i))!;
-		// Before a conjunct, punctuation goes to that conjunct.
+		// Before a conjunct or a joined clause, punctuation goes to it.
 		const conjunct = path
 			.slice(0, path.indexOf(common))
 			.findLast(
-				(i) => tokens[i]!.deprel === "conj" && leftmost(i) === right,
+				(i) =>
+					["conj", "parataxis"].includes(tokens[i]!.deprel) &&
+					leftmost(i) === right,
 			);
 		// After a phrase, such as a la phrase or a vocative, punctuation goes
 		// to that phrase, as UD English does after fronted adverbials.

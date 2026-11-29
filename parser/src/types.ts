@@ -8,6 +8,7 @@ export const phraseLabels = [
 	"clause_unmarked_subject",
 	"clause_optative",
 	"clause_imperative",
+	"& clauses",
 	"subject",
 	"& subjects",
 	"predicate",
@@ -65,6 +66,8 @@ export interface Word {
 	offset?: number;
 	/** Set for names: unofficial words, written with a capital. */
 	name?: true;
+	/** Set for a particle in quotation marks (nimi „pi“): a word mentioned. */
+	quoted?: true;
 	/**
 	 * Set when the word stands for an "X ala X" question. Its `ala` and the
 	 * repeated X are at the next two positions.

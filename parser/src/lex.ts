@@ -30,6 +30,8 @@ export interface Token {
 	position: number;
 	/** Character offset of the token in the input text, if the input was text. */
 	offset?: number;
+	/** Set for a particle in quotation marks, as in nimi „pi“: a word mentioned. */
+	quoted?: true;
 	/**
 	 * Set when the token stands for an "X ala X" question. Its `ala` and the
 	 * repeated X are at the next two positions.
@@ -134,6 +136,13 @@ const NUMBER = String.raw`\p{N}+(?:[.,]\p{N}+)*`;
 const WORDS = new RegExp(`${WORD}|${NUMBER}`, "gu");
 const IS_WORD = new RegExp(`^${WORD}$`, "u");
 const IS_NUMBER = new RegExp(`^${NUMBER}$`, "u");
+const QUOTES = /^["'“”‘’„‚«»‹›「」『』｢｣]$/u;
+
+/** Whether `word` is a number word or digits. */
+export function isNumber(word: string): boolean {
+	const lower = word.toLowerCase();
+	return numbers.has(lower) || IS_NUMBER.test(lower);
+}
 
 /**
  * Whether the parser reads this token: a word, or digits, which stand where a
@@ -175,6 +184,13 @@ function lex(input: Input | TokensWithText): Token[] {
 	const allCaps =
 		written.length > 1 &&
 		written.every((word) => word.written === word.written.toUpperCase());
+	// The marks must touch the word: 'sitelen' anu 'kalama' has no quoted anu.
+	const text =
+		typeof input === "string"
+			? input
+			: "text" in input
+				? input.text
+				: undefined;
 	const source =
 		typeof input === "string"
 			? undefined
@@ -195,6 +211,24 @@ function lex(input: Input | TokensWithText): Token[] {
 			source
 				.slice(word.position + 1, next?.position ?? source.length)
 				.some((t) => !isBlank(t) && /[,;:.!?…–—]/u.test(t));
+		// A particle alone in quotation marks (nimi „pi“) is a word being
+		// mentioned, not grammar. Its value no longer matches the particle.
+		const quoted =
+			text !== undefined &&
+			word.offset !== undefined &&
+			particles.has(value.toLowerCase()) &&
+			QUOTES.test(text[word.offset - 1] ?? "") &&
+			QUOTES.test(text[word.offset + word.written.length] ?? "");
+		if (quoted) {
+			return {
+				...word,
+				type: "word_content",
+				value: `“${value}”`,
+				quoted: true,
+				...(pause && { pause: true as const }),
+				...(punctuated && { punctuated: true as const }),
+			};
+		}
 		return {
 			...word,
 			type: classify(value),

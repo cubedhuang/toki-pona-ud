@@ -8,6 +8,8 @@ import {
 	makeOptionalList,
 	makeCoordination,
 	afterPause,
+	joinClauses,
+	notNumber,
 } from "./tree.js";
 import { TokiPonaLexer } from "./lex.js";
 
@@ -41,7 +43,15 @@ Vocative -> GeneralSubject WordVocativeMarker {% makeNode("vocative", 0) %}
 Sentence -> WordSentenceStarter Sentence {% makeNode("clause", 1) %}
 Sentence -> Context Sentence {% makeNode("clause", 1) %}
 Sentence -> Clause<any> {% id %}
-# Sentence -> Sentence WordEmphasis {% makeNode("clause", 0) %}
+Sentence -> JoinedClauses {% id %}
+
+JoinedClauses -> FullSentence FullSentence {% afterPause(joinClauses) %}
+JoinedClauses -> JoinedClauses FullSentence {% afterPause(joinClauses) %}
+
+FullSentence -> WordSentenceStarter FullSentence {% makeNode("clause", 1) %}
+FullSentence -> Context FullSentence {% makeNode("clause", 1) %}
+FullSentence -> Clause<strict> {% id %}
+FullSentence -> Vocative FullSentence {% makeNode("main", 1) %}
 
 Context -> GeneralSubject WordContextMarker {% makeNode("context_phrase", 0) %}
 Context -> PrepositionPhrase WordContextMarker {% makeNode("context_phrase", 0) %}
@@ -53,6 +63,7 @@ Context -> Clause<strict> WordContextMarker {% makeNode("context_clause", 0) %}
 Clause<any> -> GeneralSubject {% id %}
 Clause<P> -> MarkedSubject Predicates<li> {% makeNode("clause_marked_subject", 1) %}
 Clause<P> -> (UnmarkedSubject {% makeNode("subject", 0) %}) Predicates<none> {% makeNode("clause_unmarked_subject", 1) %}
+Clause<P> -> (EmphasizedUnmarkedSubject {% makeNode("subject", 0) %}) Predicates<none> {% makeNode("clause_unmarked_subject", 1) %}
 Clause<P> -> GeneralSubject Predicates<o> {% makeNode("clause_optative", 1) %}
 Clause<P> -> Predicates<o> {% makeNode("clause_imperative", 0) %}
 
@@ -73,6 +84,10 @@ SubjectMarker -> WordSubjectMarker {% id %}
 SubjectMarker -> WordDisjunctMarker {% id %}
 
 UnmarkedSubject -> WordUnmarkedSubject {% id %}
+EmphasizedUnmarkedSubject -> WordUnmarkedSubject SubjectEmphasis {% makeNode("phrase", 0) %}
+
+SubjectEmphasis -> "kin" {% makeWord("content") %}
+SubjectEmphasis -> WordEmphasis {% id %}
 
 # M {none/li/o/marked} is what the predicate can be marked with
 Predicates<M> -> Predicate<M> {% id %}
@@ -131,7 +146,12 @@ PiModifier -> WordRegrouper PiPhrase<multiple> {% makeNode("pi", 1) %}
 PiModifier -> WordRegrouper WordQuestion {% makeNode("pi", 1) %}
 
 NanpaPhrase<M> -> SimplePhrase<M> {% id %}
-NanpaPhrase<M> -> NanpaPhrase<any> Ordinal {% makeNode("phrase", 0) %}
+NanpaPhrase<M> -> OrdinalPhrase {% id %}
+
+OrdinalPhrase -> NanpaPhrase<any> Ordinal {% makeNode("phrase", 0) %}
+# Modifiers after the ordinal, as in tenpo nanpa wan ni. A number there would
+# be part of the ordinal.
+OrdinalPhrase -> OrdinalPhrase WordModifier {% notNumber(makeNode("phrase", 0)) %}
 
 Ordinal -> WordOrdinalMarker Number {% makeNode("ordinal", 0) %}
 
