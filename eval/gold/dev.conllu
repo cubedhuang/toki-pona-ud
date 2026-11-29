@@ -678,3 +678,154 @@
 6	seme	seme	PRON	_	PronType=Int	4	obj	_	SpaceAfter=No
 7	?	?	PUNCT	_	_	4	punct	_	_
 
+# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p93-s3
+# text = tawa ni la: mi sona e ni:
+# source = poki:2022/07/sona-sin-pona-tan-jan-sewi-jojane.md#93
+# construction = la-colon
+1	tawa	tawa	ADP	_	_	2	case	_	_
+2	ni	ni	PRON	_	PronType=Dem	6	obl	_	_
+3	la	la	ADP	_	_	2	case	_	SpaceAfter=No
+4	:	:	PUNCT	_	_	2	punct	_	_
+5	mi	mi	PRON	_	Person=1|PronType=Prs	6	nsubj	_	_
+6	sona	sona	VERB	_	_	0	root	_	_
+7	e	e	ADP	_	_	8	case	_	_
+8	ni	ni	PRON	_	PronType=Dem	6	obj	_	SpaceAfter=No
+9	:	:	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 2021-01-lipu-sin-p3-s6
+# text = taso ona li pona tawa jan ike taso.
+# source = poki:2021/01/lipu-sin.md#3
+# construction = taso-modifier
+1	taso	taso	CCONJ	_	_	4	cc	_	_
+2	ona	ona	PRON	_	Person=3|PronType=Prs	4	nsubj	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	pona	pona	ADJ	_	_	0	root	_	_
+5	tawa	tawa	ADP	_	_	6	case	_	_
+6	jan	jan	NOUN	_	_	4	obl	_	_
+7	ike	ike	ADJ	_	_	6	amod	_	_
+8	taso	taso	ADV	_	_	6	advmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2023-05-moku-pi-tenpo-pini-p6-s4
+# text = ala li open e ona.
+# source = poki:2023/05/moku-pi-tenpo-pini.md#6
+# construction = ale-head
+1	ala	ala	PRON	_	PronType=Neg	3	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	3	aux	_	_
+3	open	open	VERB	_	_	0	root	_	_
+4	e	e	ADP	_	_	5	case	_	_
+5	ona	ona	PRON	_	Person=3|PronType=Prs	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2021-02-isipin-p12-s2
+# text = nimi 'isipin' li nimi pi kon pona.
+# source = poki:2021/02/isipin.md#12
+# construction = quoted-mention
+1	nimi	nimi	NOUN	_	_	6	nsubj	_	_
+2	'	'	PUNCT	_	_	3	punct	_	SpaceAfter=No
+3	isipin	isipin	NOUN	_	_	1	appos	_	SpaceAfter=No
+4	'	'	PUNCT	_	_	3	punct	_	_
+5	li	li	AUX	_	Mood=Ind	6	aux	_	_
+6	nimi	nimi	NOUN	_	_	0	root	_	_
+7	pi	pi	PART	_	_	8	mark	_	_
+8	kon	kon	NOUN	_	_	6	nmod	_	_
+9	pona	pona	ADJ	_	_	8	amod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 2021-08-lawa-jan-li-kama-sona-e-nasin-toki-kepeken-nasin-seme-p2-s2
+# text = jan mute li lon tomo pi kama sona.
+# source = poki:2021/08/lawa-jan-li-kama-sona-e-nasin-toki-kepeken-nasin-seme.md#2
+# construction = pi-head-modified
+1	jan	jan	NOUN	_	_	5	nsubj	_	_
+2	mute	mute	ADJ	_	_	1	amod	_	_
+3	li	li	AUX	_	Mood=Ind	5	aux	_	_
+4	lon	lon	ADP	_	_	5	case	_	_
+5	tomo	tomo	NOUN	_	_	0	root	_	_
+6	pi	pi	PART	_	_	7	mark	_	_
+7	kama	kama	NOUN	_	_	5	nmod	_	_
+8	sona	sona	NOUN	_	_	7	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 2026-08-pakala-tawa-sona-p17-s5
+# text = sike pi tomo tawa sina li kama telo anu kiwen.
+# source = poki:2026/08/pakala-tawa-sona.md#17
+# construction = anu-preverb
+1	sike	sike	NOUN	_	_	7	nsubj	_	_
+2	pi	pi	PART	_	_	3	mark	_	_
+3	tomo	tomo	NOUN	_	_	1	nmod	_	_
+4	tawa	tawa	NOUN	_	_	3	nmod	_	_
+5	sina	sina	PRON	_	Person=2|PronType=Prs	3	nmod	_	_
+6	li	li	AUX	_	Mood=Ind	7	aux	_	_
+7	kama	kama	VERB	_	_	0	root	_	_
+8	telo	telo	NOUN	_	_	7	xcomp	_	_
+9	anu	anu	CCONJ	_	_	10	cc	_	_
+10	kiwen	kiwen	NOUN	_	_	8	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 2024-08-nasin-Lanpan-p10-s24
+# text = “sina lukin pona!”
+# source = poki:2024/08/nasin-Lanpan.md#10
+# construction = lukin-manner
+1	“	“	PUNCT	_	_	3	punct	_	SpaceAfter=No
+2	sina	sina	PRON	_	Person=2|PronType=Prs	3	nsubj	_	_
+3	lukin	lukin	VERB	_	_	0	root	_	_
+4	pona	pona	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	!	!	PUNCT	_	_	3	punct	_	SpaceAfter=No
+6	”	”	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 2022-02-musi-monopoli-li-musi-ala-tan-ni-p7-s3
+# text = tenpo jan mute li tawa weka tan ni.
+# source = poki:2022/02/musi-monopoli-li-musi-ala-tan-ni.md#7
+# construction = tawa-manner
+1	tenpo	tenpo	NOUN	_	_	5	nsubj	_	_
+2	jan	jan	NOUN	_	_	1	nmod	_	_
+3	mute	mute	ADJ	_	_	1	amod	_	_
+4	li	li	AUX	_	Mood=Ind	5	aux	_	_
+5	tawa	tawa	VERB	_	_	0	root	_	_
+6	weka	weka	ADV	_	_	5	advmod	_	_
+7	tan	tan	ADP	_	_	8	case	_	_
+8	ni	ni	PRON	_	PronType=Dem	5	obl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p25-s11
+# text = kiwen lon noka mi li kama kalama.
+# source = poki:2024/08/lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno.md#25
+# construction = subject-preposition
+1	kiwen	kiwen	NOUN	_	_	6	nsubj	_	_
+2	lon	lon	ADP	_	_	3	case	_	_
+3	noka	noka	NOUN	_	_	1	nmod	_	_
+4	mi	mi	PRON	_	Person=1|PronType=Prs	3	nmod	_	_
+5	li	li	AUX	_	Mood=Ind	6	aux	_	_
+6	kama	kama	VERB	_	_	0	root	_	_
+7	kalama	kalama	VERB	_	_	6	xcomp	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 2021-10-lipu-tan-jan-sekupija-p7-s1
+# text = toki pi jan wan tan jan Anle
+# source = poki:2021/10/lipu-tan-jan-sekupija.md#7
+# construction = title-preposition
+1	toki	toki	NOUN	_	_	0	root	_	_
+2	pi	pi	PART	_	_	3	mark	_	_
+3	jan	jan	NOUN	_	_	1	nmod	_	_
+4	wan	wan	NUM	_	NumType=Card	3	nummod	_	_
+5	tan	tan	ADP	_	_	6	case	_	_
+6	jan	jan	NOUN	_	_	1	nmod	_	_
+7	Anle	Anle	PROPN	_	_	6	compound	_	_
+
+# sent_id = 2023-08-mi-en-waso-kaka-p233-s3
+# text = ona li sama lili jan, li sama lili soweli kin.
+# source = poki:2023/08/mi-en-waso-kaka.md#233
+# construction = sama-degree
+1	ona	ona	PRON	_	Person=3|PronType=Prs	5	nsubj	_	_
+2	li	li	AUX	_	Mood=Ind	5	aux	_	_
+3	sama	sama	ADP	_	_	5	case	_	_
+4	lili	lili	ADV	_	_	5	advmod	_	_
+5	jan	jan	NOUN	_	_	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	li	li	AUX	_	Mood=Ind	10	aux	_	_
+8	sama	sama	ADP	_	_	10	case	_	_
+9	lili	lili	ADV	_	_	10	advmod	_	_
+10	soweli	soweli	NOUN	_	_	5	conj	_	_
+11	kin	kin	ADV	_	_	10	advmod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	5	punct	_	_
+

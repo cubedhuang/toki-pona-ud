@@ -141,6 +141,8 @@ PrepositionPhrase -> Preposition DisjunctPhrase {% makeNode("preposition_phrase"
 
 Preposition -> WordPreposition {% id %}
 Preposition -> WordPreposition WordNegator {% makeNode("negated_preposition", 0) %}
+# in practice it seems that sama is the only one that really gets a degree
+Preposition -> WordPrepositionSama WordDegree {% makeNode("degree_preposition", 0) %}
 
 ### Phrases
 
@@ -185,6 +187,9 @@ WordContextMarker -> "la" {% makeWord("context_marker") %}
 WordSubjectMarker -> "en" {% makeWord("subject_marker") %}
 WordNegator -> "ala" WordEmphasis:?  {% makeWord("negator") %}
 WordDisjunctMarker -> "anu" {% makeWord("disjunct_marker") %}
+WordPrepositionSama -> "sama" {% makeWord("preposition") %}
+WordDegree -> "lili" WordEmphasis:? {% makeWord("degree") %}
+WordDegree -> "mute" WordEmphasis:? {% makeWord("degree") %}
 
 WordPredicateMarker -> WordIndicativeMarker {% id %}
 WordPredicateMarker -> WordDeonticMarker {% id %}

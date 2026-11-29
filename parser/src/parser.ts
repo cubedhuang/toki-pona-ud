@@ -261,20 +261,19 @@ function isPrepositionManner(tree: Tree): boolean {
 	const preposition = leftmostWord(tree.children[0]!).text.toLowerCase();
 	const object = tree.children[1]!;
 	const head = headWord(object).text.toLowerCase();
-	const bare = object.type === "word" ? head : undefined;
-	// Also with a later preposition phrase read into the degree (lon mute lon
-	// tomo poki), but not with a real object after it: sama lili kulupu Epesi.
+	// The word alone or with other degrees (sama lili taso "only a little
+	// alike"), or with a later preposition phrase read into it (lon
+	// mute lon tomo poki, tawa sike lon jan), but not with a real object after
+	// it: sama lili kulupu Epesi.
 	const [, next] = words(object);
-	if (
-		DEGREES.has(head) &&
-		(bare !== undefined ||
-			(next !== undefined && prepositions.has(next.text.toLowerCase())))
-	) {
-		return true;
-	}
+	const alone =
+		object.type === "word" ||
+		words(object).every((w) => DEGREES.has(w.text.toLowerCase())) ||
+		(next !== undefined && prepositions.has(next.text.toLowerCase()));
+	if (DEGREES.has(head) && alone) return true;
 	return (
 		preposition === "tawa" &&
-		(head === "noka" || (bare !== undefined && MANNERS.has(bare)))
+		(head === "noka" || (alone && MANNERS.has(head)))
 	);
 }
 
@@ -357,6 +356,11 @@ function scoreTree(tree: Tree, modifier = false): number {
 			score -= 1.5;
 		}
 	}
+
+	// sama lili mi is "a little like me", not "like my little one". Only by
+	// half a point, so that before another preposition, sama lili is still
+	// "a little similar": ona li sama lili tawa ma Kanse.
+	if (tree.label === "degree_preposition") score += 0.5;
 
 	// A preposition phrase rarely has one inside its object: in mi tawa lon
 	// ma, tawa is the verb and lon ma its own phrase.

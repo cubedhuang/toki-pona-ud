@@ -783,6 +783,197 @@ export const constructions: Construction[] = [
 		decision: "A colon ends a sentence",
 		test: (s) => /:\s*$/.test(s.sentence.text),
 	},
+	{
+		id: "la-colon",
+		group: "la",
+		label: "Colon after la",
+		example: "tawa ni la: ona li wile ala tawa",
+		decision: "A colon ends a sentence",
+		test: (s) => /\bla\s*:\s*\S/iu.test(s.sentence.text),
+	},
+
+	// From the review of round 3
+	{
+		id: "taso-modifier",
+		group: "Phrases",
+		label: "taso as a modifier",
+		example: "ona taso li kama",
+		decision: "Modifiers",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "taso" &&
+					k > 0 &&
+					isContent(s.w[k - 1]) &&
+					!s.pauseAfter(k - 1),
+			),
+	},
+	{
+		id: "ale-head",
+		group: "Phrases",
+		label: "ale or ala heading a phrase",
+		example: "ale li pona, ala li lon",
+		decision: "Numbers and quantifiers",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					["ale", "ali", "ala"].includes(w) &&
+					(k === 0 || ["e", ...PREPOSITIONS].includes(s.w[k - 1]!)) &&
+					["li", "la", undefined].includes(s.w[k + 1]),
+			),
+	},
+	{
+		id: "quoted-mention",
+		group: "Phrases",
+		label: "A quoted word after a noun",
+		example: "nimi “pakala”",
+		decision: "Modifiers",
+		test: (s) => {
+			const t = s.sentence.tokens;
+			return t.some(
+				(token, i) =>
+					i > 0 &&
+					WORD.test(t[i - 1]!) &&
+					!PARTICLES.has(t[i - 1]!.toLowerCase()) &&
+					/^["“„«'‘]$/u.test(token) &&
+					WORD.test(t[i + 1] ?? "") &&
+					/^["”“»'’]$/u.test(t[i + 2] ?? ""),
+			);
+		},
+	},
+	{
+		id: "pi-head-modified",
+		group: "Phrases",
+		label: "A pi phrase whose head has its own modifier",
+		example: "nasin pi kama suno",
+		decision: "Intransitive predicates: events are VERB, states are ADJ",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "pi" &&
+					isContent(s.w[k + 1]) &&
+					isContent(s.w[k + 2]) &&
+					!s.pauseAfter(k + 1) &&
+					![
+						"mute",
+						"lili",
+						"suli",
+						"wawa",
+						"ala",
+						"kin",
+						"taso",
+						"a",
+					].includes(s.w[k + 2]!),
+			),
+	},
+	{
+		id: "anu-preverb",
+		group: "Coordination",
+		label: "anu after a preverb's complement",
+		example: "mi ken pimeja anu walo",
+		decision: "Coordination with anu: parallel heads",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					PREVERBS.has(w) &&
+					["li", "o", "mi", "sina"].includes(s.w[k - 1] ?? "") &&
+					isContent(s.w[k + 1]) &&
+					s.w[k + 2] === "anu" &&
+					!PREVERBS.has(s.w[k + 3] ?? "") &&
+					!PRONOUNS.has(s.w[k + 3] ?? "") &&
+					!["seme", undefined].includes(s.w[k + 3]),
+			),
+	},
+	{
+		id: "sama-degree",
+		group: "Phrases",
+		label: "A degree on sama",
+		example: "ona li sama lili mi",
+		decision: "e, prepositions and vocative o are ADP case",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "sama" &&
+					["lili", "mute"].includes(s.w[k + 1] ?? "") &&
+					!s.pauseAfter(k + 1) &&
+					isContent(s.w[k + 2]) &&
+					!PREPOSITIONS.has(s.w[k + 2]!) &&
+					!["mute", "lili", "kin", "ala", "a"].includes(s.w[k + 2]!),
+			),
+	},
+	{
+		id: "lukin-manner",
+		group: "Clauses",
+		label: "lukin before a bare word with no verb sense",
+		example: "meli li lukin sewi",
+		decision: "Preverbs are VERB with an xcomp",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "lukin" &&
+					["li", "o", "mi", "sina"].includes(s.w[k - 1] ?? "") &&
+					isContent(s.w[k + 1]) &&
+					s.w[k + 1] !== "ala" &&
+					!hasVerbSense(s.w[k + 1]!) &&
+					s.pauseAfter(k + 1),
+			),
+	},
+	{
+		id: "tawa-manner",
+		group: "Clauses",
+		label: "tawa with a manner",
+		example: "mi wile tawa noka",
+		decision: "Preverbs are VERB with an xcomp",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "tawa" &&
+					(["li", "o", "mi", "sina"].includes(s.w[k - 1] ?? "") ||
+						PREVERBS.has(s.w[k - 1] ?? "")) &&
+					["noka", "sike", "wawa", "weka", "pona", "suli"].includes(
+						s.w[k + 1] ?? "",
+					),
+			),
+	},
+	{
+		id: "subject-preposition",
+		group: "Clauses",
+		label: "A preposition phrase in the subject",
+		example: "jan tan ma Nijon li kama",
+		decision: "A preposition phrase can modify the subject",
+		test: (s) => {
+			const li = s.w.indexOf("li");
+			if (li < 0) return false;
+			return s.w
+				.slice(1, li)
+				.some(
+					(w, k) =>
+						["lon", "tan", "kepeken"].includes(w) &&
+						isContent(s.w[k + 2]) &&
+						!["mi", "sina"].includes(s.w[0]!),
+				);
+		},
+	},
+	{
+		id: "title-preposition",
+		group: "Text",
+		label: "A phrase and a preposition phrase alone, as a title",
+		example: "kalama sin lon lawa mi",
+		decision: "A preposition phrase can modify the subject",
+		test: (s) =>
+			!["li", "o", "e", "la"].some((w) => s.has(w)) &&
+			s.w.length >= 3 &&
+			isContent(s.w[0]) &&
+			!PREPOSITIONS.has(s.w[0]!) &&
+			!["mi", "sina"].includes(s.w[0]!) &&
+			s.w
+				.slice(1)
+				.some(
+					(w, k) =>
+						["lon", "tan", "kepeken"].includes(w) &&
+						isContent(s.w[k + 2]),
+				),
+	},
 ];
 
 /** The constructions a sentence contains. */

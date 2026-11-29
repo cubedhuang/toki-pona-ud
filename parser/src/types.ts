@@ -24,6 +24,7 @@ export const phraseLabels = [
 	"preposition_phrase",
 	"preposition_fragment",
 	"negated_preposition",
+	"degree_preposition",
 	"& prepositions",
 	"option",
 	"& disjuncts",
@@ -41,6 +42,7 @@ export const wordRoles = [
 	"number",
 	"emphasis",
 	"negator", // ala
+	"degree", // lili, mute on a preposition: sama lili mi
 	"preverb",
 	"preposition",
 	"object_marker", // e

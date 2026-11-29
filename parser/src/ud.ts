@@ -306,6 +306,14 @@ export function toUD(
 		}
 	}
 
+	// A degree on a preposition (sama lili mi "a little like me") modifies the
+	// phrase, so it goes on the object, as English right in right after the
+	// show does.
+	for (const [word, i] of info) {
+		const object = i.head && info.get(i.head)!.head;
+		if (word.role === "degree" && object) i.head = object;
+	}
+
 	// Emphasis ending the sentence (sina ken kama a) is on the whole of it, or
 	// on the last clause, if clauses are joined (ale li pona tawa mi, mi pilin
 	// pona mute a!).
@@ -681,6 +689,9 @@ function nounPhraseBefore(
 		const pi = result.some((c) => c.head === i + 1 && c.deprel === "mark");
 		if (t.head === 0) break;
 		if (!word.includes(t.deprel) && !(t.deprel === "nmod" && !pi)) break;
+		// Not to a head after the parenthetical, which appos can't have: in
+		// sama lili [sama] sike, lili modifies the phrase of sike.
+		if (t.head - 1 > position) break;
 		i = t.head - 1;
 	}
 	return nominal;
@@ -932,6 +943,7 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 		case "disjunct_marker":
 			return "cc";
 		case "negator":
+		case "degree":
 			return "advmod";
 		case "emphasis":
 			return "discourse";
@@ -996,6 +1008,7 @@ function uposOf(word: Word, info: Info): string {
 		case "emphasis":
 			return "INTJ";
 		case "negator":
+		case "degree":
 			return "ADV";
 		case "preverb":
 			return "VERB";

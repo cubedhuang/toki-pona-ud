@@ -10,7 +10,8 @@ Writes OUT_DIR/<same name>.jsonl with one line per message that has at least one
 - A line break ends a sentence unless the sentence clearly goes on: the line ends with a comma
   or with li, e, la, pi, en, anu or o, or the next line starts with li, e, la, pi, en or anu.
   Such lines are joined with a space first. See join_lines.
-- Sentences end at . ? ! : ; … and newlines, but not at brackets or dashes. A bracket opened
+- Sentences end at . ? ! : ; … and newlines, but not at brackets or dashes, or at a colon
+  right after la (tawa ni la: ona li wile ala tawa). A bracket opened
   in the middle of a sentence keeps everything up to its closing bracket in that sentence, even
   across sentence punctuation. A bracket opened at the start of a sentence doesn't, so
   `(ona li pona. sina seme?)` is two sentences, like it would be without the brackets.
@@ -59,8 +60,13 @@ class Sentences(SentTokenizer):
             if not sentence:
                 continue
             # A bracket opened mid-sentence that closes later in the message keeps
-            # everything up to it together.
-            if sentences and interrupting(sentences[-1]) & set("".join(pieces[i:])):
+            # everything up to it together. So does a colon after la, which
+            # introduces the rest of the sentence rather than ending one: tawa
+            # ni la: ona li wile ala tawa.
+            if sentences and (
+                interrupting(sentences[-1]) & set("".join(pieces[i:]))
+                or LA_COLON.search(sentences[-1])
+            ):
                 sentences[-1] += " " + sentence
             else:
                 sentences.append(sentence)
@@ -68,6 +74,7 @@ class Sentences(SentTokenizer):
 
 
 BRACKETS = {"(": ")", "[": "]"}
+LA_COLON = re.compile(r"\bla\s*:$", re.IGNORECASE)
 
 
 def interrupting(sentence: str) -> set[str]:
