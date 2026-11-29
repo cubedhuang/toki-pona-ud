@@ -15,6 +15,6 @@
 	},
 	"note": "",
 	"verdict": "errors",
-	"tree": "# sent_id = 2024-03-toki-10000000000-pi-nasin-limili-p10-s29\n# text = 33 walo ni li jaki\n1\t33\t33\tNUM\t_\tNumType=Card\t5\tdiscourse\t_\t_\n2\twalo\twalo\tNUM\t_\t_\t5\tnsubj\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t2\tdet\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tjaki\tjaki\tADJ\t_\t_\t0\troot\t_\t_\n\n",
+	"tree": "# sent_id = 2024-03-toki-10000000000-pi-nasin-limili-p10-s29\n# text = 33 walo ni li jaki\n1\t33\t33\tNUM\t_\tNumType=Card\t5\tdiscourse\t_\t_\n2\twalo\twalo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t2\tdet\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tjaki\tjaki\tADJ\t_\t_\t0\troot\t_\t_\n\n",
 	"reviewed": "2026-11-29T01:26:40.913Z"
 }

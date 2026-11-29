@@ -23,6 +23,6 @@
 	},
 	"note": "",
 	"verdict": "errors",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s190\n# text = mi tu ni li sama ala sama?\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\t_\t1\tnummod\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tsama\tsama\tADJ\t_\t_\t0\troot\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\t_\n7\tsama\tsama\tADJ\t_\t_\t5\tconj\t_\tSpaceAfter=No\n8\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s190\n# text = mi tu ni li sama ala sama?\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tsama\tsama\tADJ\t_\t_\t0\troot\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\t_\n7\tsama\tsama\tADJ\t_\t_\t5\tconj\t_\tSpaceAfter=No\n8\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-28T21:54:05.879Z"
 }

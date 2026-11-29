@@ -54,7 +54,9 @@ if (values.seed === undefined) {
 }
 const earlier = values.round ? loadSample() : undefined;
 if (values.round && !earlier) {
-	console.error(`${SAMPLE} doesn't exist; draw the first sample without --round.`);
+	console.error(
+		`${SAMPLE} doesn't exist; draw the first sample without --round.`,
+	);
 	process.exit(1);
 }
 if (earlier?.rounds.some((r) => r.seed === Number(values.seed))) {

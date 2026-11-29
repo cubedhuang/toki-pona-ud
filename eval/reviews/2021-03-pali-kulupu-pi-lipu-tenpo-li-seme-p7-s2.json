@@ -4,6 +4,6 @@
 	"note": "I can't edit the #2 parse but I luka should be NUM + Card I think.",
 	"correctParse": 2,
 	"verdict": "errors",
-	"tree": "# sent_id = 2021-03-pali-kulupu-pi-lipu-tenpo-li-seme-p7-s2\n# text = suli pi lipu ni li sama nanpa luka (A5);\n1\tsuli\tsuli\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tlipu\tlipu\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n6\tsama\tsama\tADP\t_\t_\t7\tcase\t_\t_\n7\tnanpa\tnanpa\tNOUN\t_\t_\t0\troot\t_\t_\n8\tluka\tluka\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\t(\t(\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n10\tA5\tA5\tX\t_\tForeign=Yes\t7\tappos\t_\tSpaceAfter=No\n11\t)\t)\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n12\t;\t;\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2021-03-pali-kulupu-pi-lipu-tenpo-li-seme-p7-s2\n# text = suli pi lipu ni li sama nanpa luka (A5);\n1\tsuli\tsuli\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tlipu\tlipu\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n6\tsama\tsama\tADP\t_\t_\t7\tcase\t_\t_\n7\tnanpa\tnanpa\tNOUN\t_\t_\t0\troot\t_\t_\n8\tluka\tluka\tNUM\t_\tNumType=Ord\t7\tnummod\t_\t_\n9\t(\t(\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n10\tA5\tA5\tX\t_\tForeign=Yes\t7\tappos\t_\tSpaceAfter=No\n11\t)\t)\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n12\t;\t;\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T02:11:55.324Z"
 }
