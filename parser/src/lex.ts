@@ -176,6 +176,23 @@ function words(input: Input | TokensWithText): Written[] {
 }
 
 /**
+ * Whether `word` is a Toki Pona word written in capitals for emphasis (ona li
+ * LILI!, JAN KUNTULI), not a name or acronym (CERN). After nanpa or #,
+ * capitals made of A, M, L, T and W are a numeral in nasin nanpa pona, even
+ * where they spell a word: nanpa LA "105". A single letter is a letter's name
+ * (kalama A, sitelen O), except emphasis after a shouted word: mi tawa WAWA A!
+ */
+function shouted(word: string, numeral: boolean, after: boolean): boolean {
+	return (
+		(word.length > 1 || (word === "A" && after)) &&
+		word === word.toUpperCase() &&
+		word !== word.toLowerCase() &&
+		word.toLowerCase() in lexicon &&
+		!(numeral && /^[AMLTW]+$/.test(word))
+	);
+}
+
+/**
  * Capitals mark names, except on the first word of a sentence and in
  * sentences written in all caps, where they are only spelling.
  */
@@ -199,7 +216,22 @@ function lex(input: Input | TokensWithText): Token[] {
 				: input;
 	const tokens = written.map((word, i): Token => {
 		const value =
-			i === 0 || allCaps ? word.written.toLowerCase() : word.written;
+			i === 0 ||
+			allCaps ||
+			shouted(
+				word.written,
+				written[i - 1]?.written.toLowerCase() === "nanpa" ||
+					(source !== undefined &&
+						source[word.position - 1] === "#") ||
+					(text !== undefined &&
+						word.offset !== undefined &&
+						text[word.offset - 1] === "#"),
+				i > 0 &&
+					written[i - 1]!.written.length > 1 &&
+					shouted(written[i - 1]!.written, false, false),
+			)
+				? word.written.toLowerCase()
+				: word.written;
 		const next = written[i + 1];
 		const pause =
 			!next ||

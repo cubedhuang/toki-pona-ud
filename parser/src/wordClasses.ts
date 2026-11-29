@@ -118,7 +118,7 @@ export const lexicon: Record<string, readonly WordClass[]> = {
 	pimeja: ["ADJECTIVE"],
 	pini: ["VERB", "ADJECTIVE", "NOUN", "PRE-VERB"], // preverb by community usage
 	pipi: ["NOUN"],
-	poka: ["NOUN"],
+	poka: ["NOUN", "ADJECTIVE"], // ADJECTIVE from, e.g., 'jan poka'
 	poki: ["NOUN"],
 	pona: ["ADJECTIVE", "NOUN"],
 	pu: ["VERB", "ADJECTIVE"],

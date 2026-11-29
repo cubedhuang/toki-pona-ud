@@ -12,12 +12,18 @@ import {
 	notNumber,
 } from "./tree.js";
 import { TokiPonaLexer } from "./lex.js";
+import { lexicon } from "./wordClasses.js";
 
 const lexer = new TokiPonaLexer();
 
 // "X ala X" token
 const question = { test: (token) => token.question === true };
 const intj = { test: (token) => token.value === "toki" && token.pause === true };
+// NON-toki pona word in all caps
+const name = {
+	test: (token) =>
+		token.type === "word_modifier_only" && !(token.value.toLowerCase() in lexicon),
+};
 
 // some of the stuff in poki Lapo is segmented with numbers beforehand:
 // "33 walo ni li jaki"
@@ -63,6 +69,7 @@ FullSentence -> Vocative FullSentence {% makeNode("main", 1) %}
 
 Context -> GeneralSubject WordContextMarker {% makeNode("context_phrase", 0) %}
 Context -> PrepositionPhrase WordContextMarker {% makeNode("context_phrase", 0) %}
+Context -> SubjectWithPrepositions WordContextMarker {% makeNode("context_phrase", 0) %}
 Context -> Clause<strict> WordContextMarker {% makeNode("context_clause", 0) %}
 
 ### Clauses
@@ -108,6 +115,7 @@ Predicates<M> -> Predicate<M> {% id %}
 Predicates<M> -> Predicate<M> Predicates<marked> {% makeCoordination("& predicates") %}
 
 Predicate<li> -> WordIndicativeMarker PreverbPhrase {% makeNode("predicate", 1) %}
+Predicate<li> -> WordIndicativeMarker NamePredicate {% makeNode("predicate", 1) %}
 Predicate<o> -> WordDeonticMarker PreverbPhrase {% makeNode("predicate", 1) %}
 Predicate<marked> -> WordPredicateMarker PreverbPhrase {% makeNode("predicate", 1) %}
 Predicate<none> -> PreverbPhrase {% makeNode("predicate", 0) %}
@@ -143,6 +151,11 @@ Preposition -> WordPreposition {% id %}
 Preposition -> WordPreposition WordNegator {% makeNode("negated_preposition", 0) %}
 # in practice it seems that sama is the only one that really gets a degree
 Preposition -> WordPrepositionSama WordDegree {% makeNode("degree_preposition", 0) %}
+
+NamePredicate -> NamePhrase {% makeNode("verb_phrase_intransitive", 0) %}
+NamePredicate -> NamePhrase Prepositions {% makeNode("verb_phrase_intransitive", 0) %}
+NamePhrase -> WordName {% id %}
+NamePhrase -> NamePhrase WordName {% makeNode("phrase", 0) %}
 
 ### Phrases
 
@@ -211,6 +224,7 @@ WordUnmarkedSubject -> %word_unmarked_subject {% makeWord("content") %}
 WordModifier -> %word_modifier_only {% makeWord("content") %}
 WordModifier -> WordEmphasis {% id %}
 WordModifier -> WordHead {% id %}
+WordName -> %name {% makeWord("content") %}
 
 WordQuestion -> %question {% makeWord("content") %}
 

@@ -60,6 +60,12 @@ interface Info extends Context {
 	possessed?: boolean;
 	/** The head of a pi phrase with modifiers of its own (nasin pi kama suno). */
 	grouped?: boolean;
+	/**
+	 * A predicate that is a noun phrase: with a possessor (ni li nasa ona
+	 * "this is their strangeness") or repeating its subject's head with a
+	 * modifier (kipisi nanpa wan li kipisi sona).
+	 */
+	nominal?: boolean;
 	/** A modifier in quotation marks of its own (nimi “pakala”). */
 	mention?: boolean;
 }
@@ -170,6 +176,20 @@ export function toUD(
 		if (tree.label === "pi" && gradesNoun(tree.children[tree.head]!)) {
 			info.get(head)!.grouped = true;
 		}
+		// A personal pronoun after a predicate is its possessor: ni li nasa
+		// ona, toki ni li toki mi ala.
+		if (
+			tree.label === "phrase" &&
+			tree.children.some(
+				(c, i) =>
+					i !== tree.head &&
+					c.type === "word" &&
+					c.role === "content" &&
+					["mi", "sina", "ona"].includes(c.text.toLowerCase()),
+			)
+		) {
+			info.get(head)!.nominal = true;
+		}
 
 		let firstObject: Word | undefined;
 		tree.children.forEach((child, i) => {
@@ -232,6 +252,28 @@ export function toUD(
 	}
 	if (top.type === "phrase" && top.label === "subject") {
 		info.get(root)!.fragment = true;
+	}
+	// A predicate repeating its subject's head with a modifier names a kind
+	// of it: len mi li len esun, toki pona li toki sin. Not with only
+	// degrees or negation, which grade the word: monsuta li monsuta ala, lili
+	// ona li lili mute kin.
+	for (const [subject, i] of info) {
+		if (i.deprel !== "nsubj" || !i.head) continue;
+		const predicate = info.get(i.head)!;
+		if (
+			predicate.slot !== "intransitive" ||
+			i.head.text.toLowerCase() !== subject.text.toLowerCase()
+		) {
+			continue;
+		}
+		const described = [...info].some(
+			([m, d]) =>
+				d.head === i.head &&
+				d.slot === "modifier" &&
+				m.role === "content" &&
+				!GRADERS.has(m.text.toLowerCase()),
+		);
+		if (described) predicate.nominal = true;
 	}
 	info.get(root)!.deprel = "root";
 
@@ -358,7 +400,19 @@ export function toUD(
 		const words = entries.map(([w]) => w);
 		// A name of several words (jan Ke Tami) is held together by flat on
 		// its first word, which is compound on the head.
-		for (const run of adjacentRuns(words, (w) => !!w.name)) {
+		// A name heading its phrase (nimi ona li Davi Hanu) takes the rest of
+		// itself as flat.
+		let next = head.position + 1;
+		const rest = head.name
+			? words.filter((w) => w.name && w.position === next++)
+			: [];
+		for (const word of rest) {
+			Object.assign(info.get(word)!, { head, deprel: "flat" });
+		}
+		for (const run of adjacentRuns(
+			words.filter((w) => !rest.includes(w)),
+			(w) => !!w.name,
+		)) {
 			for (const word of run.slice(1)) {
 				Object.assign(info.get(word)!, {
 					head: run[0],
@@ -496,8 +550,36 @@ export function toUD(
 	}
 
 	attachPunctuation(result);
+	markNnpNumerals(result);
 	if (text !== undefined) markSpaces(result, text);
 	return result;
+}
+
+// A numeral in nasin nanpa pona, written in capitals: A ale 100, M mute 20,
+// L luka 5, T tu 2, W wan 1 (MLLTT is 32).
+const NNP_NUMERAL = /^[AMLTW]+$/;
+
+/**
+ * After nanpa, or #, which stands for it, a nasin nanpa pona numeral is an
+ * ordinal NUM (sike #MLLTT "year 32", nanpa LA "105th"), not a name: nummod
+ * where a name would be compound, with # on it as punctuation.
+ */
+function markNnpNumerals(result: UDToken[]) {
+	result.forEach((t, i) => {
+		const sign = result[i - 1];
+		const nanpa = sign?.lemma === "nanpa";
+		if ((sign?.form !== "#" && !nanpa) || !NNP_NUMERAL.test(t.form)) return;
+		Object.assign(t, {
+			upos: "NUM",
+			feats: { NumType: "Ord" },
+			deprel: ["compound", "flat"].includes(t.deprel)
+				? "nummod"
+				: t.deprel,
+		});
+		// The number of nanpa, as digits are (tenpo mun nanpa LTW).
+		if (nanpa) Object.assign(t, { head: sign.id, deprel: "nummod" });
+		else Object.assign(sign, { head: t.id, deprel: "punct" });
+	});
 }
 
 /**
@@ -1042,15 +1124,22 @@ function uposOf(word: Word, info: Info): string {
 	// English everything and nothing are, and as ni is a pronoun there but a
 	// determiner as a modifier. Alone, they keep their first sense, so ala.
 	// is still the answer "no".
+	// So are they as predicates, as ni is: ijo li ale "things are
+	// everything".
 	if (
 		["ale", "ali", "ala"].includes(text) &&
-		info.slot === "nominal" &&
+		(info.slot === "nominal" || info.slot === "intransitive") &&
 		!info.fragment
 	) {
 		return "PRON";
 	}
 	if (info.slot === "transitive") return "VERB";
 	if (info.slot === "intransitive") {
+		// A noun phrase is headed by a noun, whatever its senses: nasa
+		// "strangeness" in ni li nasa ona.
+		if (info.nominal && info.deprel !== "xcomp" && !(text in PRONOUNS)) {
+			return "NOUN";
+		}
 		// The intransitive predicate keeps its lexical class: its first verb or
 		// adjective sense, otherwise a noun or number. kama "come" is an event,
 		// although Linku lists "arriving, coming" first.

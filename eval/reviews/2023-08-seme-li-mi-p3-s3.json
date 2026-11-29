@@ -1,16 +1,8 @@
 {
 	"sent_id": "2023-08-seme-li-mi-p3-s3",
-	"tokens": {
-		"4": {
-			"upos": "NOUN"
-		},
-		"5": {
-			"deprel": "amod",
-			"upos": "ADJ"
-		}
-	},
+	"tokens": {},
 	"note": "",
-	"reviewed": "2026-11-29T05:26:51.643Z",
+	"reviewed": "2026-11-29T07:50:40.043Z",
 	"verdict": "errors",
-	"tree": "# sent_id = 2023-08-seme-li-mi-p3-s3\n# text = len mi li len esun, li pimeja walo\n1\tlen\tlen\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tlen\tlen\tNOUN\t_\t_\t0\troot\t_\t_\n5\tesun\tesun\tADJ\t_\t_\t4\tamod\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t8\tpunct\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tpimeja\tpimeja\tADJ\t_\t_\t4\tconj\t_\t_\n9\twalo\twalo\tADV\t_\t_\t8\tadvmod\t_\t_\n\n"
+	"tree": "# sent_id = 2023-08-seme-li-mi-p3-s3\n# text = len mi li len esun, li pimeja walo\n1\tlen\tlen\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tlen\tlen\tNOUN\t_\t_\t0\troot\t_\t_\n5\tesun\tesun\tNOUN\t_\t_\t4\tnmod\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t8\tpunct\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tpimeja\tpimeja\tADJ\t_\t_\t4\tconj\t_\t_\n9\twalo\twalo\tADV\t_\t_\t8\tadvmod\t_\t_\n\n"
 }

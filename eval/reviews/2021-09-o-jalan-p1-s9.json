@@ -15,5 +15,7 @@
 		}
 	},
 	"note": "maybe we allow subjects with prepositions before la",
-	"reviewed": "2026-11-29T07:10:59.013Z"
+	"reviewed": "2026-11-29T07:32:00.010Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-09-o-jalan-p1-s9\n# text = pali sama ni, la jan mute li toki e ni:\n1\tpali\tpali\tNOUN\t_\t_\t9\tobl\t_\t_\n2\tsama\tsama\tADP\t_\t_\t3\tcase\t_\t_\n3\tni\tni\tPRON\t_\tPronType=Dem\t1\tnmod\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tmute\tmute\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tni\tni\tPRON\t_\tPronType=Dem\t9\tobj\t_\tSpaceAfter=No\n12\t:\t:\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n"
 }

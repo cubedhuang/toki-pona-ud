@@ -1,34 +1,8 @@
 {
 	"sent_id": "2024-05-jaki-sijelo-ni-li-moli-nanpa-wan-p7-s9",
-	"tokens": {
-		"1": {
-			"head": 10
-		},
-		"2": {
-			"head": 10
-		},
-		"9": {
-			"head": 10
-		},
-		"10": {
-			"head": 0,
-			"deprel": "root",
-			"upos": "ADJ"
-		},
-		"12": {
-			"head": 10,
-			"deprel": "advmod",
-			"upos": "ADV"
-		},
-		"14": {
-			"head": 10
-		},
-		"16": {
-			"head": 10
-		}
-	},
-	"note": "i can't undo it and bring it back to the original parse in the ui yet but this should be correct",
+	"tokens": {},
+	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2024-05-jaki-sijelo-ni-li-moli-nanpa-wan-p7-s9\n# text = taso ilo oko pona en moku nasa pona li lon ala ma pi sijelo jaki.\n1\ttaso\ttaso\tCCONJ\t_\t_\t10\tcc\t_\t_\n2\tilo\tilo\tNOUN\t_\t_\t10\tnsubj\t_\t_\n3\toko\toko\tADJ\t_\t_\t2\tamod\t_\t_\n4\tpona\tpona\tADJ\t_\t_\t2\tamod\t_\t_\n5\ten\ten\tCCONJ\t_\t_\t6\tcc\t_\t_\n6\tmoku\tmoku\tNOUN\t_\t_\t2\tconj\t_\t_\n7\tnasa\tnasa\tADJ\t_\t_\t6\tamod\t_\t_\n8\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tlon\tlon\tADJ\t_\t_\t0\troot\t_\t_\n11\tala\tala\tADV\t_\tPolarity=Neg\t10\tadvmod\t_\t_\n12\tma\tma\tADV\t_\t_\t10\tadvmod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tsijelo\tsijelo\tNOUN\t_\t_\t10\tnmod\t_\t_\n15\tjaki\tjaki\tADJ\t_\t_\t14\tamod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
-	"reviewed": "2026-11-29T07:29:11.751Z"
+	"tree": "# sent_id = 2024-05-jaki-sijelo-ni-li-moli-nanpa-wan-p7-s9\n# text = taso ilo oko pona en moku nasa pona li lon ala ma pi sijelo jaki.\n1\ttaso\ttaso\tCCONJ\t_\t_\t12\tcc\t_\t_\n2\tilo\tilo\tNOUN\t_\t_\t12\tnsubj\t_\t_\n3\toko\toko\tADJ\t_\t_\t2\tamod\t_\t_\n4\tpona\tpona\tADJ\t_\t_\t2\tamod\t_\t_\n5\ten\ten\tCCONJ\t_\t_\t6\tcc\t_\t_\n6\tmoku\tmoku\tNOUN\t_\t_\t2\tconj\t_\t_\n7\tnasa\tnasa\tADJ\t_\t_\t6\tamod\t_\t_\n8\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n10\tlon\tlon\tADP\t_\t_\t12\tcase\t_\t_\n11\tala\tala\tADV\t_\tPolarity=Neg\t10\tadvmod\t_\t_\n12\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tsijelo\tsijelo\tNOUN\t_\t_\t12\tnmod\t_\t_\n15\tjaki\tjaki\tADJ\t_\t_\t14\tamod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T07:47:34.496Z"
 }

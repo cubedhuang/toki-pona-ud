@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s324\n# text = uta mi li pini e pona pi jan pona poka.\n1\tuta\tuta\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tpona\tpona\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tpona\tpona\tADJ\t_\t_\t8\tamod\t_\t_\n10\tpoka\tpoka\tNOUN\t_\t_\t8\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s324\n# text = uta mi li pini e pona pi jan pona poka.\n1\tuta\tuta\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tpona\tpona\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tpona\tpona\tADJ\t_\t_\t8\tamod\t_\t_\n10\tpoka\tpoka\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-28T22:34:10.950Z"
 }

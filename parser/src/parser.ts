@@ -266,9 +266,10 @@ function isPrepositionManner(tree: Tree): boolean {
 	// mute lon tomo poki, tawa sike lon jan), but not with a real object after
 	// it: sama lili kulupu Epesi.
 	const [, next] = words(object);
+	const content = words(object).filter((w) => w.role !== "emphasis");
 	const alone =
-		object.type === "word" ||
-		words(object).every((w) => DEGREES.has(w.text.toLowerCase())) ||
+		content.length === 1 ||
+		content.every((w) => DEGREES.has(w.text.toLowerCase())) ||
 		(next !== undefined && prepositions.has(next.text.toLowerCase()));
 	if (DEGREES.has(head) && alone) return true;
 	return (
@@ -362,6 +363,21 @@ function scoreTree(tree: Tree, modifier = false): number {
 	// "a little similar": ona li sama lili tawa ma Kanse.
 	if (tree.label === "degree_preposition") score += 0.5;
 
+	// kama lon tenpo is "come at a time", with lon tenpo the verb's obl, not
+	// the preverb "come to be at a time": telo li kama ala lon tenpo suno ni.
+	// (kama lon otherwise still reads as a preverb; see decisions.md.)
+	if (tree.label === "preverb_phrase") {
+		const preverb = leftmostWord(tree.children[0]!).text.toLowerCase();
+		// Also when lon is read as a content word (kama lon tenpo suno ni as
+		// "come to be with time …").
+		const [first, second] = words(tree.children[1]!).map((w) =>
+			w.text.toLowerCase(),
+		);
+		if (preverb === "kama" && first === "lon" && second === "tenpo") {
+			score -= 1.5;
+		}
+	}
+
 	// A preposition phrase rarely has one inside its object: in mi tawa lon
 	// ma, tawa is the verb and lon ma its own phrase.
 	if (tree.label === "preposition_phrase") {
@@ -377,7 +393,14 @@ function scoreTree(tree: Tree, modifier = false): number {
 		const phrases = tree.children.slice(1).flatMap(prepositionList);
 		for (const child of phrases) {
 			const preposition = leftmostWord(child).text.toLowerCase();
-			if (preposition === "tawa" || preposition === "sama") score -= 1.5;
+			// Except sama ni "like this": pali sama ni la.
+			const like =
+				preposition === "sama" &&
+				child.type === "phrase" &&
+				headWord(child.children[1]!).text.toLowerCase() === "ni";
+			if ((preposition === "tawa" || preposition === "sama") && !like) {
+				score -= 1.5;
+			}
 		}
 		// Not on mi or sina, which take a predicate without li (mi taso ala,
 		// tan ni), or on a preposition, which starts a phrase of its own (lon
