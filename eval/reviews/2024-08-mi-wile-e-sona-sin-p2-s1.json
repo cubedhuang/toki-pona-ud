@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-wile-e-sona-sin-p2-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-wile-e-sona-sin-p2-s1\n# text = — kon pakala li kama la jan Kasa o awen pona!\n1\t—\t—\tPUNCT\t_\t_\t10\tpunct\t_\t_\n2\tkon\tkon\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tpakala\tpakala\tADJ\t_\t_\t2\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t10\tadvcl\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t5\tmark\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t10\tnsubj\t_\t_\n8\tKasa\tKasa\tPROPN\t_\t_\t7\tcompound\t_\t_\n9\to\to\tAUX\t_\tMood=Opt\t10\taux\t_\t_\n10\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n11\tpona\tpona\tADJ\t_\t_\t10\txcomp\t_\tSpaceAfter=No\n12\t!\t!\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:55:48.172Z"
+}

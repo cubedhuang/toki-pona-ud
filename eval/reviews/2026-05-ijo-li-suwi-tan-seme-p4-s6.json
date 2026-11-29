@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-05-ijo-li-suwi-tan-seme-p4-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-05-ijo-li-suwi-tan-seme-p4-s6\n# text = tan ni la soweli li wile e kili pona.\n1\ttan\ttan\tADP\t_\t_\t2\tcase\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t6\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\tsoweli\tsoweli\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tkili\tkili\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tpona\tpona\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:11:59.721Z"
+}

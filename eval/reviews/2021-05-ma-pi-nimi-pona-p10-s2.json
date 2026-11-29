@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-05-ma-pi-nimi-pona-p10-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-05-ma-pi-nimi-pona-p10-s2\n# text = sina ken lukin e nimi wan la sina lukin e nimi seme?\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tken\tken\tVERB\t_\t_\t9\tadvcl\t_\t_\n3\tlukin\tlukin\tVERB\t_\t_\t2\txcomp\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tnimi\tnimi\tNOUN\t_\t_\t3\tobj\t_\t_\n6\twan\twan\tNUM\t_\tNumType=Card\t5\tnummod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t9\tnsubj\t_\t_\n9\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tnimi\tnimi\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tseme\tseme\tDET\t_\tPronType=Int\t11\tdet\t_\tSpaceAfter=No\n13\t?\t?\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:38:05.150Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p143-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p143-s6\n# text = ' 30 jan Jesu li toki e ni:\n1\t'\t'\tPUNCT\t_\t_\t6\tpunct\t_\t_\n2\t30\t30\tNUM\t_\tNumType=Card\t6\tdiscourse\t_\t_\n3\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n4\tJesu\tJesu\tPROPN\t_\t_\t3\tcompound\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tni\tni\tPRON\t_\tPronType=Dem\t6\tobj\t_\tSpaceAfter=No\n9\t:\t:\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:41:24.751Z"
+}

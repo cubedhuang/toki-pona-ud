@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-11-ma-pi-lipu-tun-p17-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-11-ma-pi-lipu-tun-p17-s8\n# text = ken la sina kute e kalama ni la sina kama wile lukin e lipu.\n1\tken\tken\tADV\t_\t_\t10\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n4\tkute\tkute\tVERB\t_\t_\t10\tadvcl\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tkalama\tkalama\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tni\tni\tDET\t_\tPronType=Dem\t6\tdet\t_\t_\n8\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n9\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t10\tnsubj\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n11\twile\twile\tVERB\t_\t_\t10\txcomp\t_\t_\n12\tlukin\tlukin\tVERB\t_\t_\t11\txcomp\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\tlipu\tlipu\tNOUN\t_\t_\t12\tobj\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:28:31.332Z"
+}

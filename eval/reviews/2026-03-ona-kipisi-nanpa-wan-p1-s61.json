@@ -1,0 +1,12 @@
+{
+	"sent_id": "2026-03-ona-kipisi-nanpa-wan-p1-s61",
+	"tokens": {
+		"3": {
+			"upos": "VERB"
+		}
+	},
+	"note": "not sure whether suno should turn in VERB or stay as a NOUN. in english of course we say \"shines\" but that could be a translation thing",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-03-ona-kipisi-nanpa-wan-p1-s61\n# text = mun li suno lon sewi ona.\n1\tmun\tmun\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tsuno\tsuno\tVERB\t_\t_\t0\troot\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tsewi\tsewi\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:34:21.095Z"
+}

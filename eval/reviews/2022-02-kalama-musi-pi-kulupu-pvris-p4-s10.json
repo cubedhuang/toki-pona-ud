@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-kalama-musi-pi-kulupu-pvris-p4-s10",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-kalama-musi-pi-kulupu-pvris-p4-s10\n# text = “sina sona e ike mi la mi wile ala e toki len.”\n1\t“\t“\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnsubj\t_\t_\n3\tsona\tsona\tVERB\t_\t_\t9\tadvcl\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tike\tike\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnmod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n8\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t9\tnsubj\t_\t_\n9\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n10\tala\tala\tADV\t_\tPolarity=Neg\t9\tadvmod\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\ttoki\ttoki\tNOUN\t_\t_\t9\tobj\t_\t_\n13\tlen\tlen\tADJ\t_\t_\t12\tamod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n15\t”\t”\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:52:56.089Z"
+}

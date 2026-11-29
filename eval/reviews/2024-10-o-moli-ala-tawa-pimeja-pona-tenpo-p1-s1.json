@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-10-o-moli-ala-tawa-pimeja-pona-tenpo-p1-s1",
+	"tokens": {},
+	"note": "honestly no clue what this sentence could mean but the parse seems right",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-10-o-moli-ala-tawa-pimeja-pona-tenpo-p1-s1\n# text = o moli ala tawa pimeja pona tenpo.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tmoli\tmoli\tADJ\t_\t_\t0\troot\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tpimeja\tpimeja\tNOUN\t_\t_\t2\tobl\t_\t_\n6\tpona\tpona\tADJ\t_\t_\t5\tamod\t_\t_\n7\ttenpo\ttenpo\tNOUN\t_\t_\t5\tnmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:20:11.593Z"
+}

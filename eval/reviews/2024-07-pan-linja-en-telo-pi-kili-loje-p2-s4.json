@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-pan-linja-en-telo-pi-kili-loje-p2-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-pan-linja-en-telo-pi-kili-loje-p2-s4\n# text = taso kili lili li pona mute\n1\ttaso\ttaso\tCCONJ\t_\t_\t5\tcc\t_\t_\n2\tkili\tkili\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tlili\tlili\tADJ\t_\t_\t2\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n6\tmute\tmute\tADV\t_\t_\t5\tadvmod\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:03:58.832Z"
+}

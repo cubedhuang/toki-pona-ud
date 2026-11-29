@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-02-toki-poki-pi-lon-ante-p8-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-02-toki-poki-pi-lon-ante-p8-s5\n# text = ma ni li lon poka telo suli.\n1\tma\tma\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tpoka\tpoka\tNOUN\t_\t_\t0\troot\t_\t_\n6\ttelo\ttelo\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tsuli\tsuli\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:37:54.401Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-jan-eli-li-tawa-p8-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-jan-eli-li-tawa-p8-s3\n# text = jan Eli li jan lawa ala la, jan lawa sin o lon.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tEli\tEli\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t13\tadvcl\t_\t_\n5\tlawa\tlawa\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t4\tadvmod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t13\tnsubj\t_\t_\n10\tlawa\tlawa\tNOUN\t_\t_\t9\tnmod\t_\t_\n11\tsin\tsin\tADJ\t_\t_\t9\tamod\t_\t_\n12\to\to\tAUX\t_\tMood=Opt\t13\taux\t_\t_\n13\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:24:39.654Z"
+}

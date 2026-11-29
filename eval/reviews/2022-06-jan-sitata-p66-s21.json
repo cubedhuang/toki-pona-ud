@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p66-s21",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p66-s21\n# text = taso ale ni la jan Sitata li lukin ala ·\n1\ttaso\ttaso\tCCONJ\t_\t_\t8\tcc\t_\t_\n2\tale\tale\tADV\t_\t_\t8\tobl\t_\t_\n3\tni\tni\tADV\t_\t_\t2\tadvmod\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n6\tSitata\tSitata\tPROPN\t_\t_\t5\tcompound\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n9\tala\tala\tADV\t_\tPolarity=Neg\t8\tadvmod\t_\t_\n10\t·\t·\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:27:32.767Z"
+}

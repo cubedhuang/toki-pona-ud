@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-pipi-linja-pi-noka-ala-p2-s10",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-pipi-linja-pi-noka-ala-p2-s10\n# text = ni la ona li ante mute!\n1\tni\tni\tPRON\t_\tPronType=Dem\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tante\tante\tADJ\t_\t_\t0\troot\t_\t_\n6\tmute\tmute\tADV\t_\t_\t5\tadvmod\t_\tSpaceAfter=No\n7\t!\t!\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:41:19.547Z"
+}

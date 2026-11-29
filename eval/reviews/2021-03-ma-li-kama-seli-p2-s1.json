@@ -1,0 +1,12 @@
+{
+	"sent_id": "2021-03-ma-li-kama-seli-p2-s1",
+	"tokens": {
+		"7": {
+			"head": 1
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-03-ma-li-kama-seli-p2-s1\n# text = tenpo sike pi lawa Witowija (1860) la, kon li lete.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t13\tobl\t_\t_\n2\tsike\tsike\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tWitowija\tWitowija\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\t(\t(\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n7\t1860\t1860\tNUM\t_\tNumType=Card\t1\tappos\t_\tSpaceAfter=No\n8\t)\t)\tPUNCT\t_\t_\t7\tpunct\t_\t_\n9\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n10\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n11\tkon\tkon\tNOUN\t_\t_\t13\tnsubj\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tlete\tlete\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:40:21.904Z"
+}

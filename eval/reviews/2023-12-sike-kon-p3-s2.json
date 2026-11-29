@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-12-sike-kon-p3-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-12-sike-kon-p3-s2\n# text = jan Sale en jan sama tu Kope li pali e sike sin pi kon telo.\n1\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n2\tSale\tSale\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\ten\ten\tCCONJ\t_\t_\t4\tcc\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t1\tconj\t_\t_\n5\tsama\tsama\tADJ\t_\t_\t4\tamod\t_\t_\n6\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n7\tKope\tKope\tPROPN\t_\t_\t4\tcompound\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tsike\tsike\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tsin\tsin\tADJ\t_\t_\t11\tamod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tkon\tkon\tNOUN\t_\t_\t11\tnmod\t_\t_\n15\ttelo\ttelo\tNOUN\t_\t_\t14\tnmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:36:15.159Z"
+}

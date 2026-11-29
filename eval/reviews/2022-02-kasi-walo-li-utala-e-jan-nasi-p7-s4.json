@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-kasi-walo-li-utala-e-jan-nasi-p7-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-kasi-walo-li-utala-e-jan-nasi-p7-s4\n# text = jan tu So o tawa tomo lawa.\n1\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tSo\tSo\tPROPN\t_\t_\t1\tcompound\t_\t_\n4\to\to\tAUX\t_\tMood=Opt\t6\taux\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\t_\n7\tlawa\tlawa\tNOUN\t_\t_\t6\tnmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:44:08.190Z"
+}

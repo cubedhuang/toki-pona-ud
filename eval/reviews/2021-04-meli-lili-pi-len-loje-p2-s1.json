@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-04-meli-lili-pi-len-loje-p2-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-meli-lili-pi-len-loje-p2-s1\n# text = jan sama Kime (Grimm) tu li kute e toki mute, li sitelen e toki kute lon lipu.\n1\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n2\tsama\tsama\tADJ\t_\t_\t1\tamod\t_\t_\n3\tKime\tKime\tPROPN\t_\t_\t1\tcompound\t_\t_\n4\t(\t(\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n5\tGrimm\tGrimm\tPROPN\t_\tForeign=Yes\t1\tappos\t_\tSpaceAfter=No\n6\t)\t)\tPUNCT\t_\t_\t5\tpunct\t_\t_\n7\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tkute\tkute\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\ttoki\ttoki\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tmute\tmute\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t15\tpunct\t_\t_\n14\tli\tli\tAUX\t_\tMood=Ind\t15\taux\t_\t_\n15\tsitelen\tsitelen\tVERB\t_\t_\t9\tconj\t_\t_\n16\te\te\tADP\t_\t_\t17\tcase\t_\t_\n17\ttoki\ttoki\tNOUN\t_\t_\t15\tobj\t_\t_\n18\tkute\tkute\tNOUN\t_\t_\t17\tnmod\t_\t_\n19\tlon\tlon\tADP\t_\t_\t20\tcase\t_\t_\n20\tlipu\tlipu\tNOUN\t_\t_\t15\tobl\t_\tSpaceAfter=No\n21\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:34:49.350Z"
+}

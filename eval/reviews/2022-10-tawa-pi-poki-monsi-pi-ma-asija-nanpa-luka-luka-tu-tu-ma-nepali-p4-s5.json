@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-tu-ma-nepali-p4-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-tu-ma-nepali-p4-s5\n# text = tan ni la mi kepeken tenpo suno tu wan.\n1\ttan\ttan\tADP\t_\t_\t2\tcase\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t6\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnsubj\t_\t_\n5\tkepeken\tkepeken\tADP\t_\t_\t6\tcase\t_\t_\n6\ttenpo\ttenpo\tNOUN\t_\t_\t0\troot\t_\t_\n7\tsuno\tsuno\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\ttu\ttu\tNUM\t_\tNumType=Card\t6\tnummod\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Card\t8\tcompound\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:13:27.506Z"
+}

@@ -1,0 +1,13 @@
+{
+	"sent_id": "2025-04-mu-la-meli-ma-li-moli-p1-s3",
+	"tokens": {
+		"4": {
+			"deprel": "advmod",
+			"upos": "ADV"
+		}
+	},
+	"note": "wrong parse chosen",
+	"reviewed": "2026-11-29T04:38:41.854Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2025-04-mu-la-meli-ma-li-moli-p1-s3\n# text = meli li lukin sewi\n1\tmeli\tmeli\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n4\tsewi\tsewi\tADV\t_\t_\t3\tadvmod\t_\t_\n\n"
+}

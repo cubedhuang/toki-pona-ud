@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-musi-pi-kala-ko-p16-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-musi-pi-kala-ko-p16-s6\n# text = ona la mani mute en wile ike li lon.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tmani\tmani\tNOUN\t_\t_\t9\tnsubj\t_\t_\n4\tmute\tmute\tADJ\t_\t_\t3\tamod\t_\t_\n5\ten\ten\tCCONJ\t_\t_\t6\tcc\t_\t_\n6\twile\twile\tNOUN\t_\t_\t3\tconj\t_\t_\n7\tike\tike\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:54:47.142Z"
+}

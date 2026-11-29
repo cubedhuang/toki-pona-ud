@@ -76,7 +76,11 @@ export function inSample(sentId: string): boolean {
 }
 
 function reviewFile(sentId: string) {
-	if (!/^[\w.-]+$/.test(sentId)) throw new Error(`Bad sent_id: ${sentId}`);
+	// Ids come from file names, so they can have any letter (żurek) or
+	// brackets (laso-(laos)), but not a path.
+	if (!sentId || /[/\\\0]/.test(sentId) || sentId.startsWith(".")) {
+		throw new Error(`Bad sent_id: ${sentId}`);
+	}
 	return path.join(REVIEWS, `${sentId}.json`);
 }
 

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p322-s21",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p322-s21\n# text = mi sama ona kepeken ni:\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n2\tsama\tsama\tADP\t_\t_\t3\tcase\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t0\troot\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\tni\tni\tPRON\t_\tPronType=Dem\t3\tobl\t_\tSpaceAfter=No\n6\t:\t:\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:55:20.659Z"
+}

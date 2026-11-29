@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p10-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-09-toki-tawa-jan-pi-lipu-tenpo-jan-Alonola-p10-s5\n# text = mi jo e ma Alonola lon lipu Jutu!\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tma\tma\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tAlonola\tAlonola\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\tlipu\tlipu\tNOUN\t_\t_\t2\tobl\t_\t_\n8\tJutu\tJutu\tPROPN\t_\t_\t7\tcompound\t_\tSpaceAfter=No\n9\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:53:03.978Z"
+}

@@ -1,0 +1,17 @@
+{
+	"sent_id": "2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p35-s54",
+	"tokens": {
+		"4": {
+			"upos": "ADP",
+			"head": 5,
+			"deprel": "case"
+		},
+		"6": {
+			"head": 5
+		}
+	},
+	"note": "like last time this is an instance of prepositional phrases in the subject. maybe we should be more permissive and allow this?",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p35-s54\n# text = [ nasin usawi lon lipu ni li sin.\n1\t[\t[\tPUNCT\t_\t_\t8\tpunct\t_\t_\n2\tnasin\tnasin\tNOUN\t_\t_\t8\tnsubj\t_\t_\n3\tusawi\tusawi\tADJ\t_\t_\t2\tamod\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t2\tnmod\t_\t_\n6\tni\tni\tDET\t_\tPronType=Dem\t5\tdet\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tsin\tsin\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:35:29.205Z"
+}

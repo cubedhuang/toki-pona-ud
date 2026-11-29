@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-08-wawa-pi-pakala-pona-p3-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-08-wawa-pi-pakala-pona-p3-s5\n# text = jan li pona ala e pakala la, pakala ni li awen ike.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpona\tpona\tVERB\t_\t_\t12\tadvcl\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tpakala\tpakala\tNOUN\t_\t_\t3\tobj\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n9\tpakala\tpakala\tNOUN\t_\t_\t12\tnsubj\t_\t_\n10\tni\tni\tDET\t_\tPronType=Dem\t9\tdet\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n13\tike\tike\tADJ\t_\t_\t12\txcomp\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:32:29.519Z"
+}

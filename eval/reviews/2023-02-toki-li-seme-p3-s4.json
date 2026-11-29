@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-02-toki-li-seme-p3-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-02-toki-li-seme-p3-s4\n# text = tenpo pini lili la, kulupu ISO li toki e ni:\n1\ttenpo\ttenpo\tNOUN\t_\t_\t9\tobl\t_\t_\n2\tpini\tpini\tADJ\t_\t_\t1\tamod\t_\t_\n3\tlili\tlili\tADJ\t_\t_\t1\tamod\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n6\tkulupu\tkulupu\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tISO\tISO\tPROPN\t_\t_\t6\tcompound\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tni\tni\tPRON\t_\tPronType=Dem\t9\tobj\t_\tSpaceAfter=No\n12\t:\t:\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:03:54.773Z"
+}

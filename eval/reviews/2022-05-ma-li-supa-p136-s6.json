@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-ma-li-supa-p136-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-ma-li-supa-p136-s6\n# text = a ni la o pali pona lon poka.\n1\ta\ta\tINTJ\t_\t_\t5\tdiscourse\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t5\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\to\to\tAUX\t_\tMood=Imp\t5\taux\t_\t_\n5\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n6\tpona\tpona\tADV\t_\t_\t5\tadvmod\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tpoka\tpoka\tNOUN\t_\t_\t5\tobl\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:13:07.099Z"
+}

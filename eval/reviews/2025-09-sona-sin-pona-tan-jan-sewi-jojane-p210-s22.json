@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p210-s22",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p210-s22\n# text = ’”’ 22 jan Pilato li toki e ni:\n1\t’\t’\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n2\t”\t”\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n3\t’\t’\tPUNCT\t_\t_\t8\tpunct\t_\t_\n4\t22\t22\tNUM\t_\tNumType=Card\t8\tdiscourse\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n6\tPilato\tPilato\tPROPN\t_\t_\t5\tcompound\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tni\tni\tPRON\t_\tPronType=Dem\t8\tobj\t_\tSpaceAfter=No\n11\t:\t:\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:41:11.581Z"
+}

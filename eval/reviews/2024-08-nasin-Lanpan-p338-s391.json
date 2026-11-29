@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p338-s391",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p338-s391\n# text = moli sina li ike tawa mi lon tenpo pini li kama ante tawa tenpo ni.\n1\tmoli\tmoli\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tobl\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\ttenpo\ttenpo\tNOUN\t_\t_\t4\tobl\t_\t_\n9\tpini\tpini\tADJ\t_\t_\t8\tamod\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tkama\tkama\tVERB\t_\t_\t4\tconj\t_\t_\n12\tante\tante\tADJ\t_\t_\t11\txcomp\t_\t_\n13\ttawa\ttawa\tADP\t_\t_\t14\tcase\t_\t_\n14\ttenpo\ttenpo\tNOUN\t_\t_\t12\tobl\t_\t_\n15\tni\tni\tDET\t_\tPronType=Dem\t14\tdet\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:12:22.373Z"
+}

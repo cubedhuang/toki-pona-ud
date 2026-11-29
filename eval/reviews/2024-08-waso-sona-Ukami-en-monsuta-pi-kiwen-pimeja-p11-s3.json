@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p11-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p11-s3\n# text = poki telo sina o pilin e poki mi.\n1\tpoki\tpoki\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\ttelo\ttelo\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t1\tnmod\t_\t_\n4\to\to\tAUX\t_\tMood=Opt\t5\taux\t_\t_\n5\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tpoki\tpoki\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tnmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:43:57.213Z"
+}

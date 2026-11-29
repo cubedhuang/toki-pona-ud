@@ -1,0 +1,16 @@
+{
+	"sent_id": "2023-02-nimi-open-pi-toki-pona-p27-s3",
+	"tokens": {
+		"3": {
+			"deprel": "appos",
+			"upos": "NOUN"
+		},
+		"8": {
+			"deprel": "appos"
+		}
+	},
+	"note": "perhaps single names in quotes after 'nimi' should also have appos? not sure what the part of speech should be. maybe this is actually a parallel of the parentheses situation.",
+	"reviewed": "2026-11-29T05:07:21.810Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-02-nimi-open-pi-toki-pona-p27-s3\n# text = nimi “pakala” en nimi “utala” li ken sama lon open.\n1\tnimi\tnimi\tNOUN\t_\t_\t11\tnsubj\t_\t_\n2\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n3\tpakala\tpakala\tNOUN\t_\t_\t1\tappos\t_\tSpaceAfter=No\n4\t”\t”\tPUNCT\t_\t_\t3\tpunct\t_\t_\n5\ten\ten\tCCONJ\t_\t_\t6\tcc\t_\t_\n6\tnimi\tnimi\tNOUN\t_\t_\t1\tconj\t_\t_\n7\t“\t“\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n8\tutala\tutala\tNOUN\t_\t_\t6\tappos\t_\tSpaceAfter=No\n9\t”\t”\tPUNCT\t_\t_\t8\tpunct\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n12\tsama\tsama\tADJ\t_\t_\t11\txcomp\t_\t_\n13\tlon\tlon\tADP\t_\t_\t14\tcase\t_\t_\n14\topen\topen\tNOUN\t_\t_\t12\tobl\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n"
+}

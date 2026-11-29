@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p14-s29",
+	"tokens": {
+		"7": {
+			"deprel": "appos"
+		}
+	},
+	"note": "not sure whether ale should be DET here",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p14-s29\n# text = mi o awen kepeken nimi “ale” taso tan pilin ni mi.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t3\taux\t_\t_\n3\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\tnimi\tnimi\tNOUN\t_\t_\t3\txcomp\t_\t_\n6\t“\t“\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n7\tale\tale\tDET\t_\tPronType=Tot\t5\tappos\t_\tSpaceAfter=No\n8\t”\t”\tPUNCT\t_\t_\t7\tpunct\t_\t_\n9\ttaso\ttaso\tADJ\t_\t_\t5\tamod\t_\t_\n10\ttan\ttan\tADP\t_\t_\t11\tcase\t_\t_\n11\tpilin\tpilin\tNOUN\t_\t_\t5\tobl\t_\t_\n12\tni\tni\tDET\t_\tPronType=Dem\t11\tdet\t_\t_\n13\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t11\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:06:24.112Z"
+}

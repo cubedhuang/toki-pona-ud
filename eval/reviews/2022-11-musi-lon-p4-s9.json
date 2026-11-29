@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-11-musi-lon-p4-s9",
+	"tokens": {},
+	"note": "nonce words but it still seems to work",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-11-musi-lon-p4-s9\n# text = mi sukumen e likola.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tsukumen\tsukumen\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tlikola\tlikola\tNOUN\t_\t_\t2\tobj\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:24:52.532Z"
+}

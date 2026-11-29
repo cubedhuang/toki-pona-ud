@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p15-s68",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p15-s68\n# text = tomo mi li jo e soweli luka wan.\n1\ttomo\ttomo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tsoweli\tsoweli\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tluka\tluka\tNUM\t_\tNumType=Card\t6\tnummod\t_\t_\n8\twan\twan\tNUM\t_\tNumType=Card\t7\tcompound\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:38:50.068Z"
+}

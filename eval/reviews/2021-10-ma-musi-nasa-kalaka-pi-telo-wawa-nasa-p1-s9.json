@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-ma-musi-nasa-kalaka-pi-telo-wawa-nasa-p1-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-ma-musi-nasa-kalaka-pi-telo-wawa-nasa-p1-s9\n# text = tenpo pini la, tomo ni li ken pali e wawa mute, taso ona li open ala pali e wawa mute.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t8\tobl\t_\t_\n2\tpini\tpini\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t8\tnsubj\t_\t_\n6\tni\tni\tDET\t_\tPronType=Dem\t5\tdet\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n9\tpali\tpali\tVERB\t_\t_\t8\txcomp\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\twawa\twawa\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tmute\tmute\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t17\tpunct\t_\t_\n14\ttaso\ttaso\tCCONJ\t_\t_\t17\tcc\t_\t_\n15\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t17\tnsubj\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\topen\topen\tVERB\t_\t_\t8\tconj\t_\t_\n18\tala\tala\tADV\t_\tPolarity=Neg\t17\tadvmod\t_\t_\n19\tpali\tpali\tVERB\t_\t_\t17\txcomp\t_\t_\n20\te\te\tADP\t_\t_\t21\tcase\t_\t_\n21\twawa\twawa\tNOUN\t_\t_\t19\tobj\t_\t_\n22\tmute\tmute\tADJ\t_\t_\t21\tamod\t_\tSpaceAfter=No\n23\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:11:35.431Z"
+}

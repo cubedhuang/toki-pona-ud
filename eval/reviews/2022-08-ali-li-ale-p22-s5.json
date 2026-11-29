@@ -1,0 +1,12 @@
+{
+	"sent_id": "2022-08-ali-li-ale-p22-s5",
+	"tokens": {
+		"7": {
+			"note": "not sure if this should be DET with the same quote convention thing"
+		}
+	},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-08-ali-li-ale-p22-s5\n# text = jan Wan li kepeken nimi “ali.”\n1\tjan\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tWan\tWan\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\tnimi\tnimi\tNOUN\t_\t_\t0\troot\t_\t_\n6\t“\t“\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n7\tali\tali\tDET\t_\tPronType=Tot\t5\tdet\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n9\t”\t”\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:34:37.041Z"
+}

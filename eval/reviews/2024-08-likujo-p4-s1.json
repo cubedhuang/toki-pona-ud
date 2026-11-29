@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-08-likujo-p4-s1",
+	"tokens": {
+		"5": {
+			"upos": "PRON"
+		}
+	},
+	"note": "observation: should 'ale' headnoun be a pronoun like 'everything'? even something like \"ale pona\" would be \"everything good\". we might need to change this in other places",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-likujo-p4-s1\n# text = wawa li kama tan ale\n1\twawa\twawa\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tale\tale\tPRON\t_\t_\t3\tobl\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:09:08.430Z"
+}

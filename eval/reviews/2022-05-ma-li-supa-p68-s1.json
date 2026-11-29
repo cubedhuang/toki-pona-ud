@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-ma-li-supa-p68-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-ma-li-supa-p68-s1\n# text = ona li ken ala moli e jan ni ale!\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\tmoli\tmoli\tVERB\t_\t_\t3\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tni\tni\tDET\t_\tPronType=Dem\t7\tdet\t_\t_\n9\tale\tale\tDET\t_\tPronType=Tot\t7\tdet\t_\tSpaceAfter=No\n10\t!\t!\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:26:43.550Z"
+}

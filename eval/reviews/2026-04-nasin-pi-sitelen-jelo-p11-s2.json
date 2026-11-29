@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-04-nasin-pi-sitelen-jelo-p11-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-04-nasin-pi-sitelen-jelo-p11-s2\n# text = o kepeken nasin sina a\n1\to\to\tAUX\t_\tMood=Imp\t3\taux\t_\t_\n2\tkepeken\tkepeken\tADP\t_\t_\t3\tcase\t_\t_\n3\tnasin\tnasin\tNOUN\t_\t_\t0\troot\t_\t_\n4\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnmod\t_\t_\n5\ta\ta\tPART\t_\t_\t3\tdiscourse\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:12:02.550Z"
+}

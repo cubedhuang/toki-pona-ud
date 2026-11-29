@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-03-o-pali-e-moku-sule-żurek-p3-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-03-o-pali-e-moku-sule-żurek-p3-s6\n# text = o pana e poki tawa ma seli.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tpoki\tpoki\tNOUN\t_\t_\t2\tobj\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tma\tma\tNOUN\t_\t_\t2\tobl\t_\t_\n7\tseli\tseli\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:37:09.348Z"
+}

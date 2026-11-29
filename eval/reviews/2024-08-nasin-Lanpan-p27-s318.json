@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p27-s318",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s318\n# text = nimi pakala mi li kama e ike pakala mute tawa mi lon tenpo.\n1\tnimi\tnimi\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tpakala\tpakala\tADJ\t_\t_\t1\tamod\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tike\tike\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tpakala\tpakala\tADJ\t_\t_\t7\tamod\t_\t_\n9\tmute\tmute\tADJ\t_\t_\t7\tamod\t_\t_\n10\ttawa\ttawa\tADP\t_\t_\t11\tcase\t_\t_\n11\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tobl\t_\t_\n12\tlon\tlon\tADP\t_\t_\t13\tcase\t_\t_\n13\ttenpo\ttenpo\tNOUN\t_\t_\t5\tobl\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:44:18.356Z"
+}

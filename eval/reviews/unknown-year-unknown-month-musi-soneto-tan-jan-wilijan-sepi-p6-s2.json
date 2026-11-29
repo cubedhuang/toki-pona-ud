@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-musi-soneto-tan-jan-wilijan-sepi-p6-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-musi-soneto-tan-jan-wilijan-sepi-p6-s2\n# text = mi lukin la kasi li kama anpa, la linja jan li kama kule mun.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tlukin\tlukin\tVERB\t_\t_\t13\tadvcl\t_\t_\n3\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n4\tkasi\tkasi\tNOUN\t_\t_\t6\tnsubj\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkama\tkama\tVERB\t_\t_\t13\tadvcl\t_\t_\n7\tanpa\tanpa\tADJ\t_\t_\t6\txcomp\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t7\tpunct\t_\t_\n9\tla\tla\tSCONJ\t_\t_\t6\tmark\t_\t_\n10\tlinja\tlinja\tNOUN\t_\t_\t13\tnsubj\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n14\tkule\tkule\tADJ\t_\t_\t13\txcomp\t_\t_\n15\tmun\tmun\tADV\t_\t_\t14\tadvmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:09:26.472Z"
+}

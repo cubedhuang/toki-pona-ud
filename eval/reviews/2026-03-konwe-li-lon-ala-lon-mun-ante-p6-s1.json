@@ -1,0 +1,12 @@
+{
+	"sent_id": "2026-03-konwe-li-lon-ala-lon-mun-ante-p6-s1",
+	"tokens": {
+		"3": {
+			"note": "NumType=Card is definitely not right. does NUM require NumType? would it be better to say \"no NumType\" rather than assign a bad one and be conservative?"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-03-konwe-li-lon-ala-lon-mun-ante-p6-s1\n# text = tenpo sike 1995 la, jan Mike Mejo (Michel Mayor) en jan Tite Kelo (Didier Queloz) li pali e sona sin:\n1\ttenpo\ttenpo\tNOUN\t_\t_\t22\tobl\t_\t_\n2\tsike\tsike\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\t1995\t1995\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t22\tnsubj\t_\t_\n7\tMike\tMike\tPROPN\t_\t_\t6\tcompound\t_\t_\n8\tMejo\tMejo\tPROPN\t_\t_\t7\tflat\t_\t_\n9\t(\t(\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n10\tMichel\tMichel\tPROPN\t_\tForeign=Yes\t6\tappos\t_\t_\n11\tMayor\tMayor\tPROPN\t_\tForeign=Yes\t10\tflat\t_\tSpaceAfter=No\n12\t)\t)\tPUNCT\t_\t_\t10\tpunct\t_\t_\n13\ten\ten\tCCONJ\t_\t_\t14\tcc\t_\t_\n14\tjan\tjan\tNOUN\t_\t_\t6\tconj\t_\t_\n15\tTite\tTite\tPROPN\t_\t_\t14\tcompound\t_\t_\n16\tKelo\tKelo\tPROPN\t_\t_\t15\tflat\t_\t_\n17\t(\t(\tPUNCT\t_\t_\t18\tpunct\t_\tSpaceAfter=No\n18\tDidier\tDidier\tPROPN\t_\tForeign=Yes\t14\tappos\t_\t_\n19\tQueloz\tQueloz\tPROPN\t_\tForeign=Yes\t18\tflat\t_\tSpaceAfter=No\n20\t)\t)\tPUNCT\t_\t_\t18\tpunct\t_\t_\n21\tli\tli\tAUX\t_\tMood=Ind\t22\taux\t_\t_\n22\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n23\te\te\tADP\t_\t_\t24\tcase\t_\t_\n24\tsona\tsona\tNOUN\t_\t_\t22\tobj\t_\t_\n25\tsin\tsin\tADJ\t_\t_\t24\tamod\t_\tSpaceAfter=No\n26\t:\t:\tPUNCT\t_\t_\t22\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:18:39.013Z"
+}

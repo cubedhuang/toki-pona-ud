@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-tenpo-kulupu-pi-ma-tomo-win-p11-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-tenpo-kulupu-pi-ma-tomo-win-p11-s1\n# text = tomo sona la jan sona wan li kama li toki e tenpo pini pi toki Epelanto tawa mi mute.\n1\ttomo\ttomo\tNOUN\t_\t_\t8\tobl\t_\t_\n2\tsona\tsona\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n5\tsona\tsona\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\twan\twan\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\ttoki\ttoki\tVERB\t_\t_\t8\tconj\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\ttenpo\ttenpo\tNOUN\t_\t_\t10\tobj\t_\t_\n13\tpini\tpini\tADJ\t_\t_\t12\tamod\t_\t_\n14\tpi\tpi\tPART\t_\t_\t15\tmark\t_\t_\n15\ttoki\ttoki\tNOUN\t_\t_\t12\tnmod\t_\t_\n16\tEpelanto\tEpelanto\tPROPN\t_\t_\t15\tcompound\t_\t_\n17\ttawa\ttawa\tADP\t_\t_\t18\tcase\t_\t_\n18\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t10\tobl\t_\t_\n19\tmute\tmute\tADJ\t_\t_\t18\tamod\t_\tSpaceAfter=No\n20\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:27:23.187Z"
+}

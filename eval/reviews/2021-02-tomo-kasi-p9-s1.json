@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-tomo-kasi-p9-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-tomo-kasi-p9-s1\n# text = kulupu sona ni li jo e jan ni:\n1\tkulupu\tkulupu\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tsona\tsona\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tni\tni\tDET\t_\tPronType=Dem\t7\tdet\t_\tSpaceAfter=No\n9\t:\t:\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:25:52.939Z"
+}

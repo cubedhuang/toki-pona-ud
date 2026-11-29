@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-toki-pali-tu-p7-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-toki-pali-tu-p7-s6\n# text = lawa li kama.\n1\tlawa\tlawa\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:37:12.096Z"
+}

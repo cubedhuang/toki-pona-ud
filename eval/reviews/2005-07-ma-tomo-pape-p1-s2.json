@@ -1,0 +1,17 @@
+{
+	"sent_id": "2005-07-ma-tomo-pape-p1-s2",
+	"tokens": {
+		"7": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		},
+		"8": {
+			"upos": "ADJ",
+			"deprel": "amod"
+		}
+	},
+	"note": "'way of arrival of the sun' probably means nominal 'kama'",
+	"reviewed": "2026-11-29T05:27:03.270Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2005-07-ma-tomo-pape-p1-s2\n# text = jan li kama tan nasin pi kama suno li kama tawa ma Sinale li awen lon ni.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tnasin\tnasin\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\tkama\tkama\tNOUN\t_\t_\t5\tnmod\t_\t_\n8\tsuno\tsuno\tADJ\t_\t_\t7\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t3\tconj\t_\t_\n11\ttawa\ttawa\tADP\t_\t_\t12\tcase\t_\t_\n12\tma\tma\tNOUN\t_\t_\t10\tobl\t_\t_\n13\tSinale\tSinale\tPROPN\t_\t_\t12\tcompound\t_\t_\n14\tli\tli\tAUX\t_\tMood=Ind\t15\taux\t_\t_\n15\tawen\tawen\tVERB\t_\t_\t3\tconj\t_\t_\n16\tlon\tlon\tADP\t_\t_\t17\tcase\t_\t_\n17\tni\tni\tPRON\t_\tPronType=Dem\t15\tobl\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n"
+}

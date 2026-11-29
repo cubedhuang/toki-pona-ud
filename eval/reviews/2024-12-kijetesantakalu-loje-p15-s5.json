@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-12-kijetesantakalu-loje-p15-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-12-kijetesantakalu-loje-p15-s5\n# text = sina la kijetesantakalu loje li kijetesantakalu ala kijetesantakalu?\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tkijetesantakalu\tkijetesantakalu\tNOUN\t_\t_\t6\tnsubj\t_\t_\n4\tloje\tloje\tADJ\t_\t_\t3\tamod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkijetesantakalu\tkijetesantakalu\tNOUN\t_\t_\t0\troot\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t8\tadvmod\t_\t_\n8\tkijetesantakalu\tkijetesantakalu\tNOUN\t_\t_\t6\tconj\t_\tSpaceAfter=No\n9\t?\t?\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:35:47.713Z"
+}

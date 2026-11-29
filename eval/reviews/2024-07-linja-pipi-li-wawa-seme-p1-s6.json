@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-linja-pipi-li-wawa-seme-p1-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-linja-pipi-li-wawa-seme-p1-s6\n# text = ni la o jo kepeken luka sina ala, o jo kepeken linja wawa.\n1\tni\tni\tPRON\t_\tPronType=Dem\t4\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\to\to\tAUX\t_\tMood=Imp\t4\taux\t_\t_\n4\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n5\tkepeken\tkepeken\tADP\t_\t_\t6\tcase\t_\t_\n6\tluka\tluka\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tnmod\t_\t_\n8\tala\tala\tDET\t_\tPronType=Neg\t6\tdet\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t11\tpunct\t_\t_\n10\to\to\tAUX\t_\tMood=Imp\t11\taux\t_\t_\n11\tjo\tjo\tVERB\t_\t_\t4\tconj\t_\t_\n12\tkepeken\tkepeken\tADP\t_\t_\t13\tcase\t_\t_\n13\tlinja\tlinja\tNOUN\t_\t_\t11\tobl\t_\t_\n14\twawa\twawa\tADJ\t_\t_\t13\tamod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T04:55:17.535Z"
+}

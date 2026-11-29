@@ -1,0 +1,13 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p58-s152",
+	"tokens": {
+		"6": {
+			"upos": "ADJ",
+			"deprel": "amod"
+		}
+	},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p58-s152\n# text = jan li pana e soweli toki lon insa pi kulupu jan ni.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tsoweli\tsoweli\tNOUN\t_\t_\t3\tobj\t_\t_\n6\ttoki\ttoki\tADJ\t_\t_\t5\tamod\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tinsa\tinsa\tNOUN\t_\t_\t3\tobl\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tkulupu\tkulupu\tNOUN\t_\t_\t8\tnmod\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tni\tni\tDET\t_\tPronType=Dem\t10\tdet\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-29T05:12:57.139Z"
+}
