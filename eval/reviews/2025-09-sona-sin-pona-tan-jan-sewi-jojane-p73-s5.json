@@ -1,19 +1,8 @@
 {
 	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p73-s5",
-	"tokens": {
-		"2": {
-			"deprel": "discourse"
-		},
-		"3": {
-			"head": 7,
-			"deprel": "nsubj"
-		},
-		"4": {
-			"head": 3
-		}
-	},
+	"tokens": {},
 	"note": "",
 	"verdict": "errors",
-	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p73-s5\n# text = ’ 68 jan Simon Petulo li toki e ni:\n1\t’\t’\tPUNCT\t_\t_\t7\tpunct\t_\t_\n2\t68\t68\tNUM\t_\tNumType=Card\t7\tdiscourse\t_\t_\n3\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n4\tSimon\tSimon\tPROPN\t_\t_\t3\tcompound\t_\t_\n5\tPetulo\tPetulo\tPROPN\t_\t_\t4\tflat\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tni\tni\tPRON\t_\tPronType=Dem\t7\tobj\t_\tSpaceAfter=No\n10\t:\t:\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p73-s5\n# text = 68 jan Simon Petulo li toki e ni:\n1\t68\t68\tNUM\t_\tNumType=Card\t6\tdiscourse\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n3\tSimon\tSimon\tPROPN\t_\t_\t2\tcompound\t_\t_\n4\tPetulo\tPetulo\tPROPN\t_\t_\t3\tflat\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tni\tni\tPRON\t_\tPronType=Dem\t6\tobj\t_\tSpaceAfter=No\n9\t:\t:\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T02:04:23.841Z"
 }

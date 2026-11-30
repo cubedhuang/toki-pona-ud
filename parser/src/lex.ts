@@ -45,9 +45,10 @@ export interface Token {
 }
 
 /**
- * What the parser reads: text, which is split into tokens, or tokens (such as
- * sonatoki's), of which only words are parsed. Skipped tokens, like
- * punctuation, still count toward `position`.
+ * What the parser reads: text, which is split into tokens, or tokens, of
+ * which only words are parsed. Skipped tokens, like punctuation, still count
+ * toward `position`. Each bracket and quotation mark should be a token of its
+ * own, as `tokenize` makes them: `).` is `)` and `.`.
  */
 export type Input = string | readonly string[];
 
@@ -123,9 +124,14 @@ const WORD = String.raw`\p{Script=Latin}+(?:['’-]\p{Script=Latin}+)*`;
 const NUMBER = String.raw`\p{N}+(?:[.,]\p{N}+)*`;
 const IS_WORD = new RegExp(`^${WORD}$`, "u");
 const IS_NUMBER = new RegExp(`^${NUMBER}$`, "u");
-// Words, numbers, other letters (other scripts), then runs of anything else.
+// Each bracket and quotation mark.
+const ENCLOSING = [...new Set([...Object.keys(PAIRS), ...Object.values(PAIRS)])]
+	.map((mark) => mark.replace(/[\]\[(){}]/, "\\$&"))
+	.join("");
+// Words, numbers, other letters (other scripts), brackets and quotes, then runs
+// of anything else (... ?!).
 const TOKENS = new RegExp(
-	`${WORD}|${NUMBER}|\\p{L}+|[^\\s\\p{L}\\p{N}]+`,
+	`${WORD}|${NUMBER}|\\p{L}+|[${ENCLOSING}]|[^\\s\\p{L}\\p{N}${ENCLOSING}]+`,
 	"gu",
 );
 

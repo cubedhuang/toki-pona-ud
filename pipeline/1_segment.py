@@ -40,7 +40,7 @@ MIN_SENTENCE_SCORE = 0.8
 MIN_WORDS = 3  # short sentences pass only if the message as a whole is
 MIN_MESSAGE_SCORE_FOR_SHORT = 0.3  # Toki Pona enough
 
-CLOSERS = set(")]}”»›」』")
+CLOSERS = set(")]}”’»›」』｣")
 
 
 class Sentences(SentTokenizer):
@@ -148,7 +148,7 @@ def clean(content: str) -> str:
 
 CANT_END = {"li", "e", "la", "pi", "en", "anu", "o"}
 CANT_BEGIN = CANT_END - {"o"}
-ENDS_SENTENCE = re.compile(r"[.!?:;…][)\]}\"'”’»›」』]*[ \t]*$")
+ENDS_SENTENCE = re.compile(r"[.!?:;…][)\]}\"'”’»›」』｣]*[ \t]*$")
 WORD = re.compile(r"[^\W\d_]+")
 
 
@@ -202,7 +202,7 @@ def merge_mentions(tokens: list[str]) -> list[str]:
 
 
 # Brackets and quotes, each its own token.
-ENCLOSING = re.compile(r"""([()\[\]{}"'“”‘’«»‹›「」『』])""")
+ENCLOSING = re.compile(r"""([()\[\]{}"'“”‘’„‚«»‹›「」『』｢｣])""")
 
 
 def split_punctuation(tokens: list[str]) -> list[str]:

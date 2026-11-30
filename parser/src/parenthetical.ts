@@ -41,15 +41,12 @@ export function parentheticals(
 	const spans: [number, number][] = [];
 	const open: { closer: string; at: number }[] = [];
 	tokens.forEach((token, i) => {
-		if (isWord(token) || skip.has(i)) return;
-		// A token can hold several marks, like ")." or ".)".
-		for (const char of token) {
-			if (char in BRACKETS) {
-				open.push({ closer: BRACKETS[char]!, at: i });
-			} else if (char === open.at(-1)?.closer) {
-				const { at } = open.pop()!;
-				if (open.length === 0 && at < i) spans.push([at, i]);
-			}
+		if (skip.has(i)) return;
+		if (token in BRACKETS) {
+			open.push({ closer: BRACKETS[token]!, at: i });
+		} else if (token === open.at(-1)?.closer) {
+			const { at } = open.pop()!;
+			if (open.length === 0) spans.push([at, i]);
 		}
 	});
 	// In "(ilo li pakala) a!", a is emphasis on the bracketed sentence, which

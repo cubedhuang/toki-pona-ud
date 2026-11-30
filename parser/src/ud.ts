@@ -1510,23 +1510,37 @@ function attachPunctuation(tokens: UDToken[]) {
 	};
 
 	// Paired punctuation: both marks go to the one enclosed word whose head
-	// is outside them.
-	for (let open = 0; open < n; open++) {
-		const closer = PAIRS[tokens[open]!.form[0]!];
-		if (!closer || done.has(open)) continue;
-		const close = tokens.findIndex(
-			(t, j) => j > open && !done.has(j) && t.form.includes(closer),
-		);
-		if (close === -1) continue;
-		const tops = [];
-		for (let i = open + 1; i < close; i++) {
-			if (isPunct(i)) continue;
-			const h = parent(i);
-			if (h < open || h > close) tops.push(i);
+	// is outside them. A closing mark closes the nearest open mark it
+	// matches, so nested pairs close inside out: in (jan (pona)), the first )
+	// closes the second (. Marks that enclose more than one phrase don't
+	// pair, and a mark that both opens and closes, like ', then opens instead:
+	// in 'a, nimi 'lawa', the second ' opens 'lawa'.
+	const open: number[] = [];
+	for (let close = 0; close < n; close++) {
+		const form = tokens[close]!.form;
+		// A mark that both opens and closes only closes the innermost open
+		// mark: in (龍が如く / "Yakuza"), the first " opens "Yakuza".
+		const k =
+			PAIRS[form] === form
+				? open.length - 1
+				: open.findLastIndex((o) => PAIRS[tokens[o]!.form] === form);
+		if (k !== -1 && PAIRS[tokens[open[k]!]!.form] === form) {
+			const start = open[k]!;
+			const tops = [];
+			for (let i = start + 1; i < close; i++) {
+				if (isPunct(i)) continue;
+				const h = parent(i);
+				if (h < start || h > close) tops.push(i);
+			}
+			if (tops.length === 1) {
+				attach(start, tops[0]!);
+				attach(close, tops[0]!);
+				open.length = k;
+				continue;
+			}
+			open.splice(k, 1);
 		}
-		if (tops.length !== 1) continue;
-		attach(open, tops[0]!);
-		attach(close, tops[0]!);
+		if (form in PAIRS) open.push(close);
 	}
 
 	for (let p = 0; p < n; p++) {
