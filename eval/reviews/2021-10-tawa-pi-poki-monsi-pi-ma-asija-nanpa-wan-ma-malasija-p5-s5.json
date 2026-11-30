@@ -1,12 +1,8 @@
 {
 	"sent_id": "2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-wan-ma-malasija-p5-s5",
-	"tokens": {
-		"1": {
-			"upos": "PRON"
-		}
-	},
+	"tokens": {},
 	"note": "'one' other was ma tomo Melaka. not sure if all 'wan' should be pronoun though, since it for sure could mean \"unity\"",
 	"reviewed": "2026-11-29T22:09:58.169Z",
-	"verdict": "errors",
-	"tree": "# sent_id = 2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-wan-ma-malasija-p5-s5\n# text = wan ante li ma tomo Melaka.\n1\twan\twan\tPRON\t_\t_\t4\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\tMelaka\tMelaka\tPROPN\t_\t_\t4\tcompound\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-tawa-pi-poki-monsi-pi-ma-asija-nanpa-wan-ma-malasija-p5-s5\n# text = wan ante li ma tomo Melaka.\n1\twan\twan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\tMelaka\tMelaka\tPROPN\t_\t_\t4\tcompound\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
 }

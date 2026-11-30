@@ -79,6 +79,7 @@ const DEGREES = new Set(["mute", "lili", "suli", "wawa"]);
 // senses an adjective is described by (pi pona lukin "good-looking", pi ike
 // sijelo).
 const GRADERS = new Set([...DEGREES, "ala", "kin", "taso"]);
+const SHAPES = new Set(["linja", "sike", "leko"]);
 const SENSES = new Set(["lukin", "oko", "kute", "pilin", "sijelo"]);
 
 const PRONOUNS: Record<string, Record<string, string>> = {
@@ -173,7 +174,12 @@ export function toUD(
 		// The head of a pi phrase with content modifiers of its own heads a
 		// noun phrase, "of the arrival of the sun": nasin pi kama suno, ijo pi
 		// wile mi, kiwen pi suli ni.
-		if (tree.label === "pi" && gradesNoun(tree.children[tree.head]!)) {
+		// So does a verb with no other sense, as its action: pi wile ala "of
+		// no desire".
+		if (
+			tree.label === "pi" &&
+			(gradesNoun(tree.children[tree.head]!) || onlyVerb(head))
+		) {
 			info.get(head)!.grouped = true;
 		}
 		// A personal pronoun after a predicate is its possessor: ni li nasa
@@ -187,6 +193,15 @@ export function toUD(
 					c.role === "content" &&
 					["mi", "sina", "ona"].includes(c.text.toLowerCase()),
 			)
+		) {
+			info.get(head)!.nominal = true;
+		}
+		// So is ala with a describing modifier, as the pronoun "nothing" with
+		// it: ona li ala kon, ona li ala mije sina.
+		if (
+			tree.label === "phrase" &&
+			head.text.toLowerCase() === "ala" &&
+			gradesNoun(tree)
 		) {
 			info.get(head)!.nominal = true;
 		}
@@ -308,6 +323,7 @@ export function toUD(
 							resolve(i.head!),
 							head.slot === "transitive" ||
 								head.slot === "intransitive",
+							describesShape(word, i.head!),
 						);
 			if (i.deprel === "mod") i.deprel = modifierRelation(tag);
 		} else {
@@ -317,6 +333,18 @@ export function toUD(
 		return tag;
 	}
 	for (const word of info.keys()) resolve(word);
+
+	// Shapes describe a thing: pipi linja "a long, stringy bug", tomo sike.
+	// With modifiers of their own they are things (nanpa pi leko lili), and
+	// tenpo sike "year" is a time of the cycle.
+	function describesShape(word: Word, head: Word): boolean {
+		const text = word.text.toLowerCase();
+		return (
+			SHAPES.has(text) &&
+			![...info.values()].some((d) => d.head === word) &&
+			!(text === "sike" && head.text.toLowerCase() === "tenpo")
+		);
+	}
 
 	// A single a right after the word it emphasizes (o olin e mi a) is a
 	// particle, like Cantonese sentence-final 呀, PART in UD Cantonese HK. Set
@@ -862,6 +890,9 @@ function gradesNoun(phrase: Tree): boolean {
 		const word = headWord(modifier);
 		const text = word.text.toLowerCase();
 		if (word.role !== "content" || GRADERS.has(text)) return false;
+		// ale grades a quality, "complete goodness" in jan pi pona ale, but
+		// counts things: pi kule ale "of all colors".
+		if (adjective && (text === "ale" || text === "ali")) return false;
 		return !(adjective && SENSES.has(text));
 	});
 }
@@ -879,6 +910,16 @@ function canBeNominal(word: Word): boolean {
 		// pi ale ni is the pronoun "all of this", as pi ale is.
 		!["ale", "ali", "ala"].includes(word.text.toLowerCase()) &&
 		classes.some((c) => ["NOUN", "VERB", "PRE-VERB"].includes(c))
+	);
+}
+
+/** Whether the lexicon gives `word` only verb senses (wile, pana). */
+function onlyVerb(word: Word): boolean {
+	const classes = lexicon[word.text.toLowerCase()] ?? [];
+	return (
+		!word.name &&
+		classes.length > 0 &&
+		classes.every((c) => c === "VERB" || c === "PRE-VERB")
 	);
 }
 
@@ -905,8 +946,20 @@ function lexicalUpos(word: string): string {
 }
 
 function lemmaOf(word: Word, form: string): string {
-	return word.name ? form : form.toLowerCase();
+	if (!word.name) return form.toLowerCase();
+	// A shouted name is the name: KUNTULI is Kuntuli, but ISO and SCP are
+	// acronyms.
+	if (
+		/^\p{Lu}{4,}$/u.test(form) &&
+		TOKI_PONA_SHAPE.test(form.toLowerCase())
+	) {
+		return form[0] + form.slice(1).toLowerCase();
+	}
+	return form;
 }
+
+const TOKI_PONA_SHAPE =
+	/^(?!.*(?:ji|ti|wo|wu|nn|nm))(?:[jklmnpstw]?[aeiou]n?)+$/;
 
 const NUMBER_VALUES: Record<string, number> = {
 	wan: 1,
@@ -1145,11 +1198,14 @@ function uposOf(word: Word, info: Info): string {
 	// English everything and nothing are, and as ni is a pronoun there but a
 	// determiner as a modifier. Alone, they keep their first sense, so ala.
 	// is still the answer "no".
-	// So are they as predicates, as ni is: ijo li ale "things are
-	// everything".
+	// So are ale and ali as predicates, as ni is: ijo li ale "things are
+	// everything". ala there is "gone, absent", an adjective (kasi li ala
+	// la), unless it heads a noun phrase.
 	if (
 		["ale", "ali", "ala"].includes(text) &&
-		(info.slot === "nominal" || info.slot === "intransitive") &&
+		(info.slot === "nominal" ||
+			(info.slot === "intransitive" &&
+				(text !== "ala" || info.nominal))) &&
 		!info.fragment
 	) {
 		return "PRON";
@@ -1203,6 +1259,10 @@ function adjectivalContext(tree: Tree): boolean {
 	if (phrase.type === "phrase" && phrase.label === "preposition_phrase") {
 		return false;
 	}
+	// A noun phrase, with a describing modifier or more than one part:
+	// kama ante pi nasin kepeken en ni la "the change of ... and this".
+	if (phrase.type === "phrase" && phrase.label.startsWith("&")) return false;
+	if (gradesNoun(phrase)) return false;
 	const head = headWord(tree);
 	const text = head.text.toLowerCase();
 	return (
@@ -1214,12 +1274,13 @@ function adjectivalContext(tree: Tree): boolean {
 
 /**
  * UPOS of a content word or emphasis modifying a head tagged `headUpos`, which
- * is the predicate if `predicate`.
+ * is the predicate if `predicate`. `shape` if it describes a shape.
  */
 function modifierUpos(
 	word: Word,
 	headUpos: string,
 	predicate: boolean,
+	shape: boolean,
 ): string {
 	const text = word.text.toLowerCase();
 	if (word.role === "emphasis") return "INTJ";
@@ -1239,6 +1300,7 @@ function modifierUpos(
 	// Like English one and two, and all.
 	if (text === "wan" || text === "tu") return "NUM";
 	if (text === "ale" || text === "ali") return "DET";
+	if (shape) return "ADJ";
 	// Modifiers are adjectives when the word can be one, otherwise its first
 	// noun or number sense.
 	const classes = lexicon[text] ?? [];

@@ -841,3 +841,55 @@
 6	ante	ante	ADJ	_	_	5	amod	_	SpaceAfter=No
 7	.	.	PUNCT	_	_	5	punct	_	_
 
+# sent_id = 2021-11-o-toki-e-ijo-pi-toki-pona-ala-p318-s7
+# text = sewi sike en sewi nena li tu.
+# source = poki:2021/11/o-toki-e-ijo-pi-toki-pona-ala.md#318
+# construction = shape-modifier
+1	sewi	sewi	NOUN	_	_	7	nsubj	_	_
+2	sike	sike	ADJ	_	_	1	amod	_	_
+3	en	en	CCONJ	_	_	4	cc	_	_
+4	sewi	sewi	NOUN	_	_	1	conj	_	_
+5	nena	nena	NOUN	_	_	4	nmod	_	_
+6	li	li	AUX	_	Mood=Ind	7	aux	_	_
+7	tu	tu	VERB	_	_	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 2024-08-nasin-Lanpan-p194-s43
+# text = mani sina li ala.
+# source = poki:2024/08/nasin-Lanpan.md#194
+# construction = ala-predicate
+1	mani	mani	NOUN	_	_	4	nsubj	_	_
+2	sina	sina	PRON	_	Person=2|PronType=Prs	1	nmod	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	ala	ala	ADJ	_	Polarity=Neg	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2022-03-o-kama-jo-e-nimi-iso-p4-s15
+# text = jan ale li awen tawa toki pi kulupu Iso.
+# source = poki:2022/03/o-kama-jo-e-nimi-iso.md#4
+# construction = awen-tawa
+1	jan	jan	NOUN	_	_	4	nsubj	_	_
+2	ale	ale	DET	_	PronType=Tot	1	det	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	awen	awen	VERB	_	_	0	root	_	_
+5	tawa	tawa	ADP	_	_	6	case	_	_
+6	toki	toki	NOUN	_	_	4	obl	_	_
+7	pi	pi	PART	_	_	8	mark	_	_
+8	kulupu	kulupu	NOUN	_	_	6	nmod	_	_
+9	Iso	Iso	PROPN	_	_	8	compound	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 2023-08-mi-en-waso-kaka-p238-s1
+# text = ona ale li awen tawa lon ma kasi.
+# source = poki:2023/08/mi-en-waso-kaka.md#238
+# construction = awen-tawa
+1	ona	ona	PRON	_	Person=3|PronType=Prs	4	nsubj	_	_
+2	ale	ale	DET	_	PronType=Tot	1	det	_	_
+3	li	li	AUX	_	Mood=Ind	4	aux	_	_
+4	awen	awen	VERB	_	_	0	root	_	_
+5	tawa	tawa	VERB	_	_	4	xcomp	_	_
+6	lon	lon	ADP	_	_	7	case	_	_
+7	ma	ma	NOUN	_	_	5	obl	_	_
+8	kasi	kasi	NOUN	_	_	7	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+

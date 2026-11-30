@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "tagging with errors: should the lemma of KUNTULI be Kuntuli?",
 	"verdict": "errors",
-	"tree": "# sent_id = 2021-02-tu-kuntu-p403-s1\n# text = JAN KUNTULI li lon lupa anpa.\n1\tJAN\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tKUNTULI\tKUNTULI\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tlupa\tlupa\tNOUN\t_\t_\t0\troot\t_\t_\n6\tanpa\tanpa\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2021-02-tu-kuntu-p403-s1\n# text = JAN KUNTULI li lon lupa anpa.\n1\tJAN\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tKUNTULI\tKuntuli\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tlupa\tlupa\tNOUN\t_\t_\t0\troot\t_\t_\n6\tanpa\tanpa\tADJ\t_\t_\t5\tamod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T22:15:40.372Z"
 }

@@ -193,6 +193,11 @@ const VERB_PREPOSITIONS: Record<string, string[]> = {
 	awen: ["tan", "lon"],
 	lukin: ["kepeken", "lon", "tan", "tawa", "sama"],
 };
+// ona li awen tawa soweli "waits for the animal" vs.
+// suno li awen tawa lon nasin "keeps moving along the path"
+const VERB_OBJECT_PREPOSITIONS: Record<string, string[]> = {
+	awen: ["tawa"],
+};
 
 const PRONOUNS_COUNTED = new Set(["mi", "sina"]);
 const QUANTITIES = new Set(["wan", "tu", "mute", "ale", "ali"]);
@@ -278,6 +283,24 @@ function isPrepositionManner(tree: Tree): boolean {
 	);
 }
 
+/**
+ * Whether the words of `verb` after its head are only manners, negation or
+ * emphasis: tawa sike, tawa ala, tawa mute a.
+ */
+function movesWithManner(verb: Tree): boolean {
+	return words(verb)
+		.slice(1)
+		.every((w) => {
+			const text = w.text.toLowerCase();
+			return (
+				w.role === "emphasis" ||
+				MANNERS.has(text) ||
+				text === "noka" ||
+				text === "ala"
+			);
+		});
+}
+
 /** Whether `phrase` is the verb tawa with a manner only: tawa sike, tawa noka. */
 function isMovingManner(phrase: Phrase): boolean {
 	const [verb] = phrase.children;
@@ -316,6 +339,19 @@ function scoreTree(tree: Tree, modifier = false): number {
 	// the preference for a second predicate.
 	if (tree.label === "& disjuncts" && sameHead(tree.children)) score += 1.5;
 
+	// A preposition phrase before the object is a nonstandard order (ona li
+	// toki tawa mama e ni), unlikely after a word that is a preverb, which
+	// takes a verb and its object: kasi li ken kepeken ike e kulupu.
+	if (
+		tree.label === "verb_phrase_transitive" &&
+		tree.children.length === 3 &&
+		(
+			lexicon[headWord(tree.children[0]!).text.toLowerCase()] ?? []
+		).includes("PRE-VERB")
+	) {
+		score -= 1.5;
+	}
+
 	// sona before a word with no verb sense is a verb with a modifier, not a
 	// preverb: mi sona pona e nasin "I know the way well".
 	if (tree.label === "preverb_phrase") {
@@ -351,6 +387,18 @@ function scoreTree(tree: Tree, modifier = false): number {
 					// kama tawa lili "start moving a little"
 					!isMovingManner(complement))) &&
 			verbPrepositions.includes(
+				leftmostWord(complement).text.toLowerCase(),
+			)
+		) {
+			score -= 1.5;
+		}
+		if (
+			complement.type === "phrase" &&
+			(complement.label === "verb_phrase_prepositional" ||
+				(complement.label === "verb_phrase_intransitive" &&
+					complement.children[0]?.type === "phrase" &&
+					!movesWithManner(complement.children[0]))) &&
+			VERB_OBJECT_PREPOSITIONS[preverb.text.toLowerCase()]?.includes(
 				leftmostWord(complement).text.toLowerCase(),
 			)
 		) {

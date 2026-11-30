@@ -982,6 +982,52 @@ export const constructions: Construction[] = [
 						isContent(s.w[k + 2]),
 				),
 	},
+	{
+		id: "ala-predicate",
+		group: "Words",
+		label: "ala alone as a predicate",
+		example: "kasi li ala la, jan li moku ala",
+		decision: "Modifiers",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "ala" &&
+					s.w[k - 1] === "li" &&
+					!isContent(s.w[k + 1]),
+			),
+	},
+	{
+		id: "shape-modifier",
+		group: "Words",
+		label: "A shape word modifying a noun",
+		example: "pipi linja li tan kulupu pipi mute",
+		decision: "Modifiers",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					["linja", "sike", "leko"].includes(w) &&
+					isContent(s.w[k - 1]) &&
+					!PREPOSITIONS.has(s.w[k - 1]!) &&
+					!PRONOUNS.has(s.w[k - 1]!) &&
+					!PREVERBS.has(s.w[k - 1]!) &&
+					s.w[k - 1] !== "tenpo" &&
+					s.w[k + 1] !== "e",
+			),
+	},
+	{
+		id: "awen-tawa",
+		group: "Clauses",
+		label: "awen with a tawa phrase",
+		example: "ona li awen tawa soweli",
+		decision: "Preverbs are VERB with an xcomp",
+		test: (s) =>
+			s.w.some(
+				(w, k) =>
+					w === "awen" &&
+					s.w[k + 1] === "tawa" &&
+					isContent(s.w[k + 2]),
+			),
+	},
 ];
 
 /** The constructions a sentence contains. */

@@ -137,8 +137,12 @@ VerbPhrase -> VerbPhraseIntransitive {% id %}
 VerbPhrase -> VerbPhrasePrepositional {% id %}
 
 VerbPhraseTransitive -> Phrase Objects {% makeNode("verb_phrase_transitive", 0) %}
+# nonstandard
+VerbPhraseTransitive -> Phrase Prepositions Objects {% makeNode("verb_phrase_transitive", 0) %}
+
 VerbPhraseIntransitive -> Phrase {% makeNode("verb_phrase_intransitive", 0) %}
 VerbPhraseIntransitive -> Phrase Prepositions {% makeNode("verb_phrase_intransitive", 0) %}
+
 VerbPhrasePrepositional -> PrepositionPhrase {% makeNode("verb_phrase_prepositional", 0) %}
 VerbPhrasePrepositional -> PrepositionPhrase Prepositions {% makeNode("verb_phrase_prepositional", 0) %}
 

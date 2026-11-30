@@ -6,12 +6,12 @@
 			"deprel": "nmod"
 		},
 		"4": {
-			"deprel": "amod",
-			"upos": "ADJ"
+			"deprel": "det",
+			"upos": "DET"
 		}
 	},
 	"note": "",
 	"verdict": "errors",
-	"tree": "# sent_id = 2022-06-jan-sitata-p67-s2\n# text = wile pi wile ala ·\n1\twile\twile\tNOUN\t_\t_\t0\troot\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\twile\twile\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tala\tala\tADJ\t_\tPolarity=Neg\t3\tamod\t_\t_\n5\t·\t·\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2022-06-jan-sitata-p67-s2\n# text = wile pi wile ala ·\n1\twile\twile\tNOUN\t_\t_\t0\troot\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\twile\twile\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tala\tala\tDET\t_\tPronType=Neg\t3\tdet\t_\t_\n5\t·\t·\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T22:14:04.896Z"
 }
