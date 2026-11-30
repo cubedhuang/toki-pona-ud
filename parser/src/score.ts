@@ -59,6 +59,7 @@ const RULES: { [L in PhraseLabel]?: Rule[] } = {
 	subject: [prepositionInSubject],
 	preposition_fragment: [nominalFragment],
 	"& clauses": [optativeContinued],
+	"& predicates": [imperativeAfterStatement],
 	vocative: [vocativeAcrossPunctuation],
 	clause_marked_subject: [countedPronoun],
 	clause_optative: [countedPronoun],
@@ -402,6 +403,38 @@ function optativeContinued(tree: Phrase): number {
 		}
 	});
 	return score;
+}
+
+/**
+ * After a statement and punctuation, o starts an imperative rather than
+ * continuing the statement: ni la, nimi li ante, o lukin! The two readings
+ * would otherwise tie. After another o, it continues (optativeContinued).
+ */
+function imperativeAfterStatement(tree: Phrase): number {
+	let score = 0;
+	tree.children.forEach((child, i) => {
+		const before = tree.children[i - 1];
+		if (
+			before &&
+			markerOf(child) === "deontic_marker" &&
+			markerOf(before) !== "deontic_marker" &&
+			words(before).at(-1)!.punctuated
+		) {
+			score -= 0.5;
+		}
+	});
+	return score;
+}
+
+/** The role of the word marking `predicate` (li, o, anu), if any. */
+function markerOf(predicate: Tree): string | undefined {
+	if (predicate.type !== "phrase" || predicate.label !== "predicate") {
+		return undefined;
+	}
+	const [first] = predicate.children;
+	return first?.type === "word" && predicate.head === 1
+		? first.role
+		: undefined;
 }
 
 /**

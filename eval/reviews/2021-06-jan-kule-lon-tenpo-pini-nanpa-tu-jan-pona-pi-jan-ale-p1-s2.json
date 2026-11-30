@@ -1,21 +1,8 @@
 {
 	"sent_id": "2021-06-jan-kule-lon-tenpo-pini-nanpa-tu-jan-pona-pi-jan-ale-p1-s2",
-	"tokens": {
-		"14": {
-			"head": 4
-		},
-		"15": {
-			"head": 16
-		},
-		"19": {
-			"head": 16
-		},
-		"22": {
-			"head": 23
-		}
-	},
+	"tokens": {},
 	"note": "",
-	"reviewed": "2026-11-29T02:00:38.744Z",
+	"reviewed": "2026-11-30T08:07:02.750Z",
 	"verdict": "errors",
-	"tree": "# sent_id = 2021-06-jan-kule-lon-tenpo-pini-nanpa-tu-jan-pona-pi-jan-ale-p1-s2\n# text = nimi ona li jan pona pi jan ale (toki Inli la, nimi ‘Public Universal Friend’ anu nimi ‘PUF’).\n1\tnimi\tnimi\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n5\tpona\tpona\tADJ\t_\t_\t4\tamod\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t4\tnmod\t_\t_\n8\tale\tale\tDET\t_\tPronType=Tot\t7\tdet\t_\t_\n9\t(\t(\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n10\ttoki\ttoki\tNOUN\t_\t_\t14\tobl\t_\t_\n11\tInli\tInli\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\tla\tla\tADP\t_\t_\t10\tcase\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t10\tpunct\t_\t_\n14\tnimi\tnimi\tNOUN\t_\t_\t4\tappos\t_\t_\n15\t‘\t‘\tPUNCT\t_\t_\t16\tpunct\t_\tSpaceAfter=No\n16\tPublic\tPublic\tPROPN\t_\t_\t14\tcompound\t_\t_\n17\tUniversal\tUniversal\tPROPN\t_\t_\t16\tflat\t_\t_\n18\tFriend\tFriend\tPROPN\t_\t_\t16\tflat\t_\tSpaceAfter=No\n19\t’\t’\tPUNCT\t_\t_\t16\tpunct\t_\t_\n20\tanu\tanu\tCCONJ\t_\t_\t21\tcc\t_\t_\n21\tnimi\tnimi\tNOUN\t_\t_\t14\tconj\t_\t_\n22\t‘\t‘\tPUNCT\t_\t_\t23\tpunct\t_\tSpaceAfter=No\n23\tPUF\tPUF\tPROPN\t_\t_\t21\tappos\t_\tSpaceAfter=No\n24\t’\t’\tPUNCT\t_\t_\t23\tpunct\t_\tSpaceAfter=No\n25\t)\t)\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n26\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
+	"tree": "# sent_id = 2021-06-jan-kule-lon-tenpo-pini-nanpa-tu-jan-pona-pi-jan-ale-p1-s2\n# text = nimi ona li jan pona pi jan ale (toki Inli la, nimi ‘Public Universal Friend’ anu nimi ‘PUF’).\n1\tnimi\tnimi\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n5\tpona\tpona\tADJ\t_\t_\t4\tamod\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t4\tnmod\t_\t_\n8\tale\tale\tDET\t_\tPronType=Tot\t7\tdet\t_\t_\n9\t(\t(\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n10\ttoki\ttoki\tNOUN\t_\t_\t14\tobl\t_\t_\n11\tInli\tInli\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\tla\tla\tADP\t_\t_\t10\tcase\t_\tSpaceAfter=No\n13\t,\t,\tPUNCT\t_\t_\t10\tpunct\t_\t_\n14\tnimi\tnimi\tNOUN\t_\t_\t7\tappos\t_\t_\n15\t‘\t‘\tPUNCT\t_\t_\t16\tpunct\t_\tSpaceAfter=No\n16\tPublic\tPublic\tPROPN\t_\t_\t14\tappos\t_\t_\n17\tUniversal\tUniversal\tPROPN\t_\t_\t16\tflat\t_\t_\n18\tFriend\tFriend\tPROPN\t_\t_\t16\tflat\t_\tSpaceAfter=No\n19\t’\t’\tPUNCT\t_\t_\t16\tpunct\t_\t_\n20\tanu\tanu\tCCONJ\t_\t_\t21\tcc\t_\t_\n21\tnimi\tnimi\tNOUN\t_\t_\t14\tconj\t_\t_\n22\t‘\t‘\tPUNCT\t_\t_\t23\tpunct\t_\tSpaceAfter=No\n23\tPUF\tPUF\tPROPN\t_\t_\t21\tappos\t_\tSpaceAfter=No\n24\t’\t’\tPUNCT\t_\t_\t23\tpunct\t_\tSpaceAfter=No\n25\t)\t)\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n26\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n"
 }
