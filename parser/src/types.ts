@@ -63,6 +63,8 @@ export interface Word {
 	type: "word";
 	role: WordRole;
 	text: string;
+	/** `text` in lowercase. */
+	lower: string;
 	/** Index of the word's token in the input (see `Input`). */
 	position: number;
 	/** Character offset of the word in the input text, if the input was text. */
@@ -71,17 +73,23 @@ export interface Word {
 	name?: true;
 	/** Set for a particle in quotation marks (nimi „pi“): a word mentioned. */
 	quoted?: true;
-	/**
-	 * Set when the word stands for an "X ala X" question. Its `ala` and the
-	 * repeated X are at the next two positions.
-	 */
-	question?: true;
-	/** The other words of "X/Y/Z" alternatives, which this word, X, stands for. */
-	alternatives?: { text: string; position: number }[];
-	/** The later words of a run of "a" (a a a), which this word, the first, stands for. */
-	repeats?: { text: string; position: number }[];
+	/** The other words this one stands for, if it stands for several. */
+	fold?: Fold;
 	/** Set when sentence punctuation follows the word. */
 	punctuated?: true;
+}
+
+/**
+ * Several words the parser reads as one, the first of them:
+ * - `alternatives`: X/Y/Z, which behaves like X alone (wile/alasa/awen).
+ * - `question`: X ala X, whose `ala` and repeated X follow.
+ * - `repeats`: a run of a (a a a), one interjection, like laughter.
+ * - `name`: a name of several words (jan Ke Tami).
+ */
+export interface Fold {
+	kind: "alternatives" | "question" | "repeats" | "name";
+	/** The words after the first. */
+	words: { text: string; position: number }[];
 }
 
 export interface Phrase {

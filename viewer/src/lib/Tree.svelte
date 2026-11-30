@@ -8,16 +8,11 @@
 
 	const readable = (name: string) => name.replaceAll("_", " ");
 
-	// The words a folded token stands for: X ala X, X/Y or a a a.
+	// The words a folded token stands for: X/Y, X ala X, a a a or a name.
 	function written(word: Word): string {
-		if (word.question) return `${word.text} ala ${word.text}`;
-		if (word.repeats) {
-			return [word.text, ...word.repeats.map((r) => r.text)].join(" ");
-		}
-		return [
-			word.text,
-			...(word.alternatives ?? []).map((a) => a.text),
-		].join("/");
+		return [word.text, ...(word.fold?.words ?? []).map((w) => w.text)].join(
+			word.fold?.kind === "alternatives" ? "/" : " ",
+		);
 	}
 </script>
 

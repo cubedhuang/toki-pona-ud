@@ -38,24 +38,13 @@ export function makeWord(roleName: string) {
 			type: "word",
 			role,
 			text: token.written,
+			lower: token.written.toLowerCase(),
 			position: token.position,
 			...(token.offset !== undefined && { offset: token.offset }),
 			...(token.type === "word_modifier_only" && { name: true }),
 			...(token.quoted && { quoted: true }),
-			...(token.question && { question: true }),
-			...(token.alternatives && {
-				alternatives: token.alternatives.map((a) => ({
-					text: a.written,
-					position: a.position,
-				})),
-			}),
+			...(token.fold && { fold: token.fold }),
 			...(token.punctuated && { punctuated: true }),
-			...(token.repeats && {
-				repeats: token.repeats.map((a) => ({
-					text: a.written,
-					position: a.position,
-				})),
-			}),
 		};
 		return emphasis ? phrase("emphasized", [word, emphasis], 0) : word;
 	};

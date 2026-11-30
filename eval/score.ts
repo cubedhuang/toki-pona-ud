@@ -48,7 +48,8 @@ import {
 
 interface Parser {
 	parse(tokens: string[], text: string): { tree: unknown }[];
-	toUD(tree: unknown, tokens: string[], text: string): unknown[];
+	/** Takes the parse, or its tree in versions before parentheticals were parsed with it. */
+	toUD(parsed: unknown, tokens: string[], text: string): unknown[];
 	formatCoNLLU(tokens: unknown[], comments: Record<string, string>): string;
 }
 
@@ -88,7 +89,8 @@ function parseRows(
 	try {
 		const [best] = parser.parse(tokens, text);
 		if (!best) return undefined;
-		const ud = parser.toUD(best.tree, tokens, text);
+		const parsed = "parentheticals" in best ? best : best.tree;
+		const ud = parser.toUD(parsed, tokens, text);
 		return rows(parser.formatCoNLLU(ud, {}));
 	} catch {
 		return undefined;

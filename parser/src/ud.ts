@@ -3,19 +3,17 @@
 // Tags and relations follow docs/draft-syntax.md.
 
 import {
-	contentOf,
-	isBlank,
-	isForeign,
+	isDigits,
 	isWord,
-	keepOnly,
-	parentheticals,
+	PAIRS,
 	prepositions,
-	segments,
+	QUOTE_PAIRS,
+	unmarkedSubjects,
 } from "./lex.js";
-import { parse } from "./parser.js";
-import { lexicon } from "./wordClasses.js";
+import type { Parenthetical, Result, Segment } from "./parser.js";
 import { headWord, isModifier, words } from "./tree.js";
-import type { Phrase, PhraseLabel, Tree, Word } from "./types.js";
+import type { Fold, Phrase, PhraseLabel, Tree, Word } from "./types.js";
+import { classesOf, hasClass, NUMBER_VALUES, PRONOUNS } from "./wordClasses.js";
 
 export interface UDToken {
 	/** 1-based, as in CoNLL-U. */
@@ -72,23 +70,15 @@ interface Info extends Context {
 
 // Words that head a pi phrase of degree rather than possession: ona li pona
 // pi wawa suli keeps pona an adjective.
-const DEGREES = new Set(["mute", "lili", "suli", "wawa"]);
+const PI_DEGREES = new Set(["mute", "lili", "suli", "wawa"]);
 
 // Modifiers that leave the head of a pi phrase an adjective, as degrees
 // (pi pona mute, jan pi pona suli, tomo pi suli wawa, pi suwi taso), and the
 // senses an adjective is described by (pi pona lukin "good-looking", pi ike
 // sijelo).
-const GRADERS = new Set([...DEGREES, "ala", "kin", "taso"]);
+const GRADERS = new Set([...PI_DEGREES, "ala", "kin", "taso"]);
 const SHAPES = new Set(["linja", "sike", "leko"]);
 const SENSES = new Set(["lukin", "oko", "kute", "pilin", "sijelo"]);
-
-const PRONOUNS: Record<string, Record<string, string>> = {
-	mi: { Person: "1", PronType: "Prs" },
-	sina: { Person: "2", PronType: "Prs" },
-	ona: { Person: "3", PronType: "Prs" },
-	ni: { PronType: "Dem" },
-	seme: { PronType: "Int" },
-};
 
 // The slot of a phrase's head, whatever surrounds the phrase. Noun phrases
 // head the rest.
@@ -111,18 +101,56 @@ const STARTERS: Record<string, { deprel: string; upos: string }> = {
 };
 
 /**
- * Converts the tree of a sentence parsed from `tokens` (see `parse`) to UD.
- * Tokens the parser skipped, like punctuation, are attached afterwards.
- * With the sentence's `text`, tokens followed directly by the next one get
- * `SpaceAfter=No`.
+ * Converts a parse of a sentence from `tokens` (see `parse`) to UD, with its
+ * parentheticals. Tokens the parser skipped, like punctuation, are attached
+ * afterwards. With the sentence's `text`, tokens followed directly by the
+ * next one get `SpaceAfter=No`.
  */
 export function toUD(
-	tree: Tree,
+	parsed: Result,
 	tokens: readonly string[],
 	text?: string,
 ): UDToken[] {
-	const info = new Map<Word, Info>();
-	// The head of the last of several joined clauses (mi pona, sina pona).
+	const result = convert(parsed.tree, tokens);
+	for (const parenthetical of parsed.parentheticals) {
+		attachParenthetical(result, tokens, parenthetical);
+	}
+	markRepeatedNo(result);
+	attachPunctuation(result);
+	markNnpNumerals(result);
+	if (text !== undefined) markSpaces(result, text);
+	return result;
+}
+
+/** What the conversion knows about each word of a tree. */
+type Analysis = Map<Word, Info>;
+
+/**
+ * Converts `tree` to UD tokens, one for each of `tokens`. Tokens the parser
+ * skipped point at the root.
+ */
+function convert(tree: Tree, tokens: readonly string[]): UDToken[] {
+	const { info, root, lastClause } = analyze(tree);
+	const upos = tagWords(info, tokens);
+	markParticles(info, upos);
+	raiseEmphasis(info, root, lastClause);
+	raiseDegrees(info);
+	pronounsHeadingPi(info, upos);
+	groupNumerals(info, upos);
+	markOrdinals(info);
+	return emit(tokens, info, upos, root);
+}
+
+/**
+ * Walks `tree`, finding each word's head, relation and context. `lastClause`
+ * is the head of the last of several joined clauses (mi pona, sina pona).
+ */
+function analyze(tree: Tree): {
+	info: Analysis;
+	root: Word;
+	lastClause: Word | undefined;
+} {
+	const info: Analysis = new Map();
 	let lastClause: Word | undefined;
 
 	function walk(tree: Tree, context: Context): Word {
@@ -139,9 +167,7 @@ export function toUD(
 			tree.label === "clause_imperative" ||
 			tree.label === "clause_unmarked_subject" ||
 			(tree.label === "clause_optative" &&
-				["mi", "sina"].includes(
-					headWord(tree.children[0]!).text.toLowerCase(),
-				))
+				unmarkedSubjects.has(headWord(tree.children[0]!).lower))
 		) {
 			context = { ...context, personal: true };
 		}
@@ -150,61 +176,7 @@ export function toUD(
 			tree.children[tree.head]!,
 			headSlot ? { ...context, slot: headSlot } : context,
 		);
-		// pona la: an adjective before la is an adverb, "fortunately".
-		if (adjectivalContext(tree)) info.get(head)!.adverb = true;
-
-		// pi phrases are much much likely to modify nouns,
-		// like "ni li **kalama** sin pi ante lili"
-		// and "tenpo pi **pakala** pi telo sijelo"
-		// But pi mute, pi lili, pi suli and pi wawa group a degree, on verbs
-		// and adjectives too: mi lape pi mute ike, ona li toki pi lili taso,
-		// ona li pona pi wawa suli.
-		if (
-			tree.label === "phrase" &&
-			tree.children.some(
-				(c, i) =>
-					i !== tree.head &&
-					c.type === "phrase" &&
-					c.label === "pi" &&
-					!DEGREES.has(headWord(c).text.toLowerCase()),
-			)
-		) {
-			info.get(head)!.possessed = true;
-		}
-		// The head of a pi phrase with content modifiers of its own heads a
-		// noun phrase, "of the arrival of the sun": nasin pi kama suno, ijo pi
-		// wile mi, kiwen pi suli ni.
-		// So does a verb with no other sense, as its action: pi wile ala "of
-		// no desire".
-		if (
-			tree.label === "pi" &&
-			(gradesNoun(tree.children[tree.head]!) || onlyVerb(head))
-		) {
-			info.get(head)!.grouped = true;
-		}
-		// A personal pronoun after a predicate is its possessor: ni li nasa
-		// ona, toki ni li toki mi ala.
-		if (
-			tree.label === "phrase" &&
-			tree.children.some(
-				(c, i) =>
-					i !== tree.head &&
-					c.type === "word" &&
-					c.role === "content" &&
-					["mi", "sina", "ona"].includes(c.text.toLowerCase()),
-			)
-		) {
-			info.get(head)!.nominal = true;
-		}
-		// So is ala with a describing modifier, as the pronoun "nothing" with
-		// it: ona li ala kon, ona li ala mije sina.
-		if (
-			tree.label === "phrase" &&
-			head.text.toLowerCase() === "ala" &&
-			gradesNoun(tree)
-		) {
-			info.get(head)!.nominal = true;
-		}
+		markHead(tree, info.get(head)!, head);
 
 		let firstObject: Word | undefined;
 		tree.children.forEach((child, i) => {
@@ -268,16 +240,76 @@ export function toUD(
 	if (top.type === "phrase" && top.label === "subject") {
 		info.get(root)!.fragment = true;
 	}
-	// A predicate repeating its subject's head with a modifier names a kind
-	// of it: len mi li len esun, toki pona li toki sin. Not with only
-	// degrees or negation, which grade the word: monsuta li monsuta ala, lili
-	// ona li lili mute kin.
+	markKinds(info);
+	info.get(root)!.deprel = "root";
+	return { info, root, lastClause };
+}
+
+/** Marks what `tree`, a phrase, tells about its head word, `head`. */
+function markHead(tree: Phrase, info: Info, head: Word) {
+	// pona la: an adjective before la is an adverb, "fortunately".
+	if (adjectivalContext(tree)) info.adverb = true;
+
+	// pi phrases are much more likely to modify nouns, like "ni li **kalama**
+	// sin pi ante lili" and "tenpo pi **pakala** pi telo sijelo". But pi mute,
+	// pi lili, pi suli and pi wawa group a degree, on verbs and adjectives
+	// too: mi lape pi mute ike, ona li toki pi lili taso, ona li pona pi wawa
+	// suli.
+	const modifiers = tree.children.filter((_, i) => i !== tree.head);
+	if (
+		tree.label === "phrase" &&
+		modifiers.some(
+			(c) =>
+				c.type === "phrase" &&
+				c.label === "pi" &&
+				!PI_DEGREES.has(headWord(c).lower),
+		)
+	) {
+		info.possessed = true;
+	}
+	// The head of a pi phrase with content modifiers of its own heads a noun
+	// phrase, "of the arrival of the sun": nasin pi kama suno, ijo pi wile mi,
+	// kiwen pi suli ni. So does a verb with no other sense, as its action: pi
+	// wile ala "of no desire".
+	if (
+		tree.label === "pi" &&
+		(gradesNoun(tree.children[tree.head!]!) || onlyVerb(head))
+	) {
+		info.grouped = true;
+	}
+	// A personal pronoun after a predicate is its possessor: ni li nasa ona,
+	// toki ni li toki mi ala.
+	if (
+		tree.label === "phrase" &&
+		modifiers.some(
+			(c) =>
+				c.type === "word" &&
+				c.role === "content" &&
+				["mi", "sina", "ona"].includes(c.lower),
+		)
+	) {
+		info.nominal = true;
+	}
+	// So is ala with a describing modifier, as the pronoun "nothing" with it:
+	// ona li ala kon, ona li ala mije sina.
+	if (tree.label === "phrase" && head.lower === "ala" && gradesNoun(tree)) {
+		info.nominal = true;
+	}
+}
+
+/**
+ * A predicate repeating its subject's head with a modifier names a kind of
+ * it: len mi li len esun, toki pona li toki sin. Not with only degrees or
+ * negation, which grade the word: monsuta li monsuta ala, lili ona li lili
+ * mute kin.
+ */
+function markKinds(info: Analysis) {
 	for (const [subject, i] of info) {
 		if (i.deprel !== "nsubj" || !i.head) continue;
 		const predicate = info.get(i.head)!;
 		if (
 			predicate.slot !== "intransitive" ||
-			i.head.text.toLowerCase() !== subject.text.toLowerCase()
+			i.head.lower !== subject.lower
 		) {
 			continue;
 		}
@@ -286,15 +318,21 @@ export function toUD(
 				d.head === i.head &&
 				d.slot === "modifier" &&
 				m.role === "content" &&
-				!GRADERS.has(m.text.toLowerCase()),
+				!GRADERS.has(m.lower),
 		);
 		if (described) predicate.nominal = true;
 	}
-	info.get(root)!.deprel = "root";
+}
 
-	// A modifier's UPOS depends on its head's, which can be a modifier too, as
-	// in jan pi pona mute. Function words inside a modifier, like pi, keep
-	// their own tags.
+/**
+ * The UPOS of each word. A modifier's depends on its head's, which can be a
+ * modifier too, as in jan pi pona mute. Function words inside a modifier,
+ * like pi, keep their own tags.
+ */
+function tagWords(
+	info: Analysis,
+	tokens: readonly string[],
+): Map<Word, string> {
 	const upos = new Map<Word, string>();
 	for (const word of mentions(info, tokens)) info.get(word)!.mention = true;
 	function resolve(word: Word): string {
@@ -323,7 +361,7 @@ export function toUD(
 							resolve(i.head!),
 							head.slot === "transitive" ||
 								head.slot === "intransitive",
-							describesShape(word, i.head!),
+							describesShape(info, word, i.head!),
 						);
 			if (i.deprel === "mod") i.deprel = modifierRelation(tag);
 		} else {
@@ -333,38 +371,54 @@ export function toUD(
 		return tag;
 	}
 	for (const word of info.keys()) resolve(word);
+	return upos;
+}
 
-	// Shapes describe a thing: pipi linja "a long, stringy bug", tomo sike.
-	// With modifiers of their own they are things (nanpa pi leko lili), and
-	// tenpo sike "year" is a time of the cycle.
-	function describesShape(word: Word, head: Word): boolean {
-		const text = word.text.toLowerCase();
-		return (
-			SHAPES.has(text) &&
-			![...info.values()].some((d) => d.head === word) &&
-			!(text === "sike" && head.text.toLowerCase() === "tenpo")
-		);
-	}
+/**
+ * Shapes describe a thing: pipi linja "a long, stringy bug", tomo sike. With
+ * modifiers of their own they are things (nanpa pi leko lili), and tenpo sike
+ * "year" is a time of the cycle.
+ */
+function describesShape(info: Analysis, word: Word, head: Word): boolean {
+	return (
+		SHAPES.has(word.lower) &&
+		![...info.values()].some((d) => d.head === word) &&
+		!(word.lower === "sike" && head.lower === "tenpo")
+	);
+}
 
-	// A single a right after the word it emphasizes (o olin e mi a) is a
-	// particle, like Cantonese sentence-final 呀, PART in UD Cantonese HK. Set
-	// off by punctuation (mi ilo ala, a!) or repeated (a a a), it is an
-	// exclamation of its own and stays INTJ.
+/**
+ * A single a right after the word it emphasizes (o olin e mi a) is a
+ * particle, like Cantonese sentence-final 呀, PART in UD Cantonese HK. Set off
+ * by punctuation (mi ilo ala, a!) or repeated (a a a), it is an exclamation of
+ * its own and stays INTJ.
+ */
+function markParticles(info: Analysis, upos: Map<Word, string>) {
 	const ordered = [...info.keys()].sort((a, b) => a.position - b.position);
 	ordered.forEach((word, k) => {
 		const previous = ordered[k - 1];
 		if (
 			word.role === "emphasis" &&
-			!word.repeats?.length &&
+			word.fold?.kind !== "repeats" &&
 			previous &&
 			!previous.punctuated
 		) {
 			upos.set(word, "PART");
 		}
 	});
+}
 
-	// Emphasis on a function word (lon a) goes to the word it marks, since
-	// function words have no dependents in UD.
+/**
+ * Emphasis on a function word (lon a) goes to the word it marks, since
+ * function words have no dependents in UD. Emphasis ending the sentence (sina
+ * ken kama a) is on the whole of it, or on the last clause, if clauses are
+ * joined (ale li pona tawa mi, mi pilin pona mute a!).
+ */
+function raiseEmphasis(
+	info: Analysis,
+	root: Word,
+	lastClause: Word | undefined,
+) {
 	for (const i of info.values()) {
 		const head = i.head && info.get(i.head);
 		if (
@@ -375,18 +429,6 @@ export function toUD(
 			i.head = head.head;
 		}
 	}
-
-	// A degree on a preposition (sama lili mi "a little like me") modifies the
-	// phrase, so it goes on the object, as English right in right after the
-	// show does.
-	for (const [word, i] of info) {
-		const object = i.head && info.get(i.head)!.head;
-		if (word.role === "degree" && object) i.head = object;
-	}
-
-	// Emphasis ending the sentence (sina ken kama a) is on the whole of it, or
-	// on the last clause, if clauses are joined (ale li pona tawa mi, mi pilin
-	// pona mute a!).
 	const last = Math.max(...[...info.keys()].map((w) => w.position));
 	for (const [word, i] of info) {
 		if (
@@ -397,10 +439,26 @@ export function toUD(
 			i.head = lastClause ?? root;
 		}
 	}
+}
 
-	// A determiner can't head a pi group (pi ale), since determiners have no
-	// dependents: there it is the pronoun "everything", "nothing" or "this"
-	// (pi ale, pi ala, pi ni).
+/**
+ * A degree on a preposition (sama lili mi "a little like me") modifies the
+ * phrase, so it goes on the object, as English right in right after the show
+ * does.
+ */
+function raiseDegrees(info: Analysis) {
+	for (const [word, i] of info) {
+		const object = i.head && info.get(i.head)!.head;
+		if (word.role === "degree" && object) i.head = object;
+	}
+}
+
+/**
+ * A determiner can't head a pi group (pi ale), since determiners have no
+ * dependents: there it is the pronoun "everything", "nothing" or "this" (pi
+ * ale, pi ala, pi ni).
+ */
+function pronounsHeadingPi(info: Analysis, upos: Map<Word, string>) {
 	for (const [word, i] of info) {
 		if (word.role !== "regrouper" || upos.get(i.head!) !== "DET") continue;
 		const head = i.head!;
@@ -408,10 +466,14 @@ export function toUD(
 		const headInfo = info.get(head)!;
 		if (headInfo.deprel === "det") headInfo.deprel = "nmod";
 	}
+}
 
-	// Consecutive number words modifying a noun form one additive numeral (tu
-	// wan "three"): the first is nummod and the rest are compound on it, as
-	// in UD Czech (dvacet dva).
+/**
+ * Consecutive number words modifying a noun form one additive numeral (tu wan
+ * "three"): the first is nummod and the rest are compound on it, as in UD
+ * Czech (dvacet dva).
+ */
+function groupNumerals(info: Analysis, upos: Map<Word, string>) {
 	const modifiers = Map.groupBy(
 		[...info]
 			.filter(
@@ -426,30 +488,8 @@ export function toUD(
 	);
 	for (const [head, entries] of modifiers) {
 		const words = entries.map(([w]) => w);
-		// A name of several words (jan Ke Tami) is held together by flat on
-		// its first word, which is compound on the head.
-		// A name heading its phrase (nimi ona li Davi Hanu) takes the rest of
-		// itself as flat.
-		let next = head.position + 1;
-		const rest = head.name
-			? words.filter((w) => w.name && w.position === next++)
-			: [];
-		for (const word of rest) {
-			Object.assign(info.get(word)!, { head, deprel: "flat" });
-		}
-		for (const run of adjacentRuns(
-			words.filter((w) => !rest.includes(w)),
-			(w) => !!w.name,
-		)) {
-			for (const word of run.slice(1)) {
-				Object.assign(info.get(word)!, {
-					head: run[0],
-					deprel: "flat",
-				});
-			}
-		}
 		if (!["NOUN", "PROPN", "PRON"].includes(upos.get(head)!)) continue;
-		for (const run of adjacentRuns(words, isNumber).filter(isNumeral)) {
+		for (const run of adjacentRuns(words, isNumberWord).filter(isNumeral)) {
 			run.forEach((word, k) => {
 				upos.set(word, "NUM");
 				Object.assign(
@@ -461,34 +501,39 @@ export function toUD(
 			});
 		}
 	}
+}
 
-	const byPosition = new Map([...info.keys()].map((w) => [w.position, w]));
-	const id = (word: Word) => word.position + 1;
-	const rootId = id(root);
-
-	// A number on nanpa as a head is ordinal too: nanpa wan la "firstly",
-	// ona li nanpa tu "she is second".
+/**
+ * A number on nanpa as a head is ordinal too: nanpa wan la "firstly", ona li
+ * nanpa tu "she is second". So is the rest of an ordinal numeral (nanpa tu
+ * wan).
+ */
+function markOrdinals(info: Analysis) {
 	for (const i of info.values()) {
-		if (i.deprel === "nummod" && i.head?.text.toLowerCase() === "nanpa") {
+		if (i.deprel === "nummod" && i.head?.lower === "nanpa") {
 			i.ordinal = true;
 		}
 	}
-	// The rest of an ordinal numeral (nanpa tu wan) is ordinal too.
 	for (const i of info.values()) {
 		if (i.deprel === "compound" && i.head && info.get(i.head)!.ordinal) {
 			i.ordinal = true;
 		}
 	}
+}
 
-	// "X/Y/Z": the other alternatives are coordinated with X, as with anu.
-	const alternativeOf = new Map<number, Word>();
-
-	const repeatOf = new Map<number, Word>();
+/** The UD tokens, from what is known about the words. */
+function emit(
+	tokens: readonly string[],
+	info: Analysis,
+	upos: Map<Word, string>,
+	root: Word,
+): UDToken[] {
+	const byPosition = new Map([...info.keys()].map((w) => [w.position, w]));
+	const id = (word: Word) => word.position + 1;
+	// The word whose fold each later word of a fold is in.
+	const foldOf = new Map<number, Word>();
 	for (const word of info.keys()) {
-		for (const a of word.alternatives ?? []) {
-			alternativeOf.set(a.position, word);
-		}
-		for (const a of word.repeats ?? []) repeatOf.set(a.position, word);
+		for (const w of word.fold?.words ?? []) foldOf.set(w.position, word);
 	}
 
 	// `word`'s tags and features, which `like` gives if they're another's.
@@ -514,26 +559,7 @@ export function toUD(
 		};
 	};
 
-	const result = tokens.map((form, position): UDToken => {
-		const first = alternativeOf.get(position);
-		if (first) {
-			// Tagged like X, but with features of its own (mi/sina).
-			const self: Word = { ...first, text: form, position };
-			return wordToken(form, position, self, id(first), "conj", first);
-		}
-		const repeated = repeatOf.get(position);
-		if (repeated) {
-			const self: Word = { ...repeated, text: form, position };
-			return wordToken(
-				form,
-				position,
-				self,
-				id(repeated),
-				"compound:redup",
-				repeated,
-			);
-		}
-
+	return tokens.map((form, position): UDToken => {
 		const word = byPosition.get(position);
 		if (word) {
 			const i = info.get(word)!;
@@ -546,14 +572,11 @@ export function toUD(
 			);
 		}
 
+		const first = foldOf.get(position);
+		if (!first) return skipped(form, position, byPosition, id(root));
+		const { kind } = first.fold!;
 		// "X ala X": ala negates the repeated X, which is coordinated with X.
-		const question = [1, 2]
-			.map((back) => byPosition.get(position - back))
-			.find((w) => w?.question);
-		if (question?.position === position - 2) {
-			return wordToken(form, position, question, id(question), "conj");
-		}
-		if (question) {
+		if (kind === "question" && position === first.position + 1) {
 			return {
 				id: position + 1,
 				form,
@@ -566,23 +589,33 @@ export function toUD(
 				misc: {},
 			};
 		}
-
-		return skipped(form, position, byPosition, rootId);
+		// Tagged like the first word, but with features of its own (mi/sina).
+		const self: Word = {
+			...first,
+			text: form,
+			lower: form.toLowerCase(),
+			position,
+		};
+		return wordToken(
+			form,
+			position,
+			self,
+			id(first),
+			FOLD_RELATIONS[kind],
+			first,
+		);
 	});
-
-	for (const [open, close] of parentheticals(tokens)) {
-		// Unless the sentence only parsed with the parenthetical in it.
-		if (![...byPosition.keys()].some((p) => open < p && p < close)) {
-			attachParenthetical(result, tokens, open, close, text);
-		}
-	}
-
-	markRepeatedNo(result);
-	attachPunctuation(result);
-	markNnpNumerals(result);
-	if (text !== undefined) markSpaces(result, text);
-	return result;
 }
+
+// How the later words of a fold depend on its first: "X/Y/Z" is coordinated
+// as with anu, and a name of several words (jan Ke Tami) is held together by
+// flat on its first word, which is compound on the word before it.
+const FOLD_RELATIONS: Record<Fold["kind"], string> = {
+	alternatives: "conj",
+	question: "conj",
+	repeats: "compound:redup",
+	name: "flat",
+};
 
 /**
  * A sentence of only ala, ala ala! "no, no!", is one interjection repeated,
@@ -632,22 +665,20 @@ function markNnpNumerals(result: UDToken[]) {
 }
 
 /**
- * Analyzes the parenthetical between `open` and `close`, which the sentence
- * was parsed without, and attaches it: a clause as parataxis on the root,
- * anything else as appos on the noun phrase before it. Alternatives split by
- * slashes (wile/alasa/awen) are coordinated.
+ * Converts a parenthetical, which the sentence was parsed without, and
+ * attaches it: a clause as parataxis on the root, anything else as appos on
+ * the noun phrase before it. Alternatives split by slashes (wile/alasa/awen)
+ * are coordinated.
  */
 function attachParenthetical(
 	result: UDToken[],
 	tokens: readonly string[],
-	open: number,
-	close: number,
-	text?: string,
+	{ open, segments }: Parenthetical,
 ) {
 	// Before the parenthetical's own root is copied in.
 	const root = result.findIndex((t) => t.head === 0);
-	const heads = segments(tokens, open, close).flatMap((segment) => {
-		const head = analyzeSegment(result, tokens, segment, text);
+	const heads = segments.flatMap((segment) => {
+		const head = convertSegment(result, tokens, segment);
 		return head === undefined ? [] : [head];
 	});
 	if (heads.length === 0) return;
@@ -696,48 +727,38 @@ function isClause(result: UDToken[], head: number): boolean {
 }
 
 /**
- * Analyzes the tokens at `positions` in place and returns the position of
- * their head, or undefined if they hold no words (like "(1886)"). Toki Pona
- * is parsed; foreign text, or text that doesn't parse, is headed by its first
- * word.
+ * Converts `segment` in place and returns the position of its head, or
+ * undefined if it holds no words (like "(1886)"). Toki Pona is parsed;
+ * foreign text, or text that doesn't parse, is headed by its first word.
  */
-function analyzeSegment(
+function convertSegment(
 	result: UDToken[],
 	tokens: readonly string[],
-	positions: number[],
-	text?: string,
+	{ positions, content, foreign, parse, object }: Segment,
 ): number | undefined {
-	const content = contentOf(tokens, positions);
 	if (content.length === 0) return undefined;
-	const foreign = isForeign(tokens, content);
 
 	if (!foreign) {
-		const whole = analyzeAlone(tokens, positions, text);
+		const whole = parse && convertAlone(parse, tokens);
 		// A sentence can't be a bare preposition phrase, so (lon tenpo pini)
 		// would parse as a noun phrase headed by lon.
-		const [preposition, ...rest] = content;
-		if (
-			(!whole || !isClause(whole.tokens, whole.root)) &&
-			prepositions.has(tokens[preposition!]!.toLowerCase()) &&
-			rest.length > 0
-		) {
-			const object = analyzeAlone(
-				tokens,
-				positions.filter((p) => p > preposition!),
-				text,
+		if ((!whole || !isClause(whole.tokens, whole.root)) && object?.parse) {
+			const { preposition } = object;
+			const converted = convertAlone(object.parse, tokens);
+			copy(
+				result,
+				converted.tokens,
+				positions.filter((p) => p > preposition),
 			);
-			if (object) {
-				copy(result, object.tokens, positions);
-				const form = tokens[preposition!]!;
-				Object.assign(result[preposition!]!, {
-					lemma: form.toLowerCase(),
-					upos: "ADP",
-					feats: {},
-					head: object.root + 1,
-					deprel: "case",
-				});
-				return object.root;
-			}
+			const form = tokens[preposition]!;
+			Object.assign(result[preposition]!, {
+				lemma: form.toLowerCase(),
+				upos: "ADP",
+				feats: {},
+				head: converted.root + 1,
+				deprel: "case",
+			});
+			return converted.root;
 		}
 		if (whole) {
 			copy(result, whole.tokens, positions);
@@ -771,28 +792,24 @@ function analyzeSegment(
 	return head;
 }
 
-/** Parses and converts the tokens at `positions` as a sentence of their own. */
-function analyzeAlone(
+/** Converts a parse of part of `tokens` as a sentence of its own. */
+function convertAlone(
+	parsed: Result,
 	tokens: readonly string[],
-	positions: number[],
-	text?: string,
-): { tokens: UDToken[]; root: number } | undefined {
-	const only = keepOnly(tokens, positions);
-	try {
-		const [best] = parse(only, text);
-		if (!best) return undefined;
-		const sub = toUD(best.tree, only);
-		return { tokens: sub, root: sub.findIndex((t) => t.head === 0) };
-	} catch {
-		return undefined;
+): { tokens: UDToken[]; root: number } {
+	const converted = convert(parsed.tree, tokens);
+	// Brackets inside brackets: (nimi Nijon: "Atu" (Hatsu)).
+	for (const parenthetical of parsed.parentheticals) {
+		attachParenthetical(converted, tokens, parenthetical);
 	}
+	return {
+		tokens: converted,
+		root: converted.findIndex((t) => t.head === 0),
+	};
 }
 
 function copy(result: UDToken[], from: UDToken[], positions: number[]) {
-	for (const p of positions) {
-		// Blanked tokens before a part, like the preposition, aren't copied.
-		if (!isBlank(from[p]!.form)) result[p] = from[p]!;
-	}
+	for (const p of positions) result[p] = from[p]!;
 }
 
 /**
@@ -840,6 +857,7 @@ function mentions(info: Map<Word, Info>, tokens: readonly string[]): Word[] {
 	);
 	const span = (word: Word): number[] => [
 		word.position,
+		...(word.fold?.words ?? []).map((w) => w.position),
 		...(dependents.get(word) ?? []).flatMap(([w]) => span(w)),
 	];
 	return [...info]
@@ -862,9 +880,9 @@ function mentions(info: Map<Word, Info>, tokens: readonly string[]): Word[] {
 }
 
 function mentionUpos(word: Word): string {
-	const text = word.text.toLowerCase();
+	const text = word.lower;
 	if (word.name) return "PROPN";
-	if (/^\p{N}/u.test(text)) return "NUM";
+	if (isDigits(text)) return "NUM";
 	if (text in PRONOUNS || ["ale", "ali", "ala"].includes(text)) {
 		return "PRON";
 	}
@@ -878,7 +896,7 @@ function mentionUpos(word: Word): string {
  */
 function gradesNoun(phrase: Tree): boolean {
 	const head = headWord(phrase);
-	const adjective = lexicon[head.text.toLowerCase()]?.[0] === "ADJECTIVE";
+	const adjective = classesOf(head.lower)[0] === "ADJECTIVE";
 	const modifiers: Tree[] = [];
 	let at = phrase;
 	while (at.type === "phrase" && at.label === "phrase") {
@@ -888,7 +906,7 @@ function gradesNoun(phrase: Tree): boolean {
 	}
 	return modifiers.some((modifier) => {
 		const word = headWord(modifier);
-		const text = word.text.toLowerCase();
+		const text = word.lower;
 		if (word.role !== "content" || GRADERS.has(text)) return false;
 		// ale grades a quality, "complete goodness" in jan pi pona ale, but
 		// counts things: pi kule ale "of all colors".
@@ -902,20 +920,20 @@ function gradesNoun(phrase: Tree): boolean {
  * (kama "arrival").
  */
 function canBeNominal(word: Word): boolean {
-	const classes = lexicon[word.text.toLowerCase()] ?? [];
+	const classes = classesOf(word.lower);
 	return (
 		!word.name &&
-		!/^\p{N}/u.test(word.text) &&
-		!(word.text.toLowerCase() in PRONOUNS) &&
+		!isDigits(word.text) &&
+		!(word.lower in PRONOUNS) &&
 		// pi ale ni is the pronoun "all of this", as pi ale is.
-		!["ale", "ali", "ala"].includes(word.text.toLowerCase()) &&
+		!["ale", "ali", "ala"].includes(word.lower) &&
 		classes.some((c) => ["NOUN", "VERB", "PRE-VERB"].includes(c))
 	);
 }
 
 /** Whether the lexicon gives `word` only verb senses (wile, pana). */
 function onlyVerb(word: Word): boolean {
-	const classes = lexicon[word.text.toLowerCase()] ?? [];
+	const classes = classesOf(word.lower);
 	return (
 		!word.name &&
 		classes.length > 0 &&
@@ -925,12 +943,12 @@ function onlyVerb(word: Word): boolean {
 
 /** Whether the lexicon gives `word` a noun sense. */
 function canBeNoun(word: Word): boolean {
-	return !word.name && !!lexicon[word.text.toLowerCase()]?.includes("NOUN");
+	return !word.name && hasClass(word.lower, "NOUN");
 }
 
 /** A word's UPOS from its first sense in the lexicon, out of context. */
 function lexicalUpos(word: string): string {
-	if (/^\p{N}/u.test(word)) return "NUM";
+	if (isDigits(word)) return "NUM";
 	const tags: Record<string, string> = {
 		NOUN: "NOUN",
 		ADJECTIVE: "ADJ",
@@ -942,7 +960,7 @@ function lexicalUpos(word: string): string {
 		INTERJECTION: "INTJ",
 		PARTICLE: "PART",
 	};
-	return tags[lexicon[word]?.[0] ?? ""] ?? "X";
+	return tags[classesOf(word)[0] ?? ""] ?? "X";
 }
 
 function lemmaOf(word: Word, form: string): string {
@@ -961,16 +979,7 @@ function lemmaOf(word: Word, form: string): string {
 const TOKI_PONA_SHAPE =
 	/^(?!.*(?:ji|ti|wo|wu|nn|nm))(?:[jklmnpstw]?[aeiou]n?)+$/;
 
-const NUMBER_VALUES: Record<string, number> = {
-	wan: 1,
-	tu: 2,
-	luka: 5,
-	mute: 20,
-	ale: 100,
-	ali: 100,
-};
-
-const isNumber = (word: Word) => word.text.toLowerCase() in NUMBER_VALUES;
+const isNumberWord = (word: Word) => word.lower in NUMBER_VALUES;
 
 /**
  * Whether number words form one numeral: at least two words, never
@@ -978,7 +987,7 @@ const isNumber = (word: Word) => word.text.toLowerCase() in NUMBER_VALUES;
  * mute" stays "very many".
  */
 function isNumeral(run: Word[]): boolean {
-	const values = run.map((w) => NUMBER_VALUES[w.text.toLowerCase()]!);
+	const values = run.map((w) => NUMBER_VALUES[w.lower]!);
 	return (
 		run.length > 1 &&
 		values.every((v, k) => k === 0 || v <= values[k - 1]!) &&
@@ -1052,7 +1061,7 @@ function sharesPreverb(tree: Phrase, index: number): boolean {
 		marker?.type === "word" &&
 		marker.role === "disjunct_marker" &&
 		!(content?.type === "phrase" && content.label === "preverb_phrase") &&
-		headWord(option).text.toLowerCase() !== "seme" &&
+		headWord(option).lower !== "seme" &&
 		first.children[first.head!]?.type === "phrase" &&
 		(first.children[first.head!] as Phrase).label === "preverb_phrase"
 	);
@@ -1104,9 +1113,7 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 		case "emphasis":
 			return "discourse";
 		case "sentence_starter":
-			return (
-				STARTERS[dependent.text.toLowerCase()]?.deprel ?? "discourse"
-			);
+			return STARTERS[dependent.lower]?.deprel ?? "discourse";
 	}
 
 	// Clauses joined by punctuation: coordinated after taso or anu, otherwise
@@ -1119,7 +1126,7 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 		}
 		const [first] = words(clause);
 		return first?.role === "sentence_starter" &&
-			STARTERS[first.text.toLowerCase()]?.deprel === "cc"
+			STARTERS[first.lower]?.deprel === "cc"
 			? "conj"
 			: "parataxis";
 	}
@@ -1155,7 +1162,7 @@ function relation(parent: Phrase, child: Tree, dependent: Word): string {
 
 /** UPOS of a word that isn't a modifier. */
 function uposOf(word: Word, info: Info): string {
-	const text = word.text.toLowerCase();
+	const text = word.lower;
 	switch (word.role) {
 		case "content":
 			break;
@@ -1186,12 +1193,12 @@ function uposOf(word: Word, info: Info): string {
 			return "AUX";
 		case "sentence_starter":
 			// An item number, as list numbers are in UD English.
-			if (/^\p{N}/u.test(text)) return "NUM";
+			if (isDigits(text)) return "NUM";
 			return STARTERS[text]?.upos ?? "INTJ";
 	}
 	if (word.quoted) return "NOUN";
 	if (word.name) return "PROPN";
-	if (/^\p{N}/u.test(text)) return "NUM";
+	if (isDigits(text)) return "NUM";
 	if (info.adverb) return "ADV";
 	if (text in PRONOUNS) return "PRON";
 	// ale "everything" and ala "nothing" heading a phrase are pronouns, as
@@ -1221,7 +1228,7 @@ function uposOf(word: Word, info: Info): string {
 		// adjective sense, otherwise a noun or number. kama "come" is an event,
 		// although Linku lists "arriving, coming" first.
 		if (text === "kama") return "VERB";
-		const classes = lexicon[text] ?? [];
+		const classes = classesOf(text);
 		// With a pi phrase, a predicate is a noun phrase, but a preverb's
 		// complement stays a verb (mi wile ala toki pi kalama suli), and so
 		// does the predicate of a person, who isn't a "feeling of fun": sina
@@ -1243,7 +1250,7 @@ function uposOf(word: Word, info: Info): string {
 		return "VERB";
 	}
 	// Alone, a word is tagged by its first sense: pona. is ADJ, jan. NOUN.
-	if (info.fragment && lexicon[text]?.[0] === "ADJECTIVE") return "ADJ";
+	if (info.fragment && classesOf(text)[0] === "ADJECTIVE") return "ADJ";
 	return "NOUN";
 }
 
@@ -1264,11 +1271,11 @@ function adjectivalContext(tree: Tree): boolean {
 	if (phrase.type === "phrase" && phrase.label.startsWith("&")) return false;
 	if (gradesNoun(phrase)) return false;
 	const head = headWord(tree);
-	const text = head.text.toLowerCase();
+	const text = head.lower;
 	return (
 		!head.name &&
 		!(text in PRONOUNS) &&
-		(lexicon[text]?.[0] === "ADJECTIVE" || text === "kin")
+		(classesOf(text)[0] === "ADJECTIVE" || text === "kin")
 	);
 }
 
@@ -1282,12 +1289,12 @@ function modifierUpos(
 	predicate: boolean,
 	shape: boolean,
 ): string {
-	const text = word.text.toLowerCase();
+	const text = word.lower;
 	if (word.role === "emphasis") return "INTJ";
 	// nimi „pi“ "the word pi"
 	if (word.quoted) return "NOUN";
 	if (word.name) return "PROPN";
-	if (/^\p{N}/u.test(text)) return "NUM";
+	if (isDigits(text)) return "NUM";
 	const verbal = ["VERB", "ADJ", "ADV"].includes(headUpos);
 	// ala negates a predicate (mi moku ala, mi jan ala) like English not, and
 	// a nominal (jan ala li kama) like no, a determiner.
@@ -1303,7 +1310,7 @@ function modifierUpos(
 	if (shape) return "ADJ";
 	// Modifiers are adjectives when the word can be one, otherwise its first
 	// noun or number sense.
-	const classes = lexicon[text] ?? [];
+	const classes = classesOf(text);
 	if (classes.includes("ADJECTIVE")) return "ADJ";
 	for (const c of classes) {
 		if (c === "NOUN") return "NOUN";
@@ -1336,7 +1343,7 @@ function modifierRelation(upos: string): string {
 }
 
 function featsOf(word: Word, upos: string, info: Info): Record<string, string> {
-	const text = word.text.toLowerCase();
+	const text = word.lower;
 	if (word.role === "indicative_marker") return { Mood: "Ind" };
 	if (word.role === "deontic_marker") {
 		return { Mood: info.imperative ? "Imp" : "Opt" };
@@ -1417,7 +1424,7 @@ function skipped(
 		head: rootId,
 		misc: {},
 	};
-	if (/^\p{N}/u.test(form)) {
+	if (isDigits(form)) {
 		// Attach to the word before, as in "kili 25".
 		const before = Math.max(
 			...[...words.keys()].filter((p) => p < position),
@@ -1440,23 +1447,7 @@ function skipped(
 	return { ...token, upos: "X", feats: { Foreign: "Yes" }, deprel: "dep" };
 }
 
-const QUOTES = new Set(["“", "‘", "„", "‚", "«", "‹", "「", "『", '"', "'"]);
-
-const PAIRS: Record<string, string> = {
-	"(": ")",
-	"[": "]",
-	"{": "}",
-	"“": "”",
-	"‘": "’",
-	"„": "“",
-	"‚": "‘",
-	"«": "»",
-	"‹": "›",
-	"「": "」",
-	"『": "』",
-	'"': '"',
-	"'": "'",
-};
+const QUOTES = new Set(Object.keys(QUOTE_PAIRS));
 
 /**
  * Attaches punctuation as UD's guidelines describe, like Udapi's ud.FixPunct

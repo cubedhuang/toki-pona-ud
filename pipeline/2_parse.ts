@@ -78,7 +78,7 @@ function main() {
 			if (next) {
 				comments.parse_margin = (best!.score - next.score).toFixed(2);
 			}
-			const tokens = toUD(best!.tree, sentence.tokens, sentence.text);
+			const tokens = toUD(best!, sentence.tokens, sentence.text);
 			fs.writeSync(conllu, formatCoNLLU(tokens, comments));
 		});
 	}

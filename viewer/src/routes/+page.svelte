@@ -117,7 +117,7 @@
 	</p>
 
 	{#each shown as result, i (result)}
-		{@const ud = toUD(result.tree, parsed!.tokens, parsed!.text)}
+		{@const ud = toUD(result, parsed!.tokens, parsed!.text)}
 		<section class="mt-4 transition-opacity" class:opacity-40={stale}>
 			{#if results.length > 1}
 				<h2 class="text-xl font-bold">

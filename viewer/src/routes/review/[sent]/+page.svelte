@@ -126,7 +126,7 @@
 	const shown = 5;
 	let rank = $state(1);
 	const ud = (result: Result | undefined) =>
-		result ? toUD(result.tree, sentence.tokens, sentence.text) : [];
+		result ? toUD(result, sentence.tokens, sentence.text) : [];
 	const top = $derived(ud(results[0]));
 	// Corrections as against the current parse, from the approved tree.
 	untrack(() => {

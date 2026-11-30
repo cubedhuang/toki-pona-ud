@@ -160,3 +160,37 @@ export const lexicon: Record<string, readonly WordClass[]> = {
 	weka: ["ADJECTIVE", "NOUN", "VERB"],
 	wile: ["VERB", "PRE-VERB"],
 };
+
+/** The classes the lexicon gives `word` (lowercase), most common first. */
+export function classesOf(word: string): readonly WordClass[] {
+	return lexicon[word] ?? [];
+}
+
+export function hasClass(word: string, wordClass: WordClass): boolean {
+	return classesOf(word).includes(wordClass);
+}
+
+/** The words the lexicon gives `wordClass`. */
+export function withClass(wordClass: WordClass): Set<string> {
+	return new Set(
+		Object.keys(lexicon).filter((word) => hasClass(word, wordClass)),
+	);
+}
+
+/** The number words and their values in nasin nanpa pona. */
+export const NUMBER_VALUES: Record<string, number> = {
+	wan: 1,
+	tu: 2,
+	luka: 5,
+	mute: 20,
+	ale: 100,
+	ali: 100,
+};
+
+export const PRONOUNS: Record<string, Record<string, string>> = {
+	mi: { Person: "1", PronType: "Prs" },
+	sina: { Person: "2", PronType: "Prs" },
+	ona: { Person: "3", PronType: "Prs" },
+	ni: { PronType: "Dem" },
+	seme: { PronType: "Int" },
+};

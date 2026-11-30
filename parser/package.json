@@ -23,7 +23,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "pnpm codegen && tsc",
-		"codegen": "esr scripts/expand-generics.ts src/grammar.ne src/grammar.expanded.ne && nearleyc src/grammar.expanded.ne -o src/grammar.js",
+		"codegen": "nearleyc src/grammar.ne -o src/grammar.js",
 		"format": "prettier --write ."
 	},
 	"dependencies": {
@@ -32,7 +32,6 @@
 	"devDependencies": {
 		"@types/nearley": "^2.11.5",
 		"@types/node": "^24.6.1",
-		"esbuild-runner": "^2.2.2",
 		"prettier": "^3.6.2",
 		"typescript": "^5.9.3"
 	}

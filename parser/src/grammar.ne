@@ -17,7 +17,7 @@ import { lexicon } from "./wordClasses.js";
 const lexer = new TokiPonaLexer();
 
 // "X ala X" token
-const question = { test: (token) => token.question === true };
+const question = { test: (token) => token.fold?.kind === "question" };
 const intj = { test: (token) => token.value === "toki" && token.pause === true };
 const no = { test: (token) => token.value === "ala" && token.pause === true };
 // NON-toki pona word in all caps
@@ -58,7 +58,7 @@ Vocative -> GeneralSubject WordVocativeMarker {% makeNode("vocative", 0) %}
 
 Sentence -> WordSentenceStarter Sentence {% makeNode("clause", 1) %}
 Sentence -> Context Sentence {% makeNode("clause", 1) %}
-Sentence -> Clause<any> {% id %}
+Sentence -> ClauseOrSubject {% id %}
 Sentence -> JoinedClauses {% id %}
 Sentence -> PrepositionPhrase {% makeNode("preposition_fragment", 0) %}
 
@@ -67,41 +67,41 @@ JoinedClauses -> JoinedClauses FullSentence {% afterPause(joinClauses) %}
 
 FullSentence -> WordSentenceStarter FullSentence {% makeNode("clause", 1) %}
 FullSentence -> Context FullSentence {% makeNode("clause", 1) %}
-FullSentence -> Clause<strict> {% id %}
+FullSentence -> Clause {% id %}
 FullSentence -> Vocative FullSentence {% makeNode("main", 1) %}
 
 Context -> GeneralSubject WordContextMarker {% makeNode("context_phrase", 0) %}
 Context -> PrepositionPhrase WordContextMarker {% makeNode("context_phrase", 0) %}
 Context -> SubjectWithPrepositions WordContextMarker {% makeNode("context_phrase", 0) %}
-Context -> Clause<strict> WordContextMarker {% makeNode("context_clause", 0) %}
+Context -> Clause WordContextMarker {% makeNode("context_clause", 0) %}
 
 ### Clauses
 
-# P {any/strict} is whether or not a predicate is required
-Clause<any> -> GeneralSubject {% id %}
-Clause<any> -> SubjectWithPrepositions {% id %}
-Clause<P> -> MarkedSubject Predicates<li> {% makeNode("clause_marked_subject", 1) %}
-Clause<P> -> (UnmarkedSubject {% makeNode("subject", 0) %}) Predicates<none> {% makeNode("clause_unmarked_subject", 1) %}
-Clause<P> -> (EmphasizedUnmarkedSubject {% makeNode("subject", 0) %}) Predicates<none> {% makeNode("clause_unmarked_subject", 1) %}
-Clause<P> -> GeneralSubject Predicates<o> {% makeNode("clause_optative", 1) %}
-Clause<P> -> SubjectWithPrepositions Predicates<li> {% makeNode("clause_marked_subject", 1) %}
-Clause<P> -> SubjectWithPrepositions Predicates<o> {% makeNode("clause_optative", 1) %}
-Clause<P> -> Predicates<o> {% makeNode("clause_imperative", 0) %}
+ClauseOrSubject -> GeneralSubject {% id %}
+ClauseOrSubject -> SubjectWithPrepositions {% id %}
+ClauseOrSubject -> Clause {% id %}
+
+Clause -> MarkedSubject LiPredicates {% makeNode("clause_marked_subject", 1) %}
+Clause -> (UnmarkedSubject {% makeNode("subject", 0) %}) BarePredicates {% makeNode("clause_unmarked_subject", 1) %}
+Clause -> (EmphasizedUnmarkedSubject {% makeNode("subject", 0) %}) BarePredicates {% makeNode("clause_unmarked_subject", 1) %}
+Clause -> GeneralSubject OPredicates {% makeNode("clause_optative", 1) %}
+Clause -> SubjectWithPrepositions LiPredicates {% makeNode("clause_marked_subject", 1) %}
+Clause -> SubjectWithPrepositions OPredicates {% makeNode("clause_optative", 1) %}
+Clause -> OPredicates {% makeNode("clause_imperative", 0) %}
 
 GeneralSubject -> MarkedSubject {% id %}
 GeneralSubject -> UnmarkedSubject {% id %}
 
 MarkedSubject -> WordMarkedSubjectHead {% makeNode("subject", 0) %}
-MarkedSubject -> PiPhrase<multiple> {% makeNode("subject", 0) %}
-MarkedSubject -> MultipleSubjects<none> {% id %}
+MarkedSubject -> ModifiedPhrase {% makeNode("subject", 0) %}
+MarkedSubject -> MultipleSubjects {% id %}
 
 # nonstandard in a normal sentence but it happens
 SubjectWithPrepositions -> Phrase Prepositions {% makeNode("subject", 0) %}
 
-# M {none/marked} is whether or not the subject is preceded by "en"
-MultipleSubjects<none> -> (Phrase {% makeNode("subject", 0) %}) MultipleSubjects<marked> {% makeCoordination("& subjects") %}
-MultipleSubjects<marked> -> EnSubject {% id %}
-MultipleSubjects<marked> -> EnSubject MultipleSubjects<marked> {% makeCoordination("& subjects") %}
+MultipleSubjects -> (Phrase {% makeNode("subject", 0) %}) EnSubjects {% makeCoordination("& subjects") %}
+EnSubjects -> EnSubject {% id %}
+EnSubjects -> EnSubject EnSubjects {% makeCoordination("& subjects") %}
 EnSubject -> SubjectMarker Phrase {% makeNode("subject", 1) %}
 
 SubjectMarker -> WordSubjectMarker {% id %}
@@ -113,15 +113,20 @@ EmphasizedUnmarkedSubject -> WordUnmarkedSubject SubjectEmphasis {% makeNode("ph
 SubjectEmphasis -> "kin" {% makeWord("content") %}
 SubjectEmphasis -> WordEmphasis {% id %}
 
-# M {none/li/o/marked} is what the predicate can be marked with
-Predicates<M> -> Predicate<M> {% id %}
-Predicates<M> -> Predicate<M> Predicates<marked> {% makeCoordination("& predicates") %}
+LiPredicates -> LiPredicate {% id %}
+LiPredicates -> LiPredicate MorePredicates {% makeCoordination("& predicates") %}
+OPredicates -> OPredicate {% id %}
+OPredicates -> OPredicate MorePredicates {% makeCoordination("& predicates") %}
+BarePredicates -> BarePredicate {% id %}
+BarePredicates -> BarePredicate MorePredicates {% makeCoordination("& predicates") %}
+MorePredicates -> MorePredicate {% id %}
+MorePredicates -> MorePredicate MorePredicates {% makeCoordination("& predicates") %}
 
-Predicate<li> -> WordIndicativeMarker PreverbPhrase {% makeNode("predicate", 1) %}
-Predicate<li> -> WordIndicativeMarker NamePredicate {% makeNode("predicate", 1) %}
-Predicate<o> -> WordDeonticMarker PreverbPhrase {% makeNode("predicate", 1) %}
-Predicate<marked> -> WordPredicateMarker PreverbPhrase {% makeNode("predicate", 1) %}
-Predicate<none> -> PreverbPhrase {% makeNode("predicate", 0) %}
+LiPredicate -> WordIndicativeMarker PreverbPhrase {% makeNode("predicate", 1) %}
+LiPredicate -> WordIndicativeMarker NamePredicate {% makeNode("predicate", 1) %}
+OPredicate -> WordDeonticMarker PreverbPhrase {% makeNode("predicate", 1) %}
+MorePredicate -> WordPredicateMarker PreverbPhrase {% makeNode("predicate", 1) %}
+BarePredicate -> PreverbPhrase {% makeNode("predicate", 0) %}
 
 ### Predicates
 
@@ -159,10 +164,8 @@ Preposition -> WordPreposition WordNegator {% makeNode("negated_preposition", 0)
 # in practice it seems that sama is the only one that really gets a degree
 Preposition -> WordPrepositionSama WordDegree {% makeNode("degree_preposition", 0) %}
 
-NamePredicate -> NamePhrase {% makeNode("verb_phrase_intransitive", 0) %}
-NamePredicate -> NamePhrase Prepositions {% makeNode("verb_phrase_intransitive", 0) %}
-NamePhrase -> WordName {% id %}
-NamePhrase -> NamePhrase WordName {% makeNode("phrase", 0) %}
+NamePredicate -> WordName {% makeNode("verb_phrase_intransitive", 0) %}
+NamePredicate -> WordName Prepositions {% makeNode("verb_phrase_intransitive", 0) %}
 
 ### Phrases
 
@@ -172,27 +175,29 @@ DisjunctPhrases -> AnuPhrase {% id %}
 DisjunctPhrases -> AnuPhrase DisjunctPhrases {% makeCoordination("& disjuncts") %}
 AnuPhrase -> WordDisjunctMarker Phrase {% makeNode("option", 1) %}
 
-Phrase -> PiPhrase<any> {% id %}
+Phrase -> NanpaPhrase {% id %}
+Phrase -> Phrase PiModifier {% makeNode("phrase", 0) %}
+ModifiedPhrase -> ModifiedNanpaPhrase {% id %}
+ModifiedPhrase -> Phrase PiModifier {% makeNode("phrase", 0) %}
 
-# M {any/multiple} is whether or not some modifier is required
-PiPhrase<M> -> NanpaPhrase<M> {% id %}
-PiPhrase<M> -> PiPhrase<any> PiModifier {% makeNode("phrase", 0) %}
-
-PiModifier -> WordRegrouper PiPhrase<multiple> {% makeNode("pi", 1) %}
+PiModifier -> WordRegrouper ModifiedPhrase {% makeNode("pi", 1) %}
 PiModifier -> WordRegrouper WordQuestion {% makeNode("pi", 1) %}
 
-NanpaPhrase<M> -> SimplePhrase<M> {% id %}
-NanpaPhrase<M> -> OrdinalPhrase {% id %}
+NanpaPhrase -> SimplePhrase {% id %}
+NanpaPhrase -> OrdinalPhrase {% id %}
+ModifiedNanpaPhrase -> ModifiedSimplePhrase {% id %}
+ModifiedNanpaPhrase -> OrdinalPhrase {% id %}
 
-OrdinalPhrase -> NanpaPhrase<any> Ordinal {% makeNode("phrase", 0) %}
+OrdinalPhrase -> NanpaPhrase Ordinal {% makeNode("phrase", 0) %}
 # Modifiers after the ordinal, as in tenpo nanpa wan ni. A number there would
 # be part of the ordinal.
 OrdinalPhrase -> OrdinalPhrase WordModifier {% notNumber(makeNode("phrase", 0)) %}
 
 Ordinal -> WordOrdinalMarker Number {% makeNode("ordinal", 0) %}
 
-SimplePhrase<M> -> SimplePhrase<any> WordModifier {% makeNode("phrase", 0) %}
-SimplePhrase<any> -> WordHead {% id %}
+SimplePhrase -> SimplePhrase WordModifier {% makeNode("phrase", 0) %}
+SimplePhrase -> WordHead {% id %}
+ModifiedSimplePhrase -> SimplePhrase WordModifier {% makeNode("phrase", 0) %}
 
 Number -> WordNumber:+ {% makeList("number", 0) %}
 WordNumber -> %word_number {% makeWord("number") %}
@@ -207,7 +212,6 @@ WordContextMarker -> "la" {% makeWord("context_marker") %}
 WordSubjectMarker -> "en" {% makeWord("subject_marker") %}
 WordNegator -> "ala" WordEmphasis:?  {% makeWord("negator") %}
 WordDisjunctMarker -> "anu" {% makeWord("disjunct_marker") %}
-WordPrepositionSama -> "sama" {% makeWord("preposition") %}
 WordDegree -> "lili" WordEmphasis:? {% makeWord("degree") %}
 WordDegree -> "mute" WordEmphasis:? {% makeWord("degree") %}
 
@@ -237,6 +241,7 @@ WordQuestion -> %question {% makeWord("content") %}
 
 WordPreverb -> %word_preverb WordEmphasis:? {% makeWord("preverb") %}
 WordPreposition -> %word_preposition WordEmphasis:? {% makeWord("preposition") %}
+WordPrepositionSama -> "sama" {% makeWord("preposition") %}
 
 ItemNumber -> %itemNumber {% makeWord("sentence_starter") %}
 

@@ -1,6 +1,7 @@
 import type { Lexer } from "nearley";
 
-import { lexicon, type WordClass } from "./wordClasses.js";
+import type { Fold } from "./types.js";
+import { lexicon, NUMBER_VALUES, withClass } from "./wordClasses.js";
 
 export const tokenTypes = [
 	"word_particle",
@@ -23,30 +24,14 @@ export interface Token {
 	 * literals against instead of `value`.
 	 */
 	written: string;
-	/**
-	 * Index of the token in the input: among the given tokens, or among the
-	 * words of the text.
-	 */
+	/** Index of the token in the input. */
 	position: number;
-	/** Character offset of the token in the input text, if the input was text. */
+	/** Character offset of the token in the input text, if the text was given. */
 	offset?: number;
 	/** Set for a particle in quotation marks, as in nimi „pi“: a word mentioned. */
 	quoted?: true;
-	/**
-	 * Set when the token stands for an "X ala X" question. Its `ala` and the
-	 * repeated X are at the next two positions.
-	 */
-	question?: true;
-	/**
-	 * The other words of "X/Y/Z" alternatives, which this token, X, stands
-	 * for. Slashes separate them.
-	 */
-	alternatives?: Pick<Token, "written" | "position">[];
-	/**
-	 * The later words of a run of "a" (a a a), which this token, the first,
-	 * stands for.
-	 */
-	repeats?: Pick<Token, "written" | "position">[];
+	/** The other words this token stands for, if it stands for several. */
+	fold?: Fold;
 	/**
 	 * Set when no word follows directly, or only "a": the token is followed by
 	 * punctuation or ends the sentence, as the greeting in "toki, ale o!".
@@ -60,46 +45,19 @@ export interface Token {
 }
 
 /**
- * What the parser reads: text, which is split into words, or tokens (such as
+ * What the parser reads: text, which is split into tokens, or tokens (such as
  * sonatoki's), of which only words are parsed. Skipped tokens, like
- * punctuation and numbers, still count toward `position`.
+ * punctuation, still count toward `position`.
  */
 export type Input = string | readonly string[];
 
-export interface TokensWithText {
+/** What the lexer is fed. */
+export interface LexInput {
 	tokens: readonly string[];
-	text: string;
-}
-
-// Marks a token left out of the parse, keeping its spelling so that offsets in
-// the text can still be found.
-const BLANK = "\0";
-
-export function isBlank(token: string): boolean {
-	return token.startsWith(BLANK);
-}
-
-function blank(token: string): string {
-	return isBlank(token) ? token : BLANK + token;
-}
-
-/** Where each token starts in `text`, or -1 if it can't be found. */
-function offsetsIn(tokens: readonly string[], text: string): number[] {
-	let cursor = 0;
-	return tokens.map((token) => {
-		const form = isBlank(token) ? token.slice(1) : token;
-		const offset = form ? text.indexOf(form, cursor) : -1;
-		if (offset !== -1) cursor = offset + form.length;
-		return offset;
-	});
-}
-
-function withClass(wordClass: WordClass): Set<string> {
-	return new Set(
-		Object.keys(lexicon).filter((word) =>
-			lexicon[word]!.includes(wordClass),
-		),
-	);
+	/** The text the tokens come from, which tells where the spaces are. */
+	text?: string | undefined;
+	/** Positions of words to leave out of the parse, like those in brackets. */
+	skip?: ReadonlySet<number> | undefined;
 }
 
 export const particles = new Set([
@@ -114,8 +72,38 @@ export const particles = new Set([
 ]);
 export const prepositions = withClass("PREPOSITION");
 export const preverbs = withClass("PRE-VERB");
-export const numbers = new Set(["wan", "tu", "luka", "mute", "ale", "ali"]);
+export const numbers = new Set(Object.keys(NUMBER_VALUES));
 export const unmarkedSubjects = new Set(["mi", "sina"]);
+
+/** Brackets, whose contents can be parsed apart from the sentence. */
+export const BRACKETS: Record<string, string> = { "(": ")", "[": "]" };
+
+/** Opening quotation marks and their closing ones. */
+export const QUOTE_PAIRS: Record<string, string> = {
+	"“": "”",
+	"‘": "’",
+	"„": "“",
+	"‚": "‘",
+	"«": "»",
+	"‹": "›",
+	"「": "」",
+	"『": "』",
+	"｢": "｣",
+	'"': '"',
+	"'": "'",
+};
+
+/** Opening punctuation and the closing punctuation it pairs with. */
+export const PAIRS: Record<string, string> = {
+	...BRACKETS,
+	"{": "}",
+	...QUOTE_PAIRS,
+};
+
+const QUOTE_MARKS = new Set([
+	...Object.keys(QUOTE_PAIRS),
+	...Object.values(QUOTE_PAIRS),
+]);
 
 const tokenTypeSet = new Set<string>(tokenTypes);
 
@@ -133,10 +121,26 @@ function classify(word: string): TokenType {
 const WORD = String.raw`\p{Script=Latin}+(?:['’-]\p{Script=Latin}+)*`;
 // Digits, possibly with a decimal point or separators (7.7, 2,3,4).
 const NUMBER = String.raw`\p{N}+(?:[.,]\p{N}+)*`;
-const WORDS = new RegExp(`${WORD}|${NUMBER}`, "gu");
 const IS_WORD = new RegExp(`^${WORD}$`, "u");
 const IS_NUMBER = new RegExp(`^${NUMBER}$`, "u");
-const QUOTES = /^["'“”‘’„‚«»‹›「」『』｢｣]$/u;
+// Words, numbers, other letters (other scripts), then runs of anything else.
+const TOKENS = new RegExp(
+	`${WORD}|${NUMBER}|\\p{L}+|[^\\s\\p{L}\\p{N}]+`,
+	"gu",
+);
+
+export function tokenize(text: string): string[] {
+	return text.match(TOKENS) ?? [];
+}
+
+export function isWord(token: string): boolean {
+	return IS_WORD.test(token);
+}
+
+/** Whether `word` starts with a digit. */
+export function isDigits(word: string): boolean {
+	return /^\p{N}/u.test(word);
+}
 
 /** Whether `word` is a number word or digits. */
 export function isNumber(word: string): boolean {
@@ -152,27 +156,14 @@ export function isParsed(token: string): boolean {
 	return IS_WORD.test(token) || IS_NUMBER.test(token);
 }
 
-type Written = Pick<Token, "written" | "position" | "offset">;
-
-function words(input: Input | TokensWithText): Written[] {
-	if (typeof input === "object" && "text" in input) {
-		const offsets = offsetsIn(input.tokens, input.text);
-		return words(input.tokens).map((word) =>
-			offsets[word.position]! === -1
-				? word
-				: { ...word, offset: offsets[word.position]! },
-		);
-	}
-	if (typeof input === "string") {
-		return Array.from(input.matchAll(WORDS), (match, position) => ({
-			written: match[0],
-			position,
-			offset: match.index,
-		}));
-	}
-	return input.flatMap((written, position) =>
-		isParsed(written) ? [{ written, position }] : [],
-	);
+/** Where each token starts in `text`, or -1 if it can't be found. */
+function offsetsIn(tokens: readonly string[], text: string): number[] {
+	let cursor = 0;
+	return tokens.map((token) => {
+		const offset = token ? text.indexOf(token, cursor) : -1;
+		if (offset !== -1) cursor = offset + token.length;
+		return offset;
+	});
 }
 
 /**
@@ -196,33 +187,34 @@ function shouted(word: string, numeral: boolean, after: boolean): boolean {
  * Capitals mark names, except on the first word of a sentence and in
  * sentences written in all caps, where they are only spelling.
  */
-function lex(input: Input | TokensWithText): Token[] {
-	const written = words(input);
+function lex({ tokens, text, skip = new Set() }: LexInput): Token[] {
+	const offsets = text === undefined ? undefined : offsetsIn(tokens, text);
+	const written = tokens.flatMap((word, position) =>
+		isParsed(word) && !skip.has(position)
+			? [
+					{
+						written: word,
+						position,
+						...(offsets &&
+							offsets[position] !== -1 && {
+								offset: offsets[position]!,
+							}),
+					},
+				]
+			: [],
+	);
 	const allCaps =
 		written.length > 1 &&
 		written.every((word) => word.written === word.written.toUpperCase());
-	// The marks must touch the word: 'sitelen' anu 'kalama' has no quoted anu.
-	const text =
-		typeof input === "string"
-			? input
-			: "text" in input
-				? input.text
-				: undefined;
-	const source =
-		typeof input === "string"
-			? undefined
-			: "tokens" in input
-				? input.tokens
-				: input;
-	const tokens = written.map((word, i): Token => {
+	const tokensOut = written.map((word, i): Token => {
+		const before = word.position - 1;
 		const value =
 			i === 0 ||
 			allCaps ||
 			shouted(
 				word.written,
 				written[i - 1]?.written.toLowerCase() === "nanpa" ||
-					(source !== undefined &&
-						source[word.position - 1] === "#") ||
+					(!skip.has(before) && tokens[before] === "#") ||
 					(text !== undefined &&
 						word.offset !== undefined &&
 						text[word.offset - 1] === "#"),
@@ -235,57 +227,89 @@ function lex(input: Input | TokensWithText): Token[] {
 		const next = written[i + 1];
 		const pause =
 			!next ||
-			(typeof input !== "string" &&
-				next.position !== word.position + 1) ||
+			next.position !== word.position + 1 ||
 			next.written.toLowerCase() === "a";
-		const punctuated =
-			source !== undefined &&
-			source
-				.slice(word.position + 1, next?.position ?? source.length)
-				.some((t) => !isBlank(t) && /[,;:.!?…–—]/u.test(t));
+		let punctuated = false;
+		for (
+			let p = word.position + 1;
+			p < (next?.position ?? tokens.length);
+			p++
+		) {
+			if (!skip.has(p) && /[,;:.!?…–—]/u.test(tokens[p]!))
+				punctuated = true;
+		}
 		// A particle alone in quotation marks (nimi „pi“) is a word being
 		// mentioned, not grammar. Its value no longer matches the particle.
+		// The marks must touch the word: 'sitelen' anu 'kalama' has no quoted anu.
 		const quoted =
 			text !== undefined &&
 			word.offset !== undefined &&
 			particles.has(value.toLowerCase()) &&
-			QUOTES.test(text[word.offset - 1] ?? "") &&
-			QUOTES.test(text[word.offset + word.written.length] ?? "");
-		if (quoted) {
-			return {
-				...word,
-				type: "word_content",
-				value: `“${value}”`,
-				quoted: true,
-				...(pause && { pause: true as const }),
-				...(punctuated && { punctuated: true as const }),
-			};
-		}
+			QUOTE_MARKS.has(text[word.offset - 1] ?? "") &&
+			QUOTE_MARKS.has(text[word.offset + word.written.length] ?? "");
 		return {
 			...word,
-			type: classify(value),
-			value,
+			type: quoted ? "word_content" : classify(value),
+			value: quoted ? `“${value}”` : value,
+			...(quoted && { quoted: true as const }),
 			...(pause && { pause: true as const }),
 			...(punctuated && { punctuated: true as const }),
 		};
 	});
 	// Each fold turns several words into one token that stands for them.
 	const folds = [
-		(t: Token[]) => foldAlternatives(t, input),
+		(t: Token[]) => foldAlternatives(t, text),
 		foldQuestions,
 		foldRepeats,
+		foldNames,
 	];
-	return folds.reduce((t, fold) => fold(t), tokens);
+	return folds.reduce((t, fold) => fold(t), tokensOut);
 }
 
-/** `token`, with what follows it taken from `last`, the last word it folds in. */
-function endingLike(token: Token, last: Token): Token {
-	const { pause: _, punctuated: __, ...rest } = token;
+/**
+ * `first` standing for `rest` too, with what follows it taken from the last
+ * of them. Unlike X alone, mi/sina and mi ala mi are ordinary subjects that
+ * need li.
+ */
+function fold(kind: Fold["kind"], first: Token, rest: Token[]): Token {
+	const { pause: _, punctuated: __, ...token } = first;
+	const last = rest.at(-1)!;
 	return {
-		...rest,
+		...token,
+		type:
+			first.type === "word_unmarked_subject"
+				? "word_content"
+				: first.type,
+		fold: {
+			kind,
+			words: [
+				...(first.fold?.words ?? []),
+				...rest.map((t) => ({ text: t.written, position: t.position })),
+			],
+		},
 		...(last.pause && { pause: true as const }),
 		...(last.punctuated && { punctuated: true as const }),
 	};
+}
+
+/** Folds runs of adjacent tokens that `joins` joins into one for the first. */
+function foldRuns(
+	tokens: Token[],
+	kind: Fold["kind"],
+	joins: (a: Token, b: Token) => boolean,
+): Token[] {
+	const folded: Token[] = [];
+	for (let i = 0; i < tokens.length; i++) {
+		let j = i;
+		while (j + 1 < tokens.length && joins(tokens[j]!, tokens[j + 1]!)) j++;
+		folded.push(
+			j === i
+				? tokens[i]!
+				: fold(kind, tokens[i]!, tokens.slice(i + 1, j + 1)),
+		);
+		i = j;
+	}
+	return folded;
 }
 
 /**
@@ -294,25 +318,22 @@ function endingLike(token: Token, last: Token): Token {
  * keeps them apart.
  */
 function foldRepeats(tokens: Token[]): Token[] {
-	const folded: Token[] = [];
-	for (const token of tokens) {
-		const first = folded.at(-1);
-		const last = first?.repeats?.at(-1) ?? first;
-		if (
-			first?.value === "a" &&
-			token.value === "a" &&
-			token.position === last!.position + 1
-		) {
-			const { written, position } = token;
-			folded[folded.length - 1] = {
-				...endingLike(first, token),
-				repeats: [...(first.repeats ?? []), { written, position }],
-			};
-		} else {
-			folded.push(token);
-		}
-	}
-	return folded;
+	return foldRuns(
+		tokens,
+		"repeats",
+		(a, b) =>
+			a.value === "a" && b.value === "a" && b.position === a.position + 1,
+	);
+}
+
+/** Folds the words of a name (jan Ke Tami) into one token for the first. */
+function foldNames(tokens: Token[]): Token[] {
+	const name = (t: Token) => t.type === "word_modifier_only" && !t.fold;
+	return foldRuns(
+		tokens,
+		"name",
+		(a, b) => name(a) && name(b) && b.position === a.position + 1,
+	);
 }
 
 /**
@@ -321,14 +342,9 @@ function foldRepeats(tokens: Token[]): Token[] {
  *
  * Words only count as alternatives if a lone slash separates them and they are all names or all not.
  */
-function foldAlternatives(
-	tokens: Token[],
-	input: Input | TokensWithText,
-): Token[] {
+function foldAlternatives(tokens: Token[], text: string | undefined): Token[] {
 	// Tokens alone don't tell whether the slash had spaces around it.
-	if (typeof input === "object" && !("text" in input)) return tokens;
-
-	const text = typeof input === "string" ? input : input.text;
+	if (text === undefined) return tokens;
 
 	// What directly follows a word, up to the next word.
 	const after = (a: Token, b: Token | undefined) =>
@@ -356,16 +372,7 @@ function foldAlternatives(
 			folded.push(x);
 			continue;
 		}
-		const alternatives = tokens.slice(i + 1, j + 1);
-		folded.push({
-			...endingLike(x, tokens[j]!),
-			// Like mi ala mi, mi/sina is an ordinary subject that needs li.
-			type: x.type === "word_unmarked_subject" ? "word_content" : x.type,
-			alternatives: alternatives.map(({ written, position }) => ({
-				written,
-				position,
-			})),
-		});
+		folded.push(fold("alternatives", x, tokens.slice(i + 1, j + 1)));
 		i = j;
 	}
 	return folded;
@@ -386,10 +393,7 @@ function foldQuestions(tokens: Token[]): Token[] {
 			repeat?.value.toLowerCase() === x.value.toLowerCase() &&
 			repeat.position === x.position + 2
 		) {
-			// "mi ala mi" and "sina ala sina" are ordinary subjects that need li.
-			const type =
-				x.type === "word_unmarked_subject" ? "word_content" : x.type;
-			folded.push({ ...endingLike(x, repeat), type, question: true });
+			folded.push(fold("question", x, [ala, repeat]));
 			i += 2;
 		} else {
 			folded.push(x);
@@ -398,126 +402,17 @@ function foldQuestions(tokens: Token[]): Token[] {
 	return folded;
 }
 
-// Words, numbers, other letters (other scripts), then runs of anything else.
-const TOKENS = new RegExp(
-	`${WORD}|\\p{N}+(?:[.,]\\p{N}+)*|\\p{L}+|[^\\s\\p{L}\\p{N}]+`,
-	"gu",
-);
-
-export function tokenize(text: string): string[] {
-	return text.match(TOKENS) ?? [];
-}
-
-export function isWord(token: string): boolean {
-	return IS_WORD.test(token);
-}
-
-const CLOSERS: Record<string, string> = { "(": ")", "[": "]" };
-
-/**
- * The outermost bracketed spans of `tokens`, as the indices of their opening
- * and closing tokens. Only balanced pairs count, and only when words are left
- * outside them: a sentence wholly in brackets has no parenthetical.
- */
-export function parentheticals(tokens: readonly string[]): [number, number][] {
-	const spans: [number, number][] = [];
-	const open: { closer: string; at: number }[] = [];
-	tokens.forEach((token, i) => {
-		if (isWord(token) || isBlank(token)) return;
-		// A token can hold several marks, like ")." or ".)".
-		for (const char of token) {
-			if (char in CLOSERS) {
-				open.push({ closer: CLOSERS[char]!, at: i });
-			} else if (char === open.at(-1)?.closer) {
-				const { at } = open.pop()!;
-				if (open.length === 0 && at < i) spans.push([at, i]);
-			}
-		}
-	});
-	const inside = (i: number) => spans.some(([a, b]) => a < i && i < b);
-	// In "(ilo li pakala) a!", a is emphasis on the bracketed sentence, which
-	// is the sentence itself.
-	const outside = tokens.some(
-		(token, i) =>
-			isWord(token) && !inside(i) && token.toLowerCase() !== "a",
-	);
-	return outside ? spans : [];
-}
-
-/**
- * The positions between `open` and `close`, split at slashes: alternatives
- * like (wile/alasa/awen) are analyzed one by one.
- */
-export function segments(
-	tokens: readonly string[],
-	open: number,
-	close: number,
-): number[][] {
-	const result: number[][] = [[]];
-	for (let p = open + 1; p < close; p++) {
-		if (/^\/+$/.test(tokens[p]!)) result.push([]);
-		else result.at(-1)!.push(p);
-	}
-	return result;
-}
-
-/** The positions holding words, digits or other letters, not punctuation. */
-export function contentOf(
-	tokens: readonly string[],
-	positions: number[],
-): number[] {
-	return positions.filter((p) => /^[\p{L}\p{N}]/u.test(tokens[p]!));
-}
-
-/**
- * Whether text starting at `content` is a name or foreign text in its own
- * spelling, like (Ganges) or (Alan Turing), rather than Toki Pona: it starts
- * with another script or a capitalized word that isn't Toki Pona.
- */
-export function isForeign(
-	tokens: readonly string[],
-	content: number[],
-): boolean {
-	const first = tokens[content[0]!]!;
-	return (
-		!isParsed(first) ||
-		(first !== first.toLowerCase() && !(first.toLowerCase() in lexicon))
-	);
-}
-
-/** `tokens` with everything but `positions` blanked out. */
-export function keepOnly(
-	tokens: readonly string[],
-	positions: number[],
-): string[] {
-	const keep = new Set(positions);
-	return tokens.map((t, p) => (keep.has(p) ? t : blank(t)));
-}
-
-/**
- * `tokens` with the words of parentheticals blanked out, so that they are
- * skipped like punctuation but positions stay the same. Returns `tokens`
- * itself if there are none.
- */
-export function maskParentheticals(
-	tokens: readonly string[],
-): readonly string[] {
-	const spans = parentheticals(tokens);
-	if (spans.length === 0) return tokens;
-	return tokens.map((token, i) =>
-		spans.some(([a, b]) => a < i && i < b) && isParsed(token)
-			? blank(token)
-			: token,
-	);
-}
-
 export class TokiPonaLexer implements Lexer {
 	private tokens: Token[] = [];
 	private index = 0;
 
-	// nearley passes along whatever is fed to the parser, so this can take tokens.
-	reset(input: Input | TokensWithText) {
-		this.tokens = lex(input);
+	// nearley passes along whatever is fed to the parser, which can be tokens.
+	reset(input: string | LexInput) {
+		this.tokens = lex(
+			typeof input === "string"
+				? { tokens: tokenize(input), text: input }
+				: input,
+		);
 		this.index = 0;
 	}
 

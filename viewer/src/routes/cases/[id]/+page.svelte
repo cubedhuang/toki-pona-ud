@@ -16,7 +16,7 @@
 			let parsed;
 			try {
 				const [best] = parse(tokenize(text), text);
-				parsed = best && toUD(best.tree, tokenize(text), text);
+				parsed = best && toUD(best, tokenize(text), text);
 			} catch {
 				parsed = undefined;
 			}
@@ -74,9 +74,7 @@
 				<span
 					class={[
 						"ml-2 text-xs",
-						item.differ?.length === 0
-							? "text-good"
-							: "text-danger",
+						item.differ?.length === 0 ? "text-good" : "text-danger",
 					]}
 				>
 					{#if !item.differ}
