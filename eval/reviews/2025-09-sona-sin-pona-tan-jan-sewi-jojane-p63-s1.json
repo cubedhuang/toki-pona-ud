@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p63-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p63-s1\n# text = 22 tenpo suno kama la, jan mute li awen lon poka ante pi telo suli la, jan ni li lukin e ni:\n1\t22\t22\tNUM\t_\tNumType=Card\t22\tdiscourse\t_\t_\n2\ttenpo\ttenpo\tNOUN\t_\t_\t22\tobl\t_\t_\n3\tsuno\tsuno\tNOUN\t_\t_\t2\tnmod\t_\t_\n4\tkama\tkama\tADJ\t_\t_\t2\tamod\t_\t_\n5\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t10\tnsubj\t_\t_\n8\tmute\tmute\tADJ\t_\t_\t7\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tawen\tawen\tVERB\t_\t_\t22\tadvcl\t_\t_\n11\tlon\tlon\tADP\t_\t_\t12\tcase\t_\t_\n12\tpoka\tpoka\tNOUN\t_\t_\t10\tobl\t_\t_\n13\tante\tante\tADJ\t_\t_\t12\tamod\t_\t_\n14\tpi\tpi\tPART\t_\t_\t15\tmark\t_\t_\n15\ttelo\ttelo\tNOUN\t_\t_\t12\tnmod\t_\t_\n16\tsuli\tsuli\tADJ\t_\t_\t15\tamod\t_\t_\n17\tla\tla\tSCONJ\t_\t_\t10\tmark\t_\tSpaceAfter=No\n18\t,\t,\tPUNCT\t_\t_\t10\tpunct\t_\t_\n19\tjan\tjan\tNOUN\t_\t_\t22\tnsubj\t_\t_\n20\tni\tni\tDET\t_\tPronType=Dem\t19\tdet\t_\t_\n21\tli\tli\tAUX\t_\tMood=Ind\t22\taux\t_\t_\n22\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n23\te\te\tADP\t_\t_\t24\tcase\t_\t_\n24\tni\tni\tPRON\t_\tPronType=Dem\t22\tobj\t_\tSpaceAfter=No\n25\t:\t:\tPUNCT\t_\t_\t22\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:50:16.296Z"
+}

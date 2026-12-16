@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-ilo-sitelen-wawa-p4-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-ilo-sitelen-wawa-p4-s8\n# text = jan Kaja li pilin pona a.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tKaja\tKaja\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n5\tpona\tpona\tADV\t_\t_\t4\tadvmod\t_\t_\n6\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:05:47.892Z"
+}

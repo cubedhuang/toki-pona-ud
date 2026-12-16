@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-linja-pipi-li-wawa-seme-p2-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-linja-pipi-li-wawa-seme-p2-s3\n# text = ona wan li pali e linja pi wawa suli a.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tnsubj\t_\t_\n2\twan\twan\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpali\tpali\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tlinja\tlinja\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\twawa\twawa\tADJ\t_\t_\t6\tamod\t_\t_\n9\tsuli\tsuli\tADV\t_\t_\t8\tadvmod\t_\t_\n10\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:39:15.489Z"
+}

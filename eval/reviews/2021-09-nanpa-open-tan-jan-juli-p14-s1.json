@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-09-nanpa-open-tan-jan-juli-p14-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-09-nanpa-open-tan-jan-juli-p14-s1\n# text = pona o tawa jan Tepo tan lukin pona ona!\n1\tpona\tpona\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n5\tTepo\tTepo\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\ttan\ttan\tADP\t_\t_\t7\tcase\t_\t_\n7\tlukin\tlukin\tNOUN\t_\t_\t4\tobl\t_\t_\n8\tpona\tpona\tADJ\t_\t_\t7\tamod\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t7\tnmod\t_\tSpaceAfter=No\n10\t!\t!\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T01:23:39.631Z"
+}

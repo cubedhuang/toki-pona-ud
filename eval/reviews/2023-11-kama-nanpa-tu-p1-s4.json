@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-11-kama-nanpa-tu-p1-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-11-kama-nanpa-tu-p1-s4\n# text = insa li sama a.\n1\tinsa\tinsa\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tsama\tsama\tADJ\t_\t_\t0\troot\t_\t_\n4\ta\ta\tPART\t_\t_\t3\tdiscourse\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-30T08:18:37.142Z"
+}

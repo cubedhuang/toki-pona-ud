@@ -1,0 +1,8 @@
+{
+	"sent_id": "2020-10-musi-soki-p85-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2020-10-musi-soki-p85-s8\n# text = (nasin ni la, jan utala wawa li jan utala ala.)\n1\t(\t(\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n2\tnasin\tnasin\tNOUN\t_\t_\t10\tobl\t_\t_\n3\tni\tni\tDET\t_\tPronType=Dem\t2\tdet\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t10\tnsubj\t_\t_\n7\tutala\tutala\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\twawa\twawa\tADJ\t_\t_\t6\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n11\tutala\tutala\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tala\tala\tADV\t_\tPolarity=Neg\t10\tadvmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n14\t)\t)\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T01:26:51.705Z"
+}

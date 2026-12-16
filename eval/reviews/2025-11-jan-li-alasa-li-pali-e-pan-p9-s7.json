@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-11-jan-li-alasa-li-pali-e-pan-p9-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-11-jan-li-alasa-li-pali-e-pan-p9-s7\n# text = ma Oseja la, jan li kama wile ala pali e pan.\n1\tma\tma\tNOUN\t_\t_\t7\tobl\t_\t_\n2\tOseja\tOseja\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n8\twile\twile\tVERB\t_\t_\t7\txcomp\t_\t_\n9\tala\tala\tADV\t_\tPolarity=Neg\t8\tadvmod\t_\t_\n10\tpali\tpali\tVERB\t_\t_\t8\txcomp\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tpan\tpan\tNOUN\t_\t_\t10\tobj\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:43:15.824Z"
+}

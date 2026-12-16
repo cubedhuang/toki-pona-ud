@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-06-ma-tomo-win-p61-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-06-ma-tomo-win-p61-s3\n# text = ni li seli mute lon tenpo suno nanpa wan.\n1\tni\tni\tPRON\t_\tPronType=Dem\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tseli\tseli\tADJ\t_\t_\t0\troot\t_\t_\n4\tmute\tmute\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\ttenpo\ttenpo\tNOUN\t_\t_\t3\tobl\t_\t_\n7\tsuno\tsuno\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tnanpa\tnanpa\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Ord\t8\tnummod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T01:14:34.440Z"
+}

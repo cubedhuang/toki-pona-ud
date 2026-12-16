@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-03-toki-10000000000-pi-nasin-limili-p6-s80",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-03-toki-10000000000-pi-nasin-limili-p6-s80\n# text = 77 mani Nono li tomo uta\n1\t77\t77\tNUM\t_\tNumType=Card\t5\tdiscourse\t_\t_\n2\tmani\tmani\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tNono\tNono\tPROPN\t_\t_\t2\tcompound\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\t_\n6\tuta\tuta\tNOUN\t_\t_\t5\tnmod\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:38:05.999Z"
+}

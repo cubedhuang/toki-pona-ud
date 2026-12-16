@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-tenpo-kulupu-pi-ma-tomo-win-p6-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-tenpo-kulupu-pi-ma-tomo-win-p6-s3\n# text = mi ale li tawa tomo pi ilo sitelen.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n2\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\tilo\tilo\tNOUN\t_\t_\t5\tnmod\t_\t_\n8\tsitelen\tsitelen\tNOUN\t_\t_\t7\tnmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:43:25.383Z"
+}

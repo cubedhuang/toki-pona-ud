@@ -1,0 +1,8 @@
+{
+	"sent_id": "2020-11-lipu-nasin-pi-musi-lisi-masan-p71-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2020-11-lipu-nasin-pi-musi-lisi-masan-p71-s4\n# text = ijo ante li pana e nanpa pona lili.\n1\tijo\tijo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tnanpa\tnanpa\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n8\tlili\tlili\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:48:58.288Z"
+}

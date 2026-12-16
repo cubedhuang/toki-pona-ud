@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-10-jan-panini-p10-s1",
+	"tokens": {
+		"22": {
+			"head": 20
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-10-jan-panini-p10-s1\n# text = lawa 3959 (mute luka luka luka tu tu ale mute mute luka luka luka tu tu – anu lawa mute a!)\n1\tlawa\tlawa\tNOUN\t_\t_\t0\troot\t_\t_\n2\t3959\t3959\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\t(\t(\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n4\tmute\tmute\tNOUN\t_\t_\t1\tappos\t_\t_\n5\tluka\tluka\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\tluka\tluka\tNOUN\t_\t_\t4\tnmod\t_\t_\n7\tluka\tluka\tNOUN\t_\t_\t4\tnmod\t_\t_\n8\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n9\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n10\tale\tale\tDET\t_\tPronType=Tot\t4\tdet\t_\t_\n11\tmute\tmute\tADJ\t_\t_\t4\tamod\t_\t_\n12\tmute\tmute\tADJ\t_\t_\t4\tamod\t_\t_\n13\tluka\tluka\tNOUN\t_\t_\t4\tnmod\t_\t_\n14\tluka\tluka\tNOUN\t_\t_\t4\tnmod\t_\t_\n15\tluka\tluka\tNOUN\t_\t_\t4\tnmod\t_\t_\n16\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n17\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n18\t–\t–\tPUNCT\t_\t_\t20\tpunct\t_\t_\n19\tanu\tanu\tCCONJ\t_\t_\t20\tcc\t_\t_\n20\tlawa\tlawa\tNOUN\t_\t_\t4\tconj\t_\t_\n21\tmute\tmute\tADJ\t_\t_\t20\tamod\t_\t_\n22\ta\ta\tPART\t_\t_\t20\tdiscourse\t_\tSpaceAfter=No\n23\t!\t!\tPUNCT\t_\t_\t22\tpunct\t_\tSpaceAfter=No\n24\t)\t)\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:51:10.886Z"
+}

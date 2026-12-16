@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-jan-mun-en-nasin-waso-p356-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-jan-mun-en-nasin-waso-p356-s6\n# text = jan li weka tan tomo waso la ona o kepeken len anu seme...\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tweka\tweka\tADJ\t_\t_\t11\tadvcl\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\ttomo\ttomo\tNOUN\t_\t_\t3\tobl\t_\t_\n6\twaso\twaso\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n8\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t11\tnsubj\t_\t_\n9\to\to\tAUX\t_\tMood=Opt\t11\taux\t_\t_\n10\tkepeken\tkepeken\tADP\t_\t_\t11\tcase\t_\t_\n11\tlen\tlen\tNOUN\t_\t_\t0\troot\t_\t_\n12\tanu\tanu\tCCONJ\t_\t_\t13\tcc\t_\t_\n13\tseme\tseme\tPRON\t_\tPronType=Int\t11\tconj\t_\tSpaceAfter=No\n14\t...\t...\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T01:26:45.370Z"
+}

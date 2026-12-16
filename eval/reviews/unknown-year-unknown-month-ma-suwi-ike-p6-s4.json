@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-ma-suwi-ike-p6-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-ma-suwi-ike-p6-s4\n# text = pan li tawa anpa\n1\tpan\tpan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tanpa\tanpa\tNOUN\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:46:49.649Z"
+}

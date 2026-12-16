@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p325-s35",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p325-s35\n# text = ona o jo e mi kin.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t3\taux\t_\t_\n3\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tobj\t_\t_\n6\tkin\tkin\tADV\t_\t_\t5\tadvmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:01:15.893Z"
+}

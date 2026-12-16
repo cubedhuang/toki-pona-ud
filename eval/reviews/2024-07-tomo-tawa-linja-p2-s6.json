@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-tomo-tawa-linja-p2-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-tomo-tawa-linja-p2-s6\n# text = suli la tomo tawa pi sike kon li ken tawa kepeken linja kiwen wan.\n1\tsuli\tsuli\tADV\t_\t_\t9\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\ttomo\ttomo\tNOUN\t_\t_\t9\tnsubj\t_\t_\n4\ttawa\ttawa\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tsike\tsike\tNOUN\t_\t_\t3\tnmod\t_\t_\n7\tkon\tkon\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n10\ttawa\ttawa\tVERB\t_\t_\t9\txcomp\t_\t_\n11\tkepeken\tkepeken\tADP\t_\t_\t12\tcase\t_\t_\n12\tlinja\tlinja\tNOUN\t_\t_\t10\tobl\t_\t_\n13\tkiwen\tkiwen\tNOUN\t_\t_\t12\tnmod\t_\t_\n14\twan\twan\tNUM\t_\tNumType=Card\t12\tnummod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:43:35.254Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p19-s25",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p19-s25\n# text = ｢mi o alasa a!\n1\t｢\t｢\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\talasa\talasa\tVERB\t_\t_\t0\troot\t_\t_\n5\ta\ta\tPART\t_\t_\t4\tdiscourse\t_\tSpaceAfter=No\n6\t!\t!\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-30T08:19:59.911Z"
+}

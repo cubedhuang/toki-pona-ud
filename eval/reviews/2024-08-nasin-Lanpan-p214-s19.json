@@ -1,0 +1,16 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p214-s19",
+	"tokens": {
+		"31": {
+			"upos": "NOUN"
+		},
+		"32": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p214-s19\n# text = mute ni li ken ale luka luka luka tu wan anu ale mute anu ale mute tu wan anu ale mute luka anu ale mute luka luka luka tu anu mute ante.\n1\tmute\tmute\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\tale\tale\tPRON\t_\tPronType=Tot\t4\txcomp\t_\t_\n6\tluka\tluka\tNUM\t_\tNumType=Card\t5\tnummod\t_\t_\n7\tluka\tluka\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n8\tluka\tluka\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n9\ttu\ttu\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n10\twan\twan\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n11\tanu\tanu\tCCONJ\t_\t_\t12\tcc\t_\t_\n12\tale\tale\tPRON\t_\tPronType=Tot\t5\tconj\t_\t_\n13\tmute\tmute\tADJ\t_\t_\t12\tamod\t_\t_\n14\tanu\tanu\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tale\tale\tPRON\t_\tPronType=Tot\t5\tconj\t_\t_\n16\tmute\tmute\tNUM\t_\tNumType=Card\t15\tnummod\t_\t_\n17\ttu\ttu\tNUM\t_\tNumType=Card\t16\tcompound\t_\t_\n18\twan\twan\tNUM\t_\tNumType=Card\t16\tcompound\t_\t_\n19\tanu\tanu\tCCONJ\t_\t_\t20\tcc\t_\t_\n20\tale\tale\tPRON\t_\tPronType=Tot\t5\tconj\t_\t_\n21\tmute\tmute\tNUM\t_\tNumType=Card\t20\tnummod\t_\t_\n22\tluka\tluka\tNUM\t_\tNumType=Card\t21\tcompound\t_\t_\n23\tanu\tanu\tCCONJ\t_\t_\t24\tcc\t_\t_\n24\tale\tale\tPRON\t_\tPronType=Tot\t5\tconj\t_\t_\n25\tmute\tmute\tNUM\t_\tNumType=Card\t24\tnummod\t_\t_\n26\tluka\tluka\tNUM\t_\tNumType=Card\t25\tcompound\t_\t_\n27\tluka\tluka\tNUM\t_\tNumType=Card\t25\tcompound\t_\t_\n28\tluka\tluka\tNUM\t_\tNumType=Card\t25\tcompound\t_\t_\n29\ttu\ttu\tNUM\t_\tNumType=Card\t25\tcompound\t_\t_\n30\tanu\tanu\tCCONJ\t_\t_\t31\tcc\t_\t_\n31\tmute\tmute\tNOUN\t_\t_\t5\tconj\t_\t_\n32\tante\tante\tADJ\t_\t_\t31\tamod\t_\tSpaceAfter=No\n33\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:41:01.823Z"
+}

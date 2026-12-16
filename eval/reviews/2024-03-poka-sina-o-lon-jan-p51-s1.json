@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-03-poka-sina-o-lon-jan-p51-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-03-poka-sina-o-lon-jan-p51-s1\n# text = poka sina o loje\n1\tpoka\tpoka\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t1\tnmod\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tloje\tloje\tADJ\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:47:14.358Z"
+}

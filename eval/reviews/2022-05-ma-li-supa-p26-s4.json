@@ -1,0 +1,12 @@
+{
+	"sent_id": "2022-05-ma-li-supa-p26-s4",
+	"tokens": {
+		"1": {
+			"upos": "CCONJ"
+		}
+	},
+	"note": "sole \"but!\". maybe it could turn back into ADV if we say it's like 'however' but i think cconj is more \"correct\". i suppose in reality this should be attached to the following sentence so i think cconj is right?",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-05-ma-li-supa-p26-s4\n# text = taso!\n1\ttaso\ttaso\tCCONJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n2\t!\t!\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:49:50.141Z"
+}

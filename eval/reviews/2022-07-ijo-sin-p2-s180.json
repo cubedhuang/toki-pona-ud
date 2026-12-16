@@ -1,0 +1,18 @@
+{
+	"sent_id": "2022-07-ijo-sin-p2-s180",
+	"tokens": {
+		"10": {
+			"head": 11,
+			"deprel": "case",
+			"upos": "ADP"
+		},
+		"11": {
+			"deprel": "obl",
+			"upos": "NOUN"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-07-ijo-sin-p2-s180\n# text = ken suli la mi tu li ken kama toki tawa sama.\n1\tken\tken\tADV\t_\t_\t7\tobl\t_\t_\n2\tsuli\tsuli\tADV\t_\t_\t1\tadvmod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tnsubj\t_\t_\n5\ttu\ttu\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n8\tkama\tkama\tVERB\t_\t_\t7\txcomp\t_\t_\n9\ttoki\ttoki\tVERB\t_\t_\t8\txcomp\t_\t_\n10\ttawa\ttawa\tADP\t_\t_\t11\tcase\t_\t_\n11\tsama\tsama\tNOUN\t_\t_\t9\tobl\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:39:00.767Z"
+}

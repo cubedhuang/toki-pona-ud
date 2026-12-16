@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p134-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p134-s1\n# text = 55 tenpo sewi suli pi kulupu Juta li lon.\n1\t55\t55\tNUM\t_\tNumType=Card\t9\tdiscourse\t_\t_\n2\ttenpo\ttenpo\tNOUN\t_\t_\t9\tnsubj\t_\t_\n3\tsewi\tsewi\tADJ\t_\t_\t2\tamod\t_\t_\n4\tsuli\tsuli\tADJ\t_\t_\t2\tamod\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tkulupu\tkulupu\tNOUN\t_\t_\t2\tnmod\t_\t_\n7\tJuta\tJuta\tPROPN\t_\t_\t6\tcompound\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T01:25:34.706Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-ilo-sitelen-p3-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-ilo-sitelen-p3-s3\n# text = tenpo ala la sina pana e ni tawa jaki.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t5\tobl\t_\t_\n2\tala\tala\tDET\t_\tPronType=Neg\t1\tdet\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tnsubj\t_\t_\n5\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tni\tni\tPRON\t_\tPronType=Dem\t5\tobj\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tjaki\tjaki\tNOUN\t_\t_\t5\tobl\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-03T00:02:04.599Z"
+}

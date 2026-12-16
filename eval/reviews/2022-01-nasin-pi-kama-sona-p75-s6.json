@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-01-nasin-pi-kama-sona-p75-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-01-nasin-pi-kama-sona-p75-s6\n# text = mi wile anpa e jan Antoni Mikasi.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n3\tanpa\tanpa\tVERB\t_\t_\t2\txcomp\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tAntoni\tAntoni\tPROPN\t_\t_\t5\tcompound\t_\t_\n7\tMikasi\tMikasi\tPROPN\t_\t_\t6\tflat\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:03:19.336Z"
+}

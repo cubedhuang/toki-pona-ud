@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-02-toki-poki-pi-lon-ante-p15-s2",
+	"tokens": {},
+	"note": "should 'mute' be ADJ like 'many will come'? or i guess the nominal derivation of mute would be \"many (ones)\" so it's probably fine",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-02-toki-poki-pi-lon-ante-p15-s2\n# text = mute li kama\n1\tmute\tmute\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-11-30T08:19:23.551Z"
+}

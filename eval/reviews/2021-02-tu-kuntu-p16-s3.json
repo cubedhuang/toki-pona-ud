@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-tu-kuntu-p16-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-tu-kuntu-p16-s3\n# text = o weka!\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tweka\tweka\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n3\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-30T08:18:46.964Z"
+}

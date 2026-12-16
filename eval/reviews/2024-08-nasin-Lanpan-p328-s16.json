@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p328-s16",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p328-s16\n# text = mi olin e weka.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tolin\tolin\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tweka\tweka\tNOUN\t_\t_\t2\tobj\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T01:15:00.548Z"
+}

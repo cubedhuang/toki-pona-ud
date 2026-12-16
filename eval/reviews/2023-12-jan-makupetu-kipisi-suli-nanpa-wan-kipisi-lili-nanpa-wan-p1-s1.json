@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-12-jan-makupetu-kipisi-suli-nanpa-wan-kipisi-lili-nanpa-wan-p1-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-12-jan-makupetu-kipisi-suli-nanpa-wan-kipisi-lili-nanpa-wan-p1-s1\n# text = (ma pi jan ala)\n1\t(\t(\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n2\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t2\tnmod\t_\t_\n5\tala\tala\tDET\t_\tPronType=Neg\t4\tdet\t_\tSpaceAfter=No\n6\t)\t)\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:47:17.875Z"
+}

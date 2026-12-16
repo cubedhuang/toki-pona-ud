@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p218-s44",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p218-s44\n# text = jan Pata o mama e pona wawa mi!\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tPata\tPata\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tmama\tmama\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tpona\tpona\tNOUN\t_\t_\t4\tobj\t_\t_\n7\twawa\twawa\tADJ\t_\t_\t6\tamod\t_\t_\n8\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnmod\t_\tSpaceAfter=No\n9\t!\t!\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:43:24.289Z"
+}

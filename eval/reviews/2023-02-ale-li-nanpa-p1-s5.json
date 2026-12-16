@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-02-ale-li-nanpa-p1-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-02-ale-li-nanpa-p1-s5\n# text = mi pana e sona ni tawa sina.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tsona\tsona\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n6\ttawa\ttawa\tADP\t_\t_\t7\tcase\t_\t_\n7\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tobl\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:36:44.165Z"
+}

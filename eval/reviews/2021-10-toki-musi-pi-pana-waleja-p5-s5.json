@@ -1,0 +1,20 @@
+{
+	"sent_id": "2021-10-toki-musi-pi-pana-waleja-p5-s5",
+	"tokens": {
+		"1": {
+			"upos": "NOUN"
+		},
+		"3": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		},
+		"4": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "on 'pilin'. i think you could analyze the phrase following it as an adjective complement which is why \"mi pilin pona mute\" isn't often grouped as \"mi pilin pi pona mute\". maybe should update annotation scheme, or maybe leave as-is",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-10-toki-musi-pi-pana-waleja-p5-s5\n# text = kama pi kala suli la kala lili li pilin monsuta.\n1\tkama\tkama\tNOUN\t_\t_\t9\tobl\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tkala\tkala\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tsuli\tsuli\tADJ\t_\t_\t3\tamod\t_\t_\n5\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n6\tkala\tkala\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tlili\tlili\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n10\tmonsuta\tmonsuta\tADV\t_\t_\t9\tadvmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:53:18.021Z"
+}

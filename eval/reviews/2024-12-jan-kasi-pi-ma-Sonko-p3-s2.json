@@ -1,0 +1,18 @@
+{
+	"sent_id": "2024-12-jan-kasi-pi-ma-Sonko-p3-s2",
+	"tokens": {
+		"1": {
+			"upos": "NOUN",
+			"head": 4,
+			"deprel": "nsubj"
+		},
+		"2": {
+			"head": 1,
+			"deprel": "nmod"
+		}
+	},
+	"note": "soweli should just be NOUN. maybe should ignore footnotes attached to words",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-12-jan-kasi-pi-ma-Sonko-p3-s2\n# text = soweli¹ ona li weka tan tomo lon tenpo wan la jan mute pi tomo poka li kama li toki :\n1\tsoweli¹\tsoweli¹\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tweka\tweka\tADJ\t_\t_\t17\tadvcl\t_\t_\n5\ttan\ttan\tADP\t_\t_\t6\tcase\t_\t_\n6\ttomo\ttomo\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\ttenpo\ttenpo\tNOUN\t_\t_\t4\tobl\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Card\t8\tnummod\t_\t_\n10\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t17\tnsubj\t_\t_\n12\tmute\tmute\tADJ\t_\t_\t11\tamod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\ttomo\ttomo\tNOUN\t_\t_\t11\tnmod\t_\t_\n15\tpoka\tpoka\tADJ\t_\t_\t14\tamod\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n18\tli\tli\tAUX\t_\tMood=Ind\t19\taux\t_\t_\n19\ttoki\ttoki\tVERB\t_\t_\t17\tconj\t_\t_\n20\t:\t:\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:43:09.384Z"
+}

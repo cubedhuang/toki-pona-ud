@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-09-o-jalan-p1-s19",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-09-o-jalan-p1-s19\n# text = o jalan.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tjalan\tjalan\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n3\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:36:12.879Z"
+}

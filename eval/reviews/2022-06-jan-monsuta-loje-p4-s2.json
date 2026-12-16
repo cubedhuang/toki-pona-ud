@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-monsuta-loje-p4-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-monsuta-loje-p4-s2\n# text = tenpo wan la jan monsuta loje li lon.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t8\tobl\t_\t_\n2\twan\twan\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t8\tnsubj\t_\t_\n5\tmonsuta\tmonsuta\tADJ\t_\t_\t4\tamod\t_\t_\n6\tloje\tloje\tADJ\t_\t_\t4\tamod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:05:43.925Z"
+}

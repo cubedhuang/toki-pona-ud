@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-08-ale-o-pali-p1-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-08-ale-o-pali-p1-s2\n# text = o pali, o pali, jan o pali\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tpali\tpali\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n4\to\to\tAUX\t_\tMood=Imp\t5\taux\t_\t_\n5\tpali\tpali\tVERB\t_\t_\t2\tconj\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n8\to\to\tAUX\t_\tMood=Opt\t9\taux\t_\t_\n9\tpali\tpali\tVERB\t_\t_\t2\tparataxis\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:04:42.465Z"
+}

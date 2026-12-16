@@ -1,0 +1,24 @@
+{
+	"sent_id": "2021-06-wile-pi-sike-pan-li-kama-lon-p7-s49",
+	"tokens": {
+		"1": {
+			"head": 4
+		},
+		"3": {
+			"head": 4
+		},
+		"4": {
+			"upos": "NOUN",
+			"head": 0,
+			"deprel": "root"
+		},
+		"5": {
+			"head": 4,
+			"deprel": "nmod"
+		}
+	},
+	"note": "i think it's supposed to be parallel like this",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-06-wile-pi-sike-pan-li-kama-lon-p7-s49\n# text = lon sina li lon sina.\n1\tlon\tlon\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tlon\tlon\tNOUN\t_\t_\t0\troot\t_\t_\n5\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:38:00.090Z"
+}

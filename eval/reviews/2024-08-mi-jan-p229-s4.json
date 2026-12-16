@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-jan-p229-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-jan-p229-s4\n# text = mi wile jan.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n3\tjan\tjan\tNOUN\t_\t_\t2\txcomp\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-30T08:19:28.106Z"
+}

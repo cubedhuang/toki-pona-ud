@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p3-s13",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-sona-nasa-pi-kulupu-lili-kulupu-pali-pi-jan-insa-sin-tupa-p3-s13\n# text = pali pi jan insa sin Tupa li jo e ante mute e sama lili kin.\n1\tpali\tpali\tNOUN\t_\t_\t8\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tjan\tjan\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tinsa\tinsa\tADJ\t_\t_\t3\tamod\t_\t_\n5\tsin\tsin\tADJ\t_\t_\t3\tamod\t_\t_\n6\tTupa\tTupa\tPROPN\t_\t_\t3\tcompound\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tante\tante\tNOUN\t_\t_\t8\tobj\t_\t_\n11\tmute\tmute\tADJ\t_\t_\t10\tamod\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tsama\tsama\tNOUN\t_\t_\t10\tconj\t_\t_\n14\tlili\tlili\tADJ\t_\t_\t13\tamod\t_\t_\n15\tkin\tkin\tADV\t_\t_\t13\tadvmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:46:06.501Z"
+}

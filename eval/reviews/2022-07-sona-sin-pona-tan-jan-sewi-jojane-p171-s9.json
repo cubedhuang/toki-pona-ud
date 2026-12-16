@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p171-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p171-s9\n# text = 23 mi ike tawa jan la, mama mije mi li ike tawa jan ni.\n1\t23\t23\tNUM\t_\tNumType=Card\t12\tdiscourse\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n3\tike\tike\tADJ\t_\t_\t12\tadvcl\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n8\tmama\tmama\tNOUN\t_\t_\t12\tnsubj\t_\t_\n9\tmije\tmije\tADJ\t_\t_\t8\tamod\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t8\tnmod\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n13\ttawa\ttawa\tADP\t_\t_\t14\tcase\t_\t_\n14\tjan\tjan\tNOUN\t_\t_\t12\tobl\t_\t_\n15\tni\tni\tDET\t_\tPronType=Dem\t14\tdet\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:03:11.233Z"
+}

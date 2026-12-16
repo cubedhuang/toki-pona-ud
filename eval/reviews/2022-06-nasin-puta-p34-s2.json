@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-nasin-puta-p34-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-nasin-puta-p34-s2\n# text = sina kama sona e nasin sina lon tenpo mute.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\tsona\tsona\tVERB\t_\t_\t2\txcomp\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tnasin\tnasin\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tnmod\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\ttenpo\ttenpo\tNOUN\t_\t_\t3\tobl\t_\t_\n9\tmute\tmute\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:04:27.579Z"
+}

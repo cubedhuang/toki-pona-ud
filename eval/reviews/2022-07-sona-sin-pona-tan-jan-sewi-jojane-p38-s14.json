@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p38-s14",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p38-s14\n# text = jan ni li kama jo e kili tawa kon pi tenpo ale.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n5\tjo\tjo\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tkili\tkili\tNOUN\t_\t_\t5\tobj\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tkon\tkon\tNOUN\t_\t_\t5\tobl\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\ttenpo\ttenpo\tNOUN\t_\t_\t9\tnmod\t_\t_\n12\tale\tale\tDET\t_\tPronType=Tot\t11\tdet\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:04:16.052Z"
+}

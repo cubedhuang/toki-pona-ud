@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-telo-nimi-p1-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-telo-nimi-p1-s1\n# text = tomo li tawa lon nasin telo.\n1\ttomo\ttomo\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tnasin\tnasin\tNOUN\t_\t_\t3\tobl\t_\t_\n6\ttelo\ttelo\tNOUN\t_\t_\t5\tnmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:01:24.169Z"
+}

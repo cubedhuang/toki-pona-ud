@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p307-s28",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p307-s28\n# text = tawa jan Apeja la, weka ante li ike awen.\n1\ttawa\ttawa\tADP\t_\t_\t2\tcase\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t9\tobl\t_\t_\n3\tApeja\tApeja\tPROPN\t_\t_\t2\tcompound\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n6\tweka\tweka\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tante\tante\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n10\tawen\tawen\tADV\t_\t_\t9\tadvmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T20:47:29.360Z"
+}

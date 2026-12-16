@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p202-s29",
+	"tokens": {},
+	"note": "marking this as errors for comment: i don't know the context but it seems likely to be \"ike li ken, for all things\"",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p202-s29\n# text = taso, ike li ken tawa ijo ale la, ijo ala li ike.\n1\ttaso\ttaso\tCCONJ\t_\t_\t14\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tike\tike\tNOUN\t_\t_\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tken\tken\tVERB\t_\t_\t14\tadvcl\t_\t_\n6\ttawa\ttawa\tADP\t_\t_\t7\tcase\t_\t_\n7\tijo\tijo\tNOUN\t_\t_\t5\txcomp\t_\t_\n8\tale\tale\tDET\t_\tPronType=Tot\t7\tdet\t_\t_\n9\tla\tla\tSCONJ\t_\t_\t5\tmark\t_\tSpaceAfter=No\n10\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n11\tijo\tijo\tNOUN\t_\t_\t14\tnsubj\t_\t_\n12\tala\tala\tDET\t_\tPronType=Neg\t11\tdet\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t14\taux\t_\t_\n14\tike\tike\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t14\tpunct\t_\t_\n\n",
+	"reviewed": "2026-11-30T16:06:03.886Z"
+}

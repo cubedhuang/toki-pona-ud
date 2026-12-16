@@ -1,0 +1,12 @@
+{
+	"sent_id": "2022-07-ijo-sin-p1-s9",
+	"tokens": {
+		"1": {
+			"upos": "ADP"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-07-ijo-sin-p1-s9\n# text = wile la ni li ike ala, a a a.\n1\twile\twile\tADP\t_\t_\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tni\tni\tPRON\t_\tPronType=Dem\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tike\tike\tADJ\t_\t_\t0\troot\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t6\tpunct\t_\t_\n8\ta\ta\tINTJ\t_\t_\t5\tdiscourse\t_\t_\n9\ta\ta\tINTJ\t_\t_\t8\tcompound:redup\t_\t_\n10\ta\ta\tINTJ\t_\t_\t8\tcompound:redup\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:05:05.022Z"
+}

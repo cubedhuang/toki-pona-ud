@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-musi-pi-pipi-linja-p6-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-musi-pi-pipi-linja-p6-s6\n# text = pipi li tawa lon sijelo pipi mute la ona li pana e moku mute tan monsi ·\n1\tpipi\tpipi\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\ttawa\ttawa\tVERB\t_\t_\t11\tadvcl\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tsijelo\tsijelo\tNOUN\t_\t_\t3\tobl\t_\t_\n6\tpipi\tpipi\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tmute\tmute\tADJ\t_\t_\t5\tamod\t_\t_\n8\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t11\tnsubj\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tmoku\tmoku\tNOUN\t_\t_\t11\tobj\t_\t_\n14\tmute\tmute\tADJ\t_\t_\t13\tamod\t_\t_\n15\ttan\ttan\tADP\t_\t_\t16\tcase\t_\t_\n16\tmonsi\tmonsi\tNOUN\t_\t_\t11\tobl\t_\t_\n17\t·\t·\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:36:36.831Z"
+}

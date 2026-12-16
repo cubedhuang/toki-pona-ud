@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-03-jan-esun-li-kama-p6-s3",
+	"tokens": {},
+	"note": "this is like fine for the given tokenization, but maybe the tokenizer should have split this.",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-03-jan-esun-li-kama-p6-s3\n# text = kala-suli li awen tawa\n1\tkala-suli\tkala-suli\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n4\ttawa\ttawa\tVERB\t_\t_\t3\txcomp\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:05:40.103Z"
+}

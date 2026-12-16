@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p117-s19",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p117-s19\n# text = 18 jan ala li kama jo e ona tan mi.\n1\t18\t18\tNUM\t_\tNumType=Card\t5\tdiscourse\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tala\tala\tDET\t_\tPronType=Neg\t2\tdet\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\tjo\tjo\tVERB\t_\t_\t5\txcomp\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t6\tobj\t_\t_\n9\ttan\ttan\tADP\t_\t_\t10\tcase\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tobl\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:43:41.377Z"
+}

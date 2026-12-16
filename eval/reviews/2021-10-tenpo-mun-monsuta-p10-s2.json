@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-tenpo-mun-monsuta-p10-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-tenpo-mun-monsuta-p10-s2\n# text = lipu pi kasi suli li kama kule ante, li tawa ma tan luka kasi.\n1\tlipu\tlipu\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tkasi\tkasi\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tsuli\tsuli\tADJ\t_\t_\t3\tamod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n7\tkule\tkule\tADJ\t_\t_\t6\txcomp\t_\t_\n8\tante\tante\tADV\t_\t_\t7\tadvmod\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t12\tpunct\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n11\ttawa\ttawa\tADP\t_\t_\t12\tcase\t_\t_\n12\tma\tma\tNOUN\t_\t_\t6\tconj\t_\t_\n13\ttan\ttan\tADP\t_\t_\t14\tcase\t_\t_\n14\tluka\tluka\tNOUN\t_\t_\t12\tobl\t_\t_\n15\tkasi\tkasi\tNOUN\t_\t_\t14\tnmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:36:10.283Z"
+}

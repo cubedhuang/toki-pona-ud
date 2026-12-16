@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-08-mije-pi-utala-toki-p25-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-08-mije-pi-utala-toki-p25-s6\n# text = - 「pilin sina la, sina suli.\n1\t-\t-\tPUNCT\t_\t_\t8\tpunct\t_\t_\n2\t「\t「\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n3\tpilin\tpilin\tNOUN\t_\t_\t8\tobl\t_\t_\n4\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnmod\t_\t_\n5\tla\tla\tADP\t_\t_\t3\tcase\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n7\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t8\tnsubj\t_\t_\n8\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-15T21:01:30.069Z"
+}

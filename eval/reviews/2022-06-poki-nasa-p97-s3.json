@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-poki-nasa-p97-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-poki-nasa-p97-s3\n# text = sina ale li kute e toki pi jan Tepo la sina sona ala sona?\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n2\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkute\tkute\tVERB\t_\t_\t12\tadvcl\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\ttoki\ttoki\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tTepo\tTepo\tPROPN\t_\t_\t8\tcompound\t_\t_\n10\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n11\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t12\tnsubj\t_\t_\n12\tsona\tsona\tVERB\t_\t_\t0\troot\t_\t_\n13\tala\tala\tADV\t_\tPolarity=Neg\t14\tadvmod\t_\t_\n14\tsona\tsona\tVERB\t_\t_\t12\tconj\t_\tSpaceAfter=No\n15\t?\t?\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:41:32.660Z"
+}

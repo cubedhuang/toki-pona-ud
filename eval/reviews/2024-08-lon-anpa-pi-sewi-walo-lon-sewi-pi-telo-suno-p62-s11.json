@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p62-s11",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p62-s11\n# text = mi lukin e poka la, ijo wan li lon.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tlukin\tlukin\tVERB\t_\t_\t10\tadvcl\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tpoka\tpoka\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n7\tijo\tijo\tNOUN\t_\t_\t10\tnsubj\t_\t_\n8\twan\twan\tNUM\t_\tNumType=Card\t7\tnummod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-16T07:38:22.591Z"
+}
