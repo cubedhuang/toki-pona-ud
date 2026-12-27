@@ -1,12 +1,8 @@
 {
 	"sent_id": "2024-08-nasin-Lanpan-p16-s158",
-	"tokens": {
-		"3": {
-			"upos": "NOUN"
-		}
-	},
+	"tokens": {},
 	"note": "i'd go NOUN for consistency",
-	"verdict": "errors",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p16-s158\n# text = jan li mije tawa meli.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tmije\tmije\tNOUN\t_\t_\t0\troot\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tmeli\tmeli\tNOUN\t_\t_\t3\tobl\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p16-s158\n# text = jan li mije tawa meli.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tmije\tmije\tADJ\t_\t_\t0\troot\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tmeli\tmeli\tNOUN\t_\t_\t3\tobl\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
 	"reviewed": "2026-12-27T05:11:40.136Z"
 }

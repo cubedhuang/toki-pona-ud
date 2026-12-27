@@ -1,8 +1,20 @@
 {
 	"sent_id": "2024-08-nasin-Lanpan-p227-s11",
-	"tokens": {},
+	"tokens": {
+		"15": {
+			"upos": "NOUN"
+		},
+		"16": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"17": {
+			"head": 15,
+			"deprel": "nmod"
+		}
+	},
 	"note": "",
-	"verdict": "correct",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p227-s11\n# text = (sona pi nimi ni la, o tawa sona pini nanpa wan anu sona pini nanpa luka luka tu wan.)\n1\t(\t(\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n2\tsona\tsona\tNOUN\t_\t_\t10\tobl\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tnimi\tnimi\tNOUN\t_\t_\t2\tnmod\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n6\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n8\to\to\tAUX\t_\tMood=Imp\t10\taux\t_\t_\n9\ttawa\ttawa\tADP\t_\t_\t10\tcase\t_\t_\n10\tsona\tsona\tNOUN\t_\t_\t0\troot\t_\t_\n11\tpini\tpini\tADJ\t_\t_\t10\tamod\t_\t_\n12\tnanpa\tnanpa\tNOUN\t_\t_\t10\tnmod\t_\t_\n13\twan\twan\tNUM\t_\tNumType=Ord\t12\tnummod\t_\t_\n14\tanu\tanu\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tsona\tsona\tVERB\t_\t_\t10\tconj\t_\t_\n16\tpini\tpini\tVERB\t_\t_\t15\txcomp\t_\t_\n17\tnanpa\tnanpa\tNOUN\t_\t_\t16\txcomp\t_\t_\n18\tluka\tluka\tNUM\t_\tNumType=Ord\t17\tnummod\t_\t_\n19\tluka\tluka\tNUM\t_\tNumType=Ord\t18\tcompound\t_\t_\n20\ttu\ttu\tNUM\t_\tNumType=Ord\t18\tcompound\t_\t_\n21\twan\twan\tNUM\t_\tNumType=Ord\t18\tcompound\t_\tSpaceAfter=No\n22\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n23\t)\t)\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p227-s11\n# text = (sona pi nimi ni la, o tawa sona pini nanpa wan anu sona pini nanpa luka luka tu wan.)\n1\t(\t(\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n2\tsona\tsona\tNOUN\t_\t_\t10\tobl\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tnimi\tnimi\tNOUN\t_\t_\t2\tnmod\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n6\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n8\to\to\tAUX\t_\tMood=Imp\t10\taux\t_\t_\n9\ttawa\ttawa\tADP\t_\t_\t10\tcase\t_\t_\n10\tsona\tsona\tNOUN\t_\t_\t0\troot\t_\t_\n11\tpini\tpini\tADJ\t_\t_\t10\tamod\t_\t_\n12\tnanpa\tnanpa\tNOUN\t_\t_\t10\tnmod\t_\t_\n13\twan\twan\tNUM\t_\tNumType=Ord\t12\tnummod\t_\t_\n14\tanu\tanu\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tsona\tsona\tNOUN\t_\t_\t10\tconj\t_\t_\n16\tpini\tpini\tADJ\t_\t_\t15\tamod\t_\t_\n17\tnanpa\tnanpa\tNOUN\t_\t_\t15\tnmod\t_\t_\n18\tluka\tluka\tNUM\t_\tNumType=Ord\t17\tnummod\t_\t_\n19\tluka\tluka\tNUM\t_\tNumType=Ord\t18\tcompound\t_\t_\n20\ttu\ttu\tNUM\t_\tNumType=Ord\t18\tcompound\t_\t_\n21\twan\twan\tNUM\t_\tNumType=Ord\t18\tcompound\t_\tSpaceAfter=No\n22\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n23\t)\t)\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
 	"reviewed": "2026-12-27T03:05:26.980Z"
 }

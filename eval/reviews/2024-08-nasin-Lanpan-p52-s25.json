@@ -1,39 +1,8 @@
 {
 	"sent_id": "2024-08-nasin-Lanpan-p52-s25",
-	"tokens": {
-		"4": {
-			"head": 21
-		},
-		"7": {
-			"head": 21
-		},
-		"19": {
-			"head": 21
-		},
-		"20": {
-			"head": 21,
-			"deprel": "case",
-			"upos": "ADP"
-		},
-		"21": {
-			"head": 0,
-			"deprel": "root",
-			"upos": "NOUN"
-		},
-		"22": {
-			"head": 21,
-			"deprel": "amod",
-			"upos": "ADJ"
-		},
-		"23": {
-			"head": 21
-		},
-		"24": {
-			"head": 21
-		}
-	},
+	"tokens": {},
 	"note": "not super sure but this seems more likely",
-	"verdict": "errors",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p52-s25\n# text = ike li tawa lawa la, tenpo en pali en sona en pilin en olin en kon insa o lon tawa weka ona.\n1\tike\tike\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tlawa\tlawa\tNOUN\t_\t_\t21\tadvcl\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n7\ttenpo\ttenpo\tNOUN\t_\t_\t21\tnsubj\t_\t_\n8\ten\ten\tCCONJ\t_\t_\t9\tcc\t_\t_\n9\tpali\tpali\tNOUN\t_\t_\t7\tconj\t_\t_\n10\ten\ten\tCCONJ\t_\t_\t11\tcc\t_\t_\n11\tsona\tsona\tNOUN\t_\t_\t7\tconj\t_\t_\n12\ten\ten\tCCONJ\t_\t_\t13\tcc\t_\t_\n13\tpilin\tpilin\tNOUN\t_\t_\t7\tconj\t_\t_\n14\ten\ten\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tolin\tolin\tNOUN\t_\t_\t7\tconj\t_\t_\n16\ten\ten\tCCONJ\t_\t_\t17\tcc\t_\t_\n17\tkon\tkon\tNOUN\t_\t_\t7\tconj\t_\t_\n18\tinsa\tinsa\tADJ\t_\t_\t17\tamod\t_\t_\n19\to\to\tAUX\t_\tMood=Opt\t21\taux\t_\t_\n20\tlon\tlon\tADP\t_\t_\t21\tcase\t_\t_\n21\ttawa\ttawa\tNOUN\t_\t_\t0\troot\t_\t_\n22\tweka\tweka\tADJ\t_\t_\t21\tamod\t_\t_\n23\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t21\tnmod\t_\tSpaceAfter=No\n24\t.\t.\tPUNCT\t_\t_\t21\tpunct\t_\t_\n\n",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p52-s25\n# text = ike li tawa lawa la, tenpo en pali en sona en pilin en olin en kon insa o lon tawa weka ona.\n1\tike\tike\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tlawa\tlawa\tNOUN\t_\t_\t20\tadvcl\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n7\ttenpo\ttenpo\tNOUN\t_\t_\t20\tnsubj\t_\t_\n8\ten\ten\tCCONJ\t_\t_\t9\tcc\t_\t_\n9\tpali\tpali\tNOUN\t_\t_\t7\tconj\t_\t_\n10\ten\ten\tCCONJ\t_\t_\t11\tcc\t_\t_\n11\tsona\tsona\tNOUN\t_\t_\t7\tconj\t_\t_\n12\ten\ten\tCCONJ\t_\t_\t13\tcc\t_\t_\n13\tpilin\tpilin\tNOUN\t_\t_\t7\tconj\t_\t_\n14\ten\ten\tCCONJ\t_\t_\t15\tcc\t_\t_\n15\tolin\tolin\tNOUN\t_\t_\t7\tconj\t_\t_\n16\ten\ten\tCCONJ\t_\t_\t17\tcc\t_\t_\n17\tkon\tkon\tNOUN\t_\t_\t7\tconj\t_\t_\n18\tinsa\tinsa\tADJ\t_\t_\t17\tamod\t_\t_\n19\to\to\tAUX\t_\tMood=Opt\t20\taux\t_\t_\n20\tlon\tlon\tADJ\t_\t_\t0\troot\t_\t_\n21\ttawa\ttawa\tADP\t_\t_\t22\tcase\t_\t_\n22\tweka\tweka\tNOUN\t_\t_\t20\tobl\t_\t_\n23\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t22\tnmod\t_\tSpaceAfter=No\n24\t.\t.\tPUNCT\t_\t_\t20\tpunct\t_\t_\n\n",
 	"reviewed": "2026-12-27T05:07:30.786Z"
 }

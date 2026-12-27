@@ -1,15 +1,8 @@
 {
 	"sent_id": "2024-08-nasin-Lanpan-p254-s44",
-	"tokens": {
-		"15": {
-			"deprel": "xcomp"
-		},
-		"17": {
-			"head": 15
-		}
-	},
+	"tokens": {},
 	"note": "this seems more like a preverb",
-	"verdict": "errors",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p254-s44\n# text = jan lawa li olin e mani taso la, mi tu li awen lon ona tan seme?\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tolin\tolin\tVERB\t_\t_\t13\tadvcl\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tmani\tmani\tNOUN\t_\t_\t4\tobj\t_\t_\n7\ttaso\ttaso\tADV\t_\t_\t6\tadvmod\t_\t_\n8\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tnsubj\t_\t_\n11\ttu\ttu\tNUM\t_\tNumType=Card\t10\tnummod\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n14\tlon\tlon\tADP\t_\t_\t15\tcase\t_\t_\n15\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t13\txcomp\t_\t_\n16\ttan\ttan\tADP\t_\t_\t17\tcase\t_\t_\n17\tseme\tseme\tPRON\t_\tPronType=Int\t15\tobl\t_\tSpaceAfter=No\n18\t?\t?\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p254-s44\n# text = jan lawa li olin e mani taso la, mi tu li awen lon ona tan seme?\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tlawa\tlawa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tolin\tolin\tVERB\t_\t_\t13\tadvcl\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tmani\tmani\tNOUN\t_\t_\t4\tobj\t_\t_\n7\ttaso\ttaso\tADV\t_\t_\t6\tadvmod\t_\t_\n8\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tnsubj\t_\t_\n11\ttu\ttu\tNUM\t_\tNumType=Card\t10\tnummod\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n14\tlon\tlon\tADP\t_\t_\t15\tcase\t_\t_\n15\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t13\tobl\t_\t_\n16\ttan\ttan\tADP\t_\t_\t17\tcase\t_\t_\n17\tseme\tseme\tPRON\t_\tPronType=Int\t13\tobl\t_\tSpaceAfter=No\n18\t?\t?\tPUNCT\t_\t_\t13\tpunct\t_\t_\n\n",
 	"reviewed": "2026-12-27T05:14:32.319Z"
 }

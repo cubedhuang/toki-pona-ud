@@ -778,9 +778,17 @@ function attachParenthetical(
 		attachment = { head: root + 1, deprel: "vocative" };
 	} else if (marker !== undefined && prepositions.has(marker)) {
 		// (lon tenpo pini) is an adjunct of the predicate, or of a noun that
-		// stands alone.
+		// stands alone. But it is on the noun before it when it would
+		// otherwise cross another arc, as between coordinated nouns: ma
+		// Sakala (tan “Sahara”) anu ma seli suli.
+		const anchor = crossesArc(result, first, root)
+			? nounPhraseBefore(result, open)
+			: undefined;
 		const nominal = NOMINAL.includes(result[root]!.upos);
-		attachment = { head: root + 1, deprel: nominal ? "nmod" : "obl" };
+		attachment =
+			anchor === undefined
+				? { head: root + 1, deprel: nominal ? "nmod" : "obl" }
+				: { head: anchor + 1, deprel: "nmod" };
 	} else {
 		const anchor = nounPhraseBefore(result, open);
 		attachment =
@@ -789,6 +797,21 @@ function attachParenthetical(
 				: { head: anchor + 1, deprel: "appos" };
 	}
 	Object.assign(result[first]!, attachment);
+}
+
+/**
+ * Whether an arc between the words at `a` and `b` would cross one between
+ * other words. Punctuation is left out, as it is attached later.
+ */
+function crossesArc(result: UDToken[], a: number, b: number): boolean {
+	const [start, end] = [Math.min(a, b), Math.max(a, b)];
+	const inside = (i: number) => i > start && i < end;
+	const outside = (i: number) => i < start || i > end;
+	return result.some((t, i) => {
+		if (t.head === 0 || t.upos === "PUNCT") return false;
+		const head = t.head - 1;
+		return (inside(i) && outside(head)) || (outside(i) && inside(head));
+	});
 }
 
 const FUNCTION = new Set(["case", "mark", "aux", "cc"]);
