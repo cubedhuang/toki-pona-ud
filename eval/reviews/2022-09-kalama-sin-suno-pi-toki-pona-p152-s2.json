@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "same 'ala' attachment here",
 	"verdict": "errors",
-	"tree": "# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p152-s2\n# text = ilo li pakala ala pakala?\n1\tilo\tilo\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpakala\tpakala\tADJ\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n5\tpakala\tpakala\tADJ\t_\t_\t3\tconj\t_\tSpaceAfter=No\n6\t?\t?\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p152-s2\n# text = ilo li pakala ala pakala?\n1\tilo\tilo\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpakala\tpakala\tADJ\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\tpakala\tpakala\tADJ\t_\t_\t3\tconj\t_\tSpaceAfter=No\n6\t?\t?\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
 	"reviewed": "2026-12-27T01:40:53.391Z"
 }

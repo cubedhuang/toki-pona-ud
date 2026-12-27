@@ -584,7 +584,7 @@
 # construction = x-ala-x
 1	sina	sina	PRON	_	Person=2|PronType=Prs	2	nsubj	_	_
 2	sona	sona	VERB	_	_	0	root	_	_
-3	ala	ala	ADV	_	Polarity=Neg	4	advmod	_	_
+3	ala	ala	ADV	_	Polarity=Neg	2	advmod	_	_
 4	sona	sona	VERB	_	_	2	conj	_	_
 5	pona	pona	ADV	_	_	2	advmod	_	_
 6	e	e	ADP	_	_	7	case	_	_

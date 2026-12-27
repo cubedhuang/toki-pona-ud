@@ -2,7 +2,8 @@
 	"sent_id": "2022-08-akesi-li-wile-lon-nena-p1-s93",
 	"tokens": {
 		"3": {
-			"deprel": "advmod"
+			"deprel": "advmod",
+			"upos": "ADV"
 		},
 		"5": {
 			"head": 2
@@ -10,6 +11,6 @@
 	},
 	"note": "at first glance it looks like it could be 'come again'. not sure of the context; maybe should be corrected",
 	"verdict": "errors",
-	"tree": "# sent_id = 2022-08-akesi-li-wile-lon-nena-p1-s93\n# text = o kama sin lon ni\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\tsin\tsin\tADJ\t_\t_\t2\tadvmod\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tni\tni\tPRON\t_\tPronType=Dem\t2\tobl\t_\t_\n\n",
+	"tree": "# sent_id = 2022-08-akesi-li-wile-lon-nena-p1-s93\n# text = o kama sin lon ni\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\tsin\tsin\tADV\t_\t_\t2\tadvmod\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tni\tni\tPRON\t_\tPronType=Dem\t2\tobl\t_\t_\n\n",
 	"reviewed": "2026-12-27T01:26:53.568Z"
 }

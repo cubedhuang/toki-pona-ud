@@ -1,8 +1,13 @@
 {
 	"sent_id": "2026-05-sijelo-li-ken-ala-lawa-pona-e-suwi-la-p14-s8",
-	"tokens": {},
+	"tokens": {
+		"27": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		}
+	},
 	"note": "",
-	"verdict": "correct",
-	"tree": "# sent_id = 2026-05-sijelo-li-ken-ala-lawa-pona-e-suwi-la-p14-s8\n# text = suwi sijelo li kama mute ike la, jan li ken sona e ni kin tan ilo li ken lili e suwi kepeken ijo pi lawa suwi.\n1\tsuwi\tsuwi\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsijelo\tsijelo\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t11\tadvcl\t_\t_\n5\tmute\tmute\tADJ\t_\t_\t4\txcomp\t_\t_\n6\tike\tike\tADV\t_\t_\t5\tadvmod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t11\tnsubj\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n12\tsona\tsona\tVERB\t_\t_\t11\txcomp\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\tni\tni\tPRON\t_\tPronType=Dem\t12\tobj\t_\t_\n15\tkin\tkin\tADV\t_\t_\t14\tadvmod\t_\t_\n16\ttan\ttan\tADP\t_\t_\t17\tcase\t_\t_\n17\tilo\tilo\tNOUN\t_\t_\t12\tobl\t_\t_\n18\tli\tli\tAUX\t_\tMood=Ind\t19\taux\t_\t_\n19\tken\tken\tVERB\t_\t_\t11\tconj\t_\t_\n20\tlili\tlili\tVERB\t_\t_\t19\txcomp\t_\t_\n21\te\te\tADP\t_\t_\t22\tcase\t_\t_\n22\tsuwi\tsuwi\tNOUN\t_\t_\t20\tobj\t_\t_\n23\tkepeken\tkepeken\tADP\t_\t_\t24\tcase\t_\t_\n24\tijo\tijo\tNOUN\t_\t_\t20\tobl\t_\t_\n25\tpi\tpi\tPART\t_\t_\t26\tmark\t_\t_\n26\tlawa\tlawa\tNOUN\t_\t_\t24\tnmod\t_\t_\n27\tsuwi\tsuwi\tADJ\t_\t_\t26\tamod\t_\tSpaceAfter=No\n28\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-05-sijelo-li-ken-ala-lawa-pona-e-suwi-la-p14-s8\n# text = suwi sijelo li kama mute ike la, jan li ken sona e ni kin tan ilo li ken lili e suwi kepeken ijo pi lawa suwi.\n1\tsuwi\tsuwi\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsijelo\tsijelo\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t11\tadvcl\t_\t_\n5\tmute\tmute\tADJ\t_\t_\t4\txcomp\t_\t_\n6\tike\tike\tADV\t_\t_\t5\tadvmod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t11\tnsubj\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n12\tsona\tsona\tVERB\t_\t_\t11\txcomp\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\tni\tni\tPRON\t_\tPronType=Dem\t12\tobj\t_\t_\n15\tkin\tkin\tADV\t_\t_\t14\tadvmod\t_\t_\n16\ttan\ttan\tADP\t_\t_\t17\tcase\t_\t_\n17\tilo\tilo\tNOUN\t_\t_\t12\tobl\t_\t_\n18\tli\tli\tAUX\t_\tMood=Ind\t19\taux\t_\t_\n19\tken\tken\tVERB\t_\t_\t11\tconj\t_\t_\n20\tlili\tlili\tVERB\t_\t_\t19\txcomp\t_\t_\n21\te\te\tADP\t_\t_\t22\tcase\t_\t_\n22\tsuwi\tsuwi\tNOUN\t_\t_\t20\tobj\t_\t_\n23\tkepeken\tkepeken\tADP\t_\t_\t24\tcase\t_\t_\n24\tijo\tijo\tNOUN\t_\t_\t20\tobl\t_\t_\n25\tpi\tpi\tPART\t_\t_\t26\tmark\t_\t_\n26\tlawa\tlawa\tNOUN\t_\t_\t24\tnmod\t_\t_\n27\tsuwi\tsuwi\tNOUN\t_\t_\t26\tnmod\t_\tSpaceAfter=No\n28\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
 	"reviewed": "2026-12-27T01:30:50.953Z"
 }

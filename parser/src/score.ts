@@ -43,7 +43,7 @@ const RULES: { [L in PhraseLabel]?: Rule[] } = {
 		sonaAsVerb,
 		lukinAsVerb,
 		preverbBeforePreposition,
-		kamaLonTenpo,
+		kamaLonPlace,
 	],
 	preposition_phrase: [preferred, prepositionInPreposition],
 	verb_phrase_intransitive: [preferred, prepositionWithManner],
@@ -174,15 +174,33 @@ function preverbBeforePreposition(tree: Phrase): number {
 }
 
 /**
- * kama lon tenpo is "come at a time", with lon tenpo the verb's obl, not the
- * preverb "come to be at a time": telo li kama ala lon tenpo suno ni. (kama
- * lon otherwise still reads as a preverb; see decisions.md.) Also when lon is
- * read as a content word (kama lon tenpo suno ni as "come to be with time …").
+ * kama lon with a place or time is "arrive in, come at", with the lon phrase
+ * the verb's obl, not the preverb "come to be in": pimeja li kama lon ma, telo
+ * li kama ala lon tenpo suno ni. Also when lon is read as a content word (kama
+ * lon ma suli as "come to be, largely"). kama lon alone, with only degrees
+ * (kama lon sin), or before another preposition (kama lon tan ni) is still the
+ * preverb, "come to exist", as is kama lon e. A bare name or pi can't start the
+ * object of lon.
  */
-function kamaLonTenpo(tree: Phrase): number {
+function kamaLonPlace(tree: Phrase): number {
 	const { preverb, complement } = preverbOf(tree);
-	const [first, second] = words(complement).map((w) => w.lower);
-	return preverb === "kama" && first === "lon" && second === "tenpo"
+	if (
+		preverb !== "kama" ||
+		complement.type !== "phrase" ||
+		complement.label === "verb_phrase_transitive"
+	) {
+		return 0;
+	}
+	const [first, second] = words(complement).filter(
+		(w) => w.role !== "emphasis",
+	);
+	return first?.lower === "lon" &&
+		second !== undefined &&
+		!second.name &&
+		!first.punctuated &&
+		!prepositions.has(second.lower) &&
+		!PREPOSITION_DEGREES.has(second.lower) &&
+		!["ala", "kin", "pi"].includes(second.lower)
 		? -1.5
 		: 0;
 }

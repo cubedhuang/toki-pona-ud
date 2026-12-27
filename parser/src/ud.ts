@@ -651,7 +651,8 @@ function emit(
 		const first = foldOf.get(position);
 		if (!first) return skipped(form, position, byPosition, id(root));
 		const { kind } = first.fold!;
-		// "X ala X": ala negates the repeated X, which is coordinated with X.
+		// "X ala X": ala negates the first X, like any ala after a word, and
+		// the repeated X is coordinated with it.
 		if (kind === "question" && position === first.position + 1) {
 			return {
 				id: position + 1,
@@ -660,7 +661,7 @@ function emit(
 				upos: "ADV",
 				xpos: "_",
 				feats: { Polarity: "Neg" },
-				head: position + 2,
+				head: id(first),
 				deprel: "advmod",
 				misc: {},
 			};
