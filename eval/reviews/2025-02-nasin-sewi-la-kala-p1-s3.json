@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-02-nasin-sewi-la-kala-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-02-nasin-sewi-la-kala-p1-s3\n# text = ma mute pi ma Asija la kala li suli tawa jan.\n1\tma\tma\tNOUN\t_\t_\t9\tobl\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tma\tma\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tAsija\tAsija\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n7\tkala\tkala\tNOUN\t_\t_\t9\tnsubj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tsuli\tsuli\tADJ\t_\t_\t0\troot\t_\t_\n10\ttawa\ttawa\tADP\t_\t_\t11\tcase\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t9\tobl\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:26:04.796Z"
+}

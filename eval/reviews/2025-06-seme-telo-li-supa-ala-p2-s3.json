@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-06-seme-telo-li-supa-ala-p2-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-06-seme-telo-li-supa-ala-p2-s3\n# text = ma la mi kute ala e noka sina.\n1\tma\tma\tNOUN\t_\t_\t4\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n4\tkute\tkute\tVERB\t_\t_\t0\troot\t_\t_\n5\tala\tala\tADV\t_\tPolarity=Neg\t4\tadvmod\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tnoka\tnoka\tNOUN\t_\t_\t4\tobj\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t7\tnmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:35:53.142Z"
+}

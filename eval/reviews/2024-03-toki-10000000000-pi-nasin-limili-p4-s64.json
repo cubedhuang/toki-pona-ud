@@ -1,0 +1,31 @@
+{
+	"sent_id": "2024-03-toki-10000000000-pi-nasin-limili-p4-s64",
+	"tokens": {
+		"1": {
+			"head": 5
+		},
+		"2": {
+			"head": 5
+		},
+		"3": {
+			"head": 5
+		},
+		"4": {
+			"deprel": "case",
+			"head": 5,
+			"upos": "ADP"
+		},
+		"5": {
+			"deprel": "root",
+			"head": 0,
+			"upos": "NOUN"
+		},
+		"7": {
+			"head": 5
+		}
+	},
+	"note": "this is a rare \"transitive prep phrase\" where \"mi lon poki e nanpa\" means \"i make the nanpa so that it's lon poki\". if ud allows this it seems like a relatively fine thing to add to the parser as a nonstandard construction",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-03-toki-10000000000-pi-nasin-limili-p4-s64\n# text = 71 ona o lon poki e nanpa\n1\t71\t71\tNUM\t_\tNumType=Card\t5\tdiscourse\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tpoki\tpoki\tNOUN\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tnanpa\tnanpa\tNOUN\t_\t_\t5\tobj\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:17:54.398Z"
+}

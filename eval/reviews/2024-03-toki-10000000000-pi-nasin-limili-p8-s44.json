@@ -1,0 +1,12 @@
+{
+	"sent_id": "2024-03-toki-10000000000-pi-nasin-limili-p8-s44",
+	"tokens": {
+		"4": {
+			"upos": "NOUN"
+		}
+	},
+	"note": "not sure",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-03-toki-10000000000-pi-nasin-limili-p8-s44\n# text = 50 linja li kipisi\n1\t50\t50\tNUM\t_\tNumType=Card\t4\tdiscourse\t_\t_\n2\tlinja\tlinja\tNOUN\t_\t_\t4\tnsubj\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkipisi\tkipisi\tNOUN\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:06:19.735Z"
+}

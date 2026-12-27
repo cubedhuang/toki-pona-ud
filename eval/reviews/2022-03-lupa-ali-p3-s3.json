@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-03-lupa-ali-p3-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-03-lupa-ali-p3-s3\n# text = waso li pana e ijo pan.\n1\twaso\twaso\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tijo\tijo\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tpan\tpan\tNOUN\t_\t_\t5\tnmod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:22:59.398Z"
+}

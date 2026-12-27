@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-04-akesi-poki-pi-noka-jelo-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-akesi-poki-pi-noka-jelo-p1-s3\n# text = selo poki li pimeja jelo anu pimeja loje.\n1\tselo\tselo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tpoki\tpoki\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpimeja\tpimeja\tADJ\t_\t_\t0\troot\t_\t_\n5\tjelo\tjelo\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tanu\tanu\tCCONJ\t_\t_\t7\tcc\t_\t_\n7\tpimeja\tpimeja\tADJ\t_\t_\t4\tconj\t_\t_\n8\tloje\tloje\tADV\t_\t_\t7\tadvmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:41:31.394Z"
+}

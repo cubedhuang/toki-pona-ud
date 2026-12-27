@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-jan-p338-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-jan-p338-s2\n# text = sona li pona.\n1\tsona\tsona\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpona\tpona\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:06:24.019Z"
+}

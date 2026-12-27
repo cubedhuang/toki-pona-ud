@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-tenpo-santa-walo-anu-tenpo-santa-seli-p2-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-tenpo-santa-walo-anu-tenpo-santa-seli-p2-s6\n# text = lon la tawa jan pi nasin sewi Kolisu la tenpo suno Santa li jo e suli pi nasin sewi.\n1\tlon\tlon\tADV\t_\t_\t14\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t14\tobl\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tnasin\tnasin\tNOUN\t_\t_\t4\tnmod\t_\t_\n7\tsewi\tsewi\tADJ\t_\t_\t6\tamod\t_\t_\n8\tKolisu\tKolisu\tPROPN\t_\t_\t6\tcompound\t_\t_\n9\tla\tla\tADP\t_\t_\t4\tcase\t_\t_\n10\ttenpo\ttenpo\tNOUN\t_\t_\t14\tnsubj\t_\t_\n11\tsuno\tsuno\tNOUN\t_\t_\t10\tnmod\t_\t_\n12\tSanta\tSanta\tPROPN\t_\t_\t10\tcompound\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t14\taux\t_\t_\n14\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n15\te\te\tADP\t_\t_\t16\tcase\t_\t_\n16\tsuli\tsuli\tNOUN\t_\t_\t14\tobj\t_\t_\n17\tpi\tpi\tPART\t_\t_\t18\tmark\t_\t_\n18\tnasin\tnasin\tNOUN\t_\t_\t16\tnmod\t_\t_\n19\tsewi\tsewi\tADJ\t_\t_\t18\tamod\t_\tSpaceAfter=No\n20\t.\t.\tPUNCT\t_\t_\t14\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:26:00.162Z"
+}

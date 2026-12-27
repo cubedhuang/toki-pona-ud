@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p16-s412",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p16-s412\n# text = sina wile pona la, o sona ala.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t7\tadvcl\t_\t_\n3\tpona\tpona\tADJ\t_\t_\t2\txcomp\t_\t_\n4\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n6\to\to\tAUX\t_\tMood=Imp\t7\taux\t_\t_\n7\tsona\tsona\tVERB\t_\t_\t0\troot\t_\t_\n8\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:20:11.104Z"
+}

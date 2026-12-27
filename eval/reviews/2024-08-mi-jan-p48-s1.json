@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-jan-p48-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-jan-p48-s1\n# text = mi lukin ala li kute ala e ijo mute.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkute\tkute\tVERB\t_\t_\t2\tconj\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tijo\tijo\tNOUN\t_\t_\t5\tobj\t_\t_\n9\tmute\tmute\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:15:42.912Z"
+}

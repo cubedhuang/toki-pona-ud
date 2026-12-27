@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s106",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s106\n# text = mute seme la uta sina li pakala e len loje ona?\n1\tmute\tmute\tNOUN\t_\t_\t7\tobl\t_\t_\n2\tseme\tseme\tDET\t_\tPronType=Int\t1\tdet\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tuta\tuta\tNOUN\t_\t_\t7\tnsubj\t_\t_\n5\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnmod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tpakala\tpakala\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tlen\tlen\tNOUN\t_\t_\t7\tobj\t_\t_\n10\tloje\tloje\tADJ\t_\t_\t9\tamod\t_\t_\n11\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tnmod\t_\tSpaceAfter=No\n12\t?\t?\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:03:35.333Z"
+}

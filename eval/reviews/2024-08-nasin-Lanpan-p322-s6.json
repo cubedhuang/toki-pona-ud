@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p322-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p322-s6\n# text = “tawa weka pi tenpo mute o pona e ike ale.”\n1\t“\t“\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n2\ttawa\ttawa\tNOUN\t_\t_\t8\tnsubj\t_\t_\n3\tweka\tweka\tADJ\t_\t_\t2\tamod\t_\t_\n4\tpi\tpi\tPART\t_\t_\t5\tmark\t_\t_\n5\ttenpo\ttenpo\tNOUN\t_\t_\t2\tnmod\t_\t_\n6\tmute\tmute\tADJ\t_\t_\t5\tamod\t_\t_\n7\to\to\tAUX\t_\tMood=Opt\t8\taux\t_\t_\n8\tpona\tpona\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tike\tike\tNOUN\t_\t_\t8\tobj\t_\t_\n11\tale\tale\tDET\t_\tPronType=Tot\t10\tdet\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n13\t”\t”\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:24:51.710Z"
+}

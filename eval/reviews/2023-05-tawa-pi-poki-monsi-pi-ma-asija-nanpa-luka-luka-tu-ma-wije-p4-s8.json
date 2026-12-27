@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-05-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-ma-wije-p4-s8",
+	"tokens": {},
+	"note": "could be 'mute' as NUM. depends on context",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-05-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-ma-wije-p4-s8\n# text = mi lukin e ijo mute mute.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tijo\tijo\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tmute\tmute\tADJ\t_\t_\t4\tamod\t_\t_\n6\tmute\tmute\tADJ\t_\t_\t4\tamod\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:26:21.579Z"
+}

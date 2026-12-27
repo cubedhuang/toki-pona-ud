@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-01-nasin-len-tawa-ma-pona-p2-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-01-nasin-len-tawa-ma-pona-p2-s1\n# text = taso jan pi tawa weka li taso ala;\n1\ttaso\ttaso\tCCONJ\t_\t_\t7\tcc\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\ttawa\ttawa\tNOUN\t_\t_\t2\tnmod\t_\t_\n5\tweka\tweka\tADJ\t_\t_\t4\tamod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\ttaso\ttaso\tADJ\t_\t_\t0\troot\t_\t_\n8\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\tSpaceAfter=No\n9\t;\t;\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:03:49.000Z"
+}

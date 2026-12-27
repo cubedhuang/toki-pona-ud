@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-05-ko-suwi-pipi-p7-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-05-ko-suwi-pipi-p7-s6\n# text = pipi poka ona o insa sin e suwi, o pana sama tawa pipi ante.\n1\tpipi\tpipi\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tpoka\tpoka\tADJ\t_\t_\t1\tamod\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n4\to\to\tAUX\t_\tMood=Opt\t5\taux\t_\t_\n5\tinsa\tinsa\tVERB\t_\t_\t0\troot\t_\t_\n6\tsin\tsin\tADV\t_\t_\t5\tadvmod\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tsuwi\tsuwi\tNOUN\t_\t_\t5\tobj\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t11\tpunct\t_\t_\n10\to\to\tAUX\t_\tMood=Opt\t11\taux\t_\t_\n11\tpana\tpana\tVERB\t_\t_\t5\tconj\t_\t_\n12\tsama\tsama\tADV\t_\t_\t11\tadvmod\t_\t_\n13\ttawa\ttawa\tADP\t_\t_\t14\tcase\t_\t_\n14\tpipi\tpipi\tNOUN\t_\t_\t11\tobl\t_\t_\n15\tante\tante\tADJ\t_\t_\t14\tamod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:23:35.965Z"
+}

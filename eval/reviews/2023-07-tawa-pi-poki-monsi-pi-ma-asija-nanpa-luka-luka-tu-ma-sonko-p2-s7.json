@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-ma-sonko-p2-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-ma-sonko-p2-s7\n# text = poka la ona li jo e tomo mute pi musi mani.\n1\tpoka\tpoka\tNOUN\t_\t_\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\ttomo\ttomo\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tmute\tmute\tADJ\t_\t_\t7\tamod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tmusi\tmusi\tNOUN\t_\t_\t7\tnmod\t_\t_\n11\tmani\tmani\tNOUN\t_\t_\t10\tnmod\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:10:55.778Z"
+}

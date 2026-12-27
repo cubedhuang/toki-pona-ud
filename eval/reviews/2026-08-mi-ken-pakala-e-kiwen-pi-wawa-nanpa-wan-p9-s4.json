@@ -1,0 +1,13 @@
+{
+	"sent_id": "2026-08-mi-ken-pakala-e-kiwen-pi-wawa-nanpa-wan-p9-s4",
+	"tokens": {
+		"2": {
+			"head": 12,
+			"deprel": "reparandum"
+		}
+	},
+	"note": "this is non-projective currently. maybe we can change the attachment somehow to fix this, or just remove the reparandum",
+	"verdict": "errors",
+	"tree": "# sent_id = 2026-08-mi-ken-pakala-e-kiwen-pi-wawa-nanpa-wan-p9-s4\n# text = sina wile ala pakala e ona la - a, sina wile ala pakala e ona la, o pana e kiwen wan taso tawa poki sina.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t12\treparandum\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\t_\n4\tpakala\tpakala\tVERB\t_\t_\t2\txcomp\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tobj\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n8\t-\t-\tPUNCT\t_\t_\t2\tpunct\t_\t_\n9\ta\ta\tINTJ\t_\t_\t20\tdiscourse\t_\tSpaceAfter=No\n10\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n11\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t12\tnsubj\t_\t_\n12\twile\twile\tVERB\t_\t_\t20\tadvcl\t_\t_\n13\tala\tala\tADV\t_\tPolarity=Neg\t12\tadvmod\t_\t_\n14\tpakala\tpakala\tVERB\t_\t_\t12\txcomp\t_\t_\n15\te\te\tADP\t_\t_\t16\tcase\t_\t_\n16\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t14\tobj\t_\t_\n17\tla\tla\tSCONJ\t_\t_\t12\tmark\t_\tSpaceAfter=No\n18\t,\t,\tPUNCT\t_\t_\t12\tpunct\t_\t_\n19\to\to\tAUX\t_\tMood=Imp\t20\taux\t_\t_\n20\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n21\te\te\tADP\t_\t_\t22\tcase\t_\t_\n22\tkiwen\tkiwen\tNOUN\t_\t_\t20\tobj\t_\t_\n23\twan\twan\tNUM\t_\tNumType=Card\t22\tnummod\t_\t_\n24\ttaso\ttaso\tADV\t_\t_\t22\tadvmod\t_\t_\n25\ttawa\ttawa\tADP\t_\t_\t26\tcase\t_\t_\n26\tpoki\tpoki\tNOUN\t_\t_\t20\tobl\t_\t_\n27\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t26\tnmod\t_\tSpaceAfter=No\n28\t.\t.\tPUNCT\t_\t_\t20\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:29:10.296Z"
+}

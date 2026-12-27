@@ -1,0 +1,16 @@
+{
+	"sent_id": "2022-02-nasin-iso-p174-s8",
+	"tokens": {
+		"3": {
+			"upos": "NOUN"
+		},
+		"4": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "",
+	"reviewed": "2026-12-27T02:06:20.924Z",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-02-nasin-iso-p174-s8\n# text = ni li sona suli tawa ilo mute.\n1\tni\tni\tPRON\t_\tPronType=Dem\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tsona\tsona\tNOUN\t_\t_\t0\troot\t_\t_\n4\tsuli\tsuli\tADJ\t_\t_\t3\tamod\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tilo\tilo\tNOUN\t_\t_\t3\tobl\t_\t_\n7\tmute\tmute\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n"
+}

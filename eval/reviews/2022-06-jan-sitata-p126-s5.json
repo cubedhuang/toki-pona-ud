@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p126-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p126-s5\n# text = jan Kowinta li kute e sona la ona li kama jan nasin pi sona ni ·\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tKowinta\tKowinta\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkute\tkute\tVERB\t_\t_\t10\tadvcl\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tsona\tsona\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n8\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t10\tnsubj\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t10\txcomp\t_\t_\n12\tnasin\tnasin\tNOUN\t_\t_\t11\tnmod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tsona\tsona\tNOUN\t_\t_\t11\tnmod\t_\t_\n15\tni\tni\tDET\t_\tPronType=Dem\t14\tdet\t_\t_\n16\t·\t·\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:11:22.818Z"
+}

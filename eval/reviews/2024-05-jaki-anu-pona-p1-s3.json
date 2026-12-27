@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-05-jaki-anu-pona-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-05-jaki-anu-pona-p1-s3\n# text = mi tawa esun pi sin ala\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n2\ttawa\ttawa\tADP\t_\t_\t3\tcase\t_\t_\n3\tesun\tesun\tNOUN\t_\t_\t0\troot\t_\t_\n4\tpi\tpi\tPART\t_\t_\t5\tmark\t_\t_\n5\tsin\tsin\tADJ\t_\t_\t3\tamod\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:07:08.244Z"
+}

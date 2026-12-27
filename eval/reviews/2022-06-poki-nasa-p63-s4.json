@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-poki-nasa-p63-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-poki-nasa-p63-s4\n# text = taso mi kute ala tan sina ale...\n1\ttaso\ttaso\tCCONJ\t_\t_\t3\tcc\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n3\tkute\tkute\tVERB\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\ttan\ttan\tADP\t_\t_\t6\tcase\t_\t_\n6\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tobl\t_\t_\n7\tale\tale\tDET\t_\tPronType=Tot\t6\tdet\t_\tSpaceAfter=No\n8\t...\t...\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:24:43.398Z"
+}

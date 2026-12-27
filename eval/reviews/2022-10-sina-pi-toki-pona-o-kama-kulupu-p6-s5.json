@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-10-sina-pi-toki-pona-o-kama-kulupu-p6-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-10-sina-pi-toki-pona-o-kama-kulupu-p6-s5\n# text = o toki e sona ala sina tawa kulupu suli pi toki pona.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tsona\tsona\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tala\tala\tDET\t_\tPronType=Neg\t4\tdet\t_\t_\n6\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnmod\t_\t_\n7\ttawa\ttawa\tADP\t_\t_\t8\tcase\t_\t_\n8\tkulupu\tkulupu\tNOUN\t_\t_\t2\tobl\t_\t_\n9\tsuli\tsuli\tADJ\t_\t_\t8\tamod\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\ttoki\ttoki\tNOUN\t_\t_\t8\tnmod\t_\t_\n12\tpona\tpona\tADJ\t_\t_\t11\tamod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:23:17.877Z"
+}

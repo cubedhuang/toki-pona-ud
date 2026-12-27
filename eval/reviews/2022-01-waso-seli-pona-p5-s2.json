@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-01-waso-seli-pona-p5-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-01-waso-seli-pona-p5-s2\n# text = len li wile weka e telo tan waso, li pona e waso.\n1\tlen\tlen\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n4\tweka\tweka\tVERB\t_\t_\t3\txcomp\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\ttelo\ttelo\tNOUN\t_\t_\t4\tobj\t_\t_\n7\ttan\ttan\tADP\t_\t_\t8\tcase\t_\t_\n8\twaso\twaso\tNOUN\t_\t_\t4\tobl\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t11\tpunct\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tpona\tpona\tVERB\t_\t_\t3\tconj\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\twaso\twaso\tNOUN\t_\t_\t11\tobj\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:36:51.479Z"
+}

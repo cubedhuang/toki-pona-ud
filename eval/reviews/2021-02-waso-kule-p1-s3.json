@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-waso-kule-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-waso-kule-p1-s3\n# text = tawa sina ali la sike kule lon sewi li kama tan luka sina.\n1\ttawa\ttawa\tADP\t_\t_\t2\tcase\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t10\tobl\t_\t_\n3\tali\tali\tDET\t_\tPronType=Tot\t2\tdet\t_\t_\n4\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n5\tsike\tsike\tNOUN\t_\t_\t10\tnsubj\t_\t_\n6\tkule\tkule\tADJ\t_\t_\t5\tamod\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tsewi\tsewi\tNOUN\t_\t_\t5\tnmod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n11\ttan\ttan\tADP\t_\t_\t12\tcase\t_\t_\n12\tluka\tluka\tNOUN\t_\t_\t10\tobl\t_\t_\n13\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t12\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:04:05.494Z"
+}

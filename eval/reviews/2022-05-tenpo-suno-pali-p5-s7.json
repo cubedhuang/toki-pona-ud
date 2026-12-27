@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-tenpo-suno-pali-p5-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-tenpo-suno-pali-p5-s7\n# text = tenpo sike kama la, tenpo suno nanpa wan pi tenpo mun nanpa luka li tenpo suli kulupu pi jan pali.\n1\ttenpo\ttenpo\tNOUN\t_\t_\t16\tobl\t_\t_\n2\tsike\tsike\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tkama\tkama\tADJ\t_\t_\t1\tamod\t_\t_\n4\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n5\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n6\ttenpo\ttenpo\tNOUN\t_\t_\t16\tnsubj\t_\t_\n7\tsuno\tsuno\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tnanpa\tnanpa\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Ord\t8\tnummod\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\ttenpo\ttenpo\tNOUN\t_\t_\t6\tnmod\t_\t_\n12\tmun\tmun\tNOUN\t_\t_\t11\tnmod\t_\t_\n13\tnanpa\tnanpa\tNOUN\t_\t_\t11\tnmod\t_\t_\n14\tluka\tluka\tNUM\t_\tNumType=Ord\t13\tnummod\t_\t_\n15\tli\tli\tAUX\t_\tMood=Ind\t16\taux\t_\t_\n16\ttenpo\ttenpo\tNOUN\t_\t_\t0\troot\t_\t_\n17\tsuli\tsuli\tADJ\t_\t_\t16\tamod\t_\t_\n18\tkulupu\tkulupu\tNOUN\t_\t_\t16\tnmod\t_\t_\n19\tpi\tpi\tPART\t_\t_\t20\tmark\t_\t_\n20\tjan\tjan\tNOUN\t_\t_\t16\tnmod\t_\t_\n21\tpali\tpali\tNOUN\t_\t_\t20\tnmod\t_\tSpaceAfter=No\n22\t.\t.\tPUNCT\t_\t_\t16\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:30:22.415Z"
+}

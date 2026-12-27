@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-nasin-iso-p178-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-nasin-iso-p178-s4\n# text = a sona mute li lon lipu Wikipesija kin.\n1\ta\ta\tINTJ\t_\t_\t6\tdiscourse\t_\t_\n2\tsona\tsona\tNOUN\t_\t_\t6\tnsubj\t_\t_\n3\tmute\tmute\tADJ\t_\t_\t2\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\tlipu\tlipu\tNOUN\t_\t_\t0\troot\t_\t_\n7\tWikipesija\tWikipesija\tPROPN\t_\t_\t6\tcompound\t_\t_\n8\tkin\tkin\tADV\t_\t_\t6\tadvmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:20:16.807Z"
+}

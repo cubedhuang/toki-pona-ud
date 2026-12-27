@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-kasi-utala-pi-ma-Tokono-p30-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-kasi-utala-pi-ma-Tokono-p30-s3\n# text = suno li kama anpa la, tawa li pini la, mi en jan Temomo li toki lon insa pi tomo tawa kiwen.\n1\tsuno\tsuno\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t17\tadvcl\t_\t_\n4\tanpa\tanpa\tADJ\t_\t_\t3\txcomp\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n7\ttawa\ttawa\tNOUN\t_\t_\t9\tnsubj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tpini\tpini\tVERB\t_\t_\t17\tadvcl\t_\t_\n10\tla\tla\tSCONJ\t_\t_\t9\tmark\t_\tSpaceAfter=No\n11\t,\t,\tPUNCT\t_\t_\t9\tpunct\t_\t_\n12\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t17\tnsubj\t_\t_\n13\ten\ten\tCCONJ\t_\t_\t14\tcc\t_\t_\n14\tjan\tjan\tNOUN\t_\t_\t12\tconj\t_\t_\n15\tTemomo\tTemomo\tPROPN\t_\t_\t14\tcompound\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n18\tlon\tlon\tADP\t_\t_\t19\tcase\t_\t_\n19\tinsa\tinsa\tNOUN\t_\t_\t17\tobl\t_\t_\n20\tpi\tpi\tPART\t_\t_\t21\tmark\t_\t_\n21\ttomo\ttomo\tNOUN\t_\t_\t19\tnmod\t_\t_\n22\ttawa\ttawa\tNOUN\t_\t_\t21\tnmod\t_\t_\n23\tkiwen\tkiwen\tNOUN\t_\t_\t21\tnmod\t_\tSpaceAfter=No\n24\t.\t.\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:23:09.558Z"
+}

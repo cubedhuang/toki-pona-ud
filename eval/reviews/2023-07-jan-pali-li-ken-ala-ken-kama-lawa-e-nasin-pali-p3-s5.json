@@ -1,0 +1,12 @@
+{
+	"sent_id": "2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p3-s5",
+	"tokens": {
+		"7": {
+			"head": 6
+		}
+	},
+	"note": "friend brought up a good point: in chinese A not A is annotated like that because bu negates the following word. but in toki pona it negates the preceding word, so maybe 'ala' should attach to the first conjunct",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p3-s5\n# text = taso, ijo ni li lon ala lon?\n1\ttaso\ttaso\tCCONJ\t_\t_\t6\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tijo\tijo\tNOUN\t_\t_\t6\tnsubj\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tlon\tlon\tADJ\t_\t_\t0\troot\t_\t_\n7\tala\tala\tADV\t_\tPolarity=Neg\t6\tadvmod\t_\t_\n8\tlon\tlon\tADJ\t_\t_\t6\tconj\t_\tSpaceAfter=No\n9\t?\t?\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:40:44.695Z"
+}

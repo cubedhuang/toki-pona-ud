@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-quickies-p24-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-quickies-p24-s1\n# text = [ali li pona.]\n1\t[\t[\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n2\tali\tali\tPRON\t_\tPronType=Tot\t4\tnsubj\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpona\tpona\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n6\t]\t]\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:17:34.258Z"
+}

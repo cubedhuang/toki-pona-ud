@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-ijo-pi-suli-pi-nanpa-kipisi-p6-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-ijo-pi-suli-pi-nanpa-kipisi-p6-s1\n# text = mi jo e lipu.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tlipu\tlipu\tNOUN\t_\t_\t2\tobj\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T01:24:46.200Z"
+}
