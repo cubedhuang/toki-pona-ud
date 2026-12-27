@@ -243,6 +243,7 @@ function analyze(tree: Tree): {
 	}
 	markKinds(info);
 	info.get(root)!.deprel = "root";
+	complementsOfPilin(info);
 	return { info, root, lastClause };
 }
 
@@ -306,6 +307,17 @@ function markHead(tree: Phrase, info: Info, head: Word) {
 }
 
 /**
+ * Whether a predicate is a noun phrase, with a possessor or a pi phrase. Not
+ * a preverb's complement, or a person's predicate with a pi phrase.
+ */
+function isNounPhrase(info: Info): boolean {
+	return (
+		info.deprel !== "xcomp" &&
+		(!!info.nominal || (!!info.possessed && !info.personal))
+	);
+}
+
+/**
  * A predicate repeating its subject's head with a modifier names a kind of
  * it: len mi li len esun, toki pona li toki sin. Not with only degrees or
  * negation, which grade the word: monsuta li monsuta ala, lili ona li lili
@@ -330,6 +342,62 @@ function markKinds(info: Analysis) {
 		);
 		if (described) predicate.nominal = true;
 	}
+}
+
+/**
+ * The quality after the verb pilin is its complement, as after kama: mi pilin
+ * pona "I feel good", like mi kama pona "I get better". What follows modifies
+ * the quality (pilin pona mute, pilin ike ala). Not with an object (pilin
+ * pona e ni), where it is a manner, or where pilin is a noun.
+ */
+function complementsOfPilin(info: Analysis) {
+	for (const [verb, i] of info) {
+		if (
+			verb.lower !== "pilin" ||
+			verb.role !== "content" ||
+			i.slot !== "intransitive" ||
+			isNounPhrase(i)
+		) {
+			continue;
+		}
+		const modifiers = [...info]
+			.filter(([, d]) => d.head === verb && d.slot === "modifier")
+			.sort(([a], [b]) => a.position - b.position);
+		const at = modifiers.findIndex(
+			([w]) =>
+				w.role === "content" &&
+				!["ala", "kin", "taso"].includes(w.lower),
+		);
+		const [quality, q] = modifiers[at] ?? [];
+		if (!quality || !isQuality(quality)) continue;
+		// pilin pi pona lili
+		if (
+			[...info].some(
+				([w, d]) => d.head === quality && w.role === "regrouper",
+			)
+		) {
+			continue;
+		}
+		Object.assign(q!, { slot: "intransitive", deprel: "xcomp" });
+		for (const [, d] of modifiers.slice(at + 1)) d.head = quality;
+	}
+}
+
+/** Words with an adjective sense that aren't a state after pilin. */
+const NOT_FELT = new Set(["mute", "lili", "suli", "sin", "insa", "ale", "ali"]);
+
+/** Whether `word` can name a state one feels: an adjective, not a degree. */
+function isQuality(word: Word): boolean {
+	const sense = classesOf(word.lower).find((c) =>
+		["ADJECTIVE", "VERB", "PRE-VERB"].includes(c),
+	);
+	return (
+		sense === "ADJECTIVE" &&
+		!word.name &&
+		!NOT_FELT.has(word.lower) &&
+		// mi pilin ni: "I feel this"
+		!(word.lower in PRONOUNS)
+	);
 }
 
 /**
@@ -1252,14 +1320,7 @@ function uposOf(word: Word, info: Info): string {
 		// complement stays a verb (mi wile ala toki pi kalama suli), and so
 		// does the predicate of a person, who isn't a "feeling of fun": sina
 		// pilin pi musi mute, o pilin pi suno seli.
-		if (
-			info.possessed &&
-			info.deprel !== "xcomp" &&
-			!info.personal &&
-			classes.includes("NOUN")
-		) {
-			return "NOUN";
-		}
+		if (isNounPhrase(info) && classes.includes("NOUN")) return "NOUN";
 		for (const c of classes) {
 			if (c === "VERB" || c === "PRE-VERB") return "VERB";
 			if (c === "ADJECTIVE") return "ADJ";
