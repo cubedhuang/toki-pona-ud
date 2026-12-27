@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-04-toki-kijetesantakalu-p3-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-04-toki-kijetesantakalu-p3-s2\n# text = kijetesanataklu li uta olin e kijetesanataklu nanpa tu.\n1\tkijetesanataklu\tkijetesanataklu\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tuta\tuta\tVERB\t_\t_\t0\troot\t_\t_\n4\tolin\tolin\tADV\t_\t_\t3\tadvmod\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tkijetesanataklu\tkijetesanataklu\tNOUN\t_\t_\t3\tobj\t_\t_\n7\tnanpa\tnanpa\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\ttu\ttu\tNUM\t_\tNumType=Ord\t7\tnummod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:12:28.432Z"
+}

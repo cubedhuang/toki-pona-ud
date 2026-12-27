@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p238-s30",
+	"tokens": {},
+	"note": "marking as errors as a note. not sure if open is a preverb in this context",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p238-s30\n# text = o open pimeja e oko.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\topen\topen\tVERB\t_\t_\t0\troot\t_\t_\n3\tpimeja\tpimeja\tVERB\t_\t_\t2\txcomp\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\toko\toko\tNOUN\t_\t_\t3\tobj\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:31:16.598Z"
+}

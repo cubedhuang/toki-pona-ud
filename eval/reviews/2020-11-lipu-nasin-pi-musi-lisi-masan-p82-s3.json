@@ -1,0 +1,8 @@
+{
+	"sent_id": "2020-11-lipu-nasin-pi-musi-lisi-masan-p82-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2020-11-lipu-nasin-pi-musi-lisi-masan-p82-s3\n# text = ona li ken ala weka e ijo musi ni, li ken ala ante e kulupu ni.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\tweka\tweka\tVERB\t_\t_\t3\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tijo\tijo\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tmusi\tmusi\tADJ\t_\t_\t7\tamod\t_\t_\n9\tni\tni\tDET\t_\tPronType=Dem\t7\tdet\t_\tSpaceAfter=No\n10\t,\t,\tPUNCT\t_\t_\t12\tpunct\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\tken\tken\tVERB\t_\t_\t3\tconj\t_\t_\n13\tala\tala\tADV\t_\tPolarity=Neg\t12\tadvmod\t_\t_\n14\tante\tante\tVERB\t_\t_\t12\txcomp\t_\t_\n15\te\te\tADP\t_\t_\t16\tcase\t_\t_\n16\tkulupu\tkulupu\tNOUN\t_\t_\t14\tobj\t_\t_\n17\tni\tni\tDET\t_\tPronType=Dem\t16\tdet\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:10:27.844Z"
+}

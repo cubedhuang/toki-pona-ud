@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-12-pona-o-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-12-pona-o-p1-s3\n# text = wawa sina li wan sin e tu pi nasin kulupu.\n1\twawa\twawa\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\twan\twan\tVERB\t_\t_\t0\troot\t_\t_\n5\tsin\tsin\tADV\t_\t_\t4\tadvmod\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\ttu\ttu\tNOUN\t_\t_\t4\tobj\t_\t_\n8\tpi\tpi\tPART\t_\t_\t9\tmark\t_\t_\n9\tnasin\tnasin\tNOUN\t_\t_\t7\tnmod\t_\t_\n10\tkulupu\tkulupu\tNOUN\t_\t_\t9\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:07:40.672Z"
+}

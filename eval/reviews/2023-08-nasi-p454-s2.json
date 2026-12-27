@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p454-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p454-s2\n# text = toki li pona la o luka e nena 'AWEN', la sina ken awen pali.\n1\ttoki\ttoki\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpona\tpona\tADJ\t_\t_\t15\tadvcl\t_\t_\n4\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n5\to\to\tAUX\t_\tMood=Imp\t6\taux\t_\t_\n6\tluka\tluka\tVERB\t_\t_\t15\tadvcl\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tnena\tnena\tNOUN\t_\t_\t6\tobj\t_\t_\n9\t'\t'\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n10\tAWEN\tawen\tNOUN\t_\t_\t8\tappos\t_\tSpaceAfter=No\n11\t'\t'\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t6\tpunct\t_\t_\n13\tla\tla\tSCONJ\t_\t_\t6\tmark\t_\t_\n14\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t15\tnsubj\t_\t_\n15\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n16\tawen\tawen\tVERB\t_\t_\t15\txcomp\t_\t_\n17\tpali\tpali\tVERB\t_\t_\t16\txcomp\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t15\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:22:39.704Z"
+}

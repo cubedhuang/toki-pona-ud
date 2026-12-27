@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-07-ma-mase-p81-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-07-ma-mase-p81-s2\n# text = jan ante li pana e musi mute, mi ale li toki nasa mute, ni li musi mute tawa mi.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tmusi\tmusi\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tmute\tmute\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t12\tpunct\t_\t_\n9\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t12\tnsubj\t_\t_\n10\tale\tale\tDET\t_\tPronType=Tot\t9\tdet\t_\t_\n11\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n12\ttoki\ttoki\tVERB\t_\t_\t4\tparataxis\t_\t_\n13\tnasa\tnasa\tADV\t_\t_\t12\tadvmod\t_\t_\n14\tmute\tmute\tADV\t_\t_\t12\tadvmod\t_\tSpaceAfter=No\n15\t,\t,\tPUNCT\t_\t_\t18\tpunct\t_\t_\n16\tni\tni\tPRON\t_\tPronType=Dem\t18\tnsubj\t_\t_\n17\tli\tli\tAUX\t_\tMood=Ind\t18\taux\t_\t_\n18\tmusi\tmusi\tADJ\t_\t_\t4\tparataxis\t_\t_\n19\tmute\tmute\tADV\t_\t_\t18\tadvmod\t_\t_\n20\ttawa\ttawa\tADP\t_\t_\t21\tcase\t_\t_\n21\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t18\tobl\t_\tSpaceAfter=No\n22\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:19:25.961Z"
+}

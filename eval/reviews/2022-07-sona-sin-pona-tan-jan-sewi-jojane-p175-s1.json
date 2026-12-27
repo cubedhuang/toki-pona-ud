@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p175-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p175-s1\n# text = 5 'tenpo ni la, mi tawa ona pi pana mi.\n1\t5\t5\tNUM\t_\tNumType=Card\t9\tdiscourse\t_\t_\n2\t'\t'\tPUNCT\t_\t_\t1\tpunct\t_\tSpaceAfter=No\n3\ttenpo\ttenpo\tNOUN\t_\t_\t9\tobl\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tla\tla\tADP\t_\t_\t3\tcase\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n7\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t9\tnsubj\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t0\troot\t_\t_\n10\tpi\tpi\tPART\t_\t_\t11\tmark\t_\t_\n11\tpana\tpana\tNOUN\t_\t_\t9\tnmod\t_\t_\n12\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t11\tnmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:10:48.771Z"
+}

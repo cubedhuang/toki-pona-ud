@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-unknown-month-pakala-mani-p4-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-unknown-month-pakala-mani-p4-s4\n# text = luka en linja li sewi e mi\n1\tluka\tluka\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\ten\ten\tCCONJ\t_\t_\t3\tcc\t_\t_\n3\tlinja\tlinja\tNOUN\t_\t_\t1\tconj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tsewi\tsewi\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tobj\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:13:47.590Z"
+}

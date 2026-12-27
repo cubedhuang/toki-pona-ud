@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p22-s35",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p22-s35\n# text = mi pakala ala.]\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tpakala\tpakala\tADJ\t_\t_\t0\troot\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n5\t]\t]\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T04:42:26.064Z"
+}

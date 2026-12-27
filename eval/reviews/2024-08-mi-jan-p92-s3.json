@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-jan-p92-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-jan-p92-s3\n# text = soweli li lon.\n1\tsoweli\tsoweli\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:10:20.755Z"
+}

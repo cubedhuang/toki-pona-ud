@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p13-s18",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-lon-anpa-pi-sewi-walo-lon-sewi-pi-telo-suno-p13-s18\n# text = lipu kasi lili li kama lon.\n1\tlipu\tlipu\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tkasi\tkasi\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tlili\tlili\tADJ\t_\t_\t1\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\tlon\tlon\tADJ\t_\t_\t5\txcomp\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:58:44.097Z"
+}

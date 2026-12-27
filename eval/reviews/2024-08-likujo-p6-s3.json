@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-likujo-p6-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-likujo-p6-s3\n# text = moli li sama soweli alasa li moku e mi ale, e sijelo mi ale.\n1\tmoli\tmoli\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n3\tsama\tsama\tADP\t_\t_\t4\tcase\t_\t_\n4\tsoweli\tsoweli\tNOUN\t_\t_\t0\troot\t_\t_\n5\talasa\talasa\tADJ\t_\t_\t4\tamod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tmoku\tmoku\tVERB\t_\t_\t4\tconj\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tobj\t_\t_\n10\tale\tale\tDET\t_\tPronType=Tot\t9\tdet\t_\tSpaceAfter=No\n11\t,\t,\tPUNCT\t_\t_\t13\tpunct\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tsijelo\tsijelo\tNOUN\t_\t_\t9\tconj\t_\t_\n14\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tnmod\t_\t_\n15\tale\tale\tDET\t_\tPronType=Tot\t13\tdet\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:30:44.161Z"
+}

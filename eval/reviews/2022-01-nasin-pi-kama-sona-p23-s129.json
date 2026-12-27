@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-01-nasin-pi-kama-sona-p23-s129",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-01-nasin-pi-kama-sona-p23-s129\n# text = ijo ni li kepeken nimi seme?\n1\tijo\tijo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tkepeken\tkepeken\tADP\t_\t_\t5\tcase\t_\t_\n5\tnimi\tnimi\tNOUN\t_\t_\t0\troot\t_\t_\n6\tseme\tseme\tDET\t_\tPronType=Int\t5\tdet\t_\tSpaceAfter=No\n7\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:19:04.733Z"
+}

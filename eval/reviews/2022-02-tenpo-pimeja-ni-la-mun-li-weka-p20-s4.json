@@ -1,0 +1,21 @@
+{
+	"sent_id": "2022-02-tenpo-pimeja-ni-la-mun-li-weka-p20-s4",
+	"tokens": {
+		"5": {
+			"head": 4,
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"6": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		},
+		"7": {
+			"head": 4
+		}
+	},
+	"note": "uhhh \"this far away river\"?",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-02-tenpo-pimeja-ni-la-mun-li-weka-p20-s4\n# text = mi o tawa telo tawa weka ni.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n2\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n3\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n4\ttelo\ttelo\tNOUN\t_\t_\t0\troot\t_\t_\n5\ttawa\ttawa\tADJ\t_\t_\t4\tamod\t_\t_\n6\tweka\tweka\tADJ\t_\t_\t4\tamod\t_\t_\n7\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:13:13.011Z"
+}

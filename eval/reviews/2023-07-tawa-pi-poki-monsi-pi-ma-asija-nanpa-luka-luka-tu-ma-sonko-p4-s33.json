@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-ma-sonko-p4-s33",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-tu-ma-sonko-p4-s33\n# text = ona li jan kiwen suli Puta Tapo (Dafo) lon poka pi ma tomo lili Lesan (Leshan).\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n4\tkiwen\tkiwen\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tsuli\tsuli\tADJ\t_\t_\t3\tamod\t_\t_\n6\tPuta\tPuta\tPROPN\t_\t_\t3\tcompound\t_\t_\n7\tTapo\tTapo\tPROPN\t_\t_\t6\tflat\t_\t_\n8\t(\t(\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n9\tDafo\tDafo\tPROPN\t_\tForeign=Yes\t3\tappos\t_\tSpaceAfter=No\n10\t)\t)\tPUNCT\t_\t_\t9\tpunct\t_\t_\n11\tlon\tlon\tADP\t_\t_\t12\tcase\t_\t_\n12\tpoka\tpoka\tNOUN\t_\t_\t3\tobl\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tma\tma\tNOUN\t_\t_\t12\tnmod\t_\t_\n15\ttomo\ttomo\tNOUN\t_\t_\t14\tnmod\t_\t_\n16\tlili\tlili\tADJ\t_\t_\t14\tamod\t_\t_\n17\tLesan\tLesan\tPROPN\t_\t_\t14\tcompound\t_\t_\n18\t(\t(\tPUNCT\t_\t_\t19\tpunct\t_\tSpaceAfter=No\n19\tLeshan\tLeshan\tPROPN\t_\tForeign=Yes\t14\tappos\t_\tSpaceAfter=No\n20\t)\t)\tPUNCT\t_\t_\t19\tpunct\t_\tSpaceAfter=No\n21\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:58:34.847Z"
+}

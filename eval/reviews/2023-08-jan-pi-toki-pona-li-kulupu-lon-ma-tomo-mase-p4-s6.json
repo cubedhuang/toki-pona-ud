@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-jan-pi-toki-pona-li-kulupu-lon-ma-tomo-mase-p4-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-jan-pi-toki-pona-li-kulupu-lon-ma-tomo-mase-p4-s6\n# text = mi ale li musi kin e musi toki pi jan Ke Tami e musi lipu ante.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n2\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tmusi\tmusi\tVERB\t_\t_\t0\troot\t_\t_\n5\tkin\tkin\tADV\t_\t_\t4\tadvmod\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tmusi\tmusi\tNOUN\t_\t_\t4\tobj\t_\t_\n8\ttoki\ttoki\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t7\tnmod\t_\t_\n11\tKe\tKe\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\tTami\tTami\tPROPN\t_\t_\t11\tflat\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\tmusi\tmusi\tNOUN\t_\t_\t7\tconj\t_\t_\n15\tlipu\tlipu\tNOUN\t_\t_\t14\tnmod\t_\t_\n16\tante\tante\tADJ\t_\t_\t14\tamod\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:31:36.023Z"
+}

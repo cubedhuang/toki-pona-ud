@@ -1,0 +1,8 @@
+{
+	"sent_id": "unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s193",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = unknown-year-unknown-month-soweli-loje-lena-la-musi-p1-s193\n# text = 'soweli Nopa en ale o pona.\n1\t'\t'\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n2\tsoweli\tsoweli\tNOUN\t_\t_\t7\tnsubj\t_\t_\n3\tNopa\tNopa\tPROPN\t_\t_\t2\tcompound\t_\t_\n4\ten\ten\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tale\tale\tPRON\t_\tPronType=Tot\t2\tconj\t_\t_\n6\to\to\tAUX\t_\tMood=Opt\t7\taux\t_\t_\n7\tpona\tpona\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:04:58.544Z"
+}

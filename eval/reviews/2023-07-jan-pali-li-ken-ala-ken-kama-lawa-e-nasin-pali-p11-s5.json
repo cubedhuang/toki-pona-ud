@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p11-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-jan-pali-li-ken-ala-ken-kama-lawa-e-nasin-pali-p11-s5\n# text = nasin mani la, jan o alasa taso e mani sin e ijo ante ala.\n1\tnasin\tnasin\tNOUN\t_\t_\t7\tobl\t_\t_\n2\tmani\tmani\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n6\to\to\tAUX\t_\tMood=Opt\t7\taux\t_\t_\n7\talasa\talasa\tVERB\t_\t_\t0\troot\t_\t_\n8\ttaso\ttaso\tADV\t_\t_\t7\tadvmod\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tmani\tmani\tNOUN\t_\t_\t7\tobj\t_\t_\n11\tsin\tsin\tADJ\t_\t_\t10\tamod\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tijo\tijo\tNOUN\t_\t_\t10\tconj\t_\t_\n14\tante\tante\tADJ\t_\t_\t13\tamod\t_\t_\n15\tala\tala\tDET\t_\tPronType=Neg\t13\tdet\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:22:00.755Z"
+}

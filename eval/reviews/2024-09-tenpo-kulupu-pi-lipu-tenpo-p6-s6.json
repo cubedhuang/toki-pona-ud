@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-tenpo-kulupu-pi-lipu-tenpo-p6-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-09-tenpo-kulupu-pi-lipu-tenpo-p6-s6\n# text = mani ante li ken tawa ijo pona pi toki pona.\n1\tmani\tmani\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tijo\tijo\tNOUN\t_\t_\t4\txcomp\t_\t_\n7\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n8\tpi\tpi\tPART\t_\t_\t9\tmark\t_\t_\n9\ttoki\ttoki\tNOUN\t_\t_\t6\tnmod\t_\t_\n10\tpona\tpona\tADJ\t_\t_\t9\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:14:43.155Z"
+}

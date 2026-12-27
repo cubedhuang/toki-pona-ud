@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p95-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p95-s9\n# text = “sina ken ala tawa ma pi tawa mi.”’\n1\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnsubj\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tma\tma\tNOUN\t_\t_\t3\txcomp\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\ttawa\ttawa\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t8\tnmod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n11\t”\t”\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n12\t’\t’\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:30:12.298Z"
+}

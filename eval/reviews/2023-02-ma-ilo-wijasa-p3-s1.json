@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-02-ma-ilo-wijasa-p3-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-02-ma-ilo-wijasa-p3-s1\n# text = ilo seme li ken\n1\tilo\tilo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tseme\tseme\tDET\t_\tPronType=Int\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tADJ\t_\t_\t0\troot\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:10:30.719Z"
+}

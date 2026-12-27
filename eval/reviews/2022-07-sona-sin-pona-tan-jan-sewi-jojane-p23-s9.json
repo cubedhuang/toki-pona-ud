@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-sona-sin-pona-tan-jan-sewi-jojane-p23-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-sona-sin-pona-tan-jan-sewi-jojane-p23-s9\n# text = taso sina mute li kama ala jo e toki mi.\n1\ttaso\ttaso\tCCONJ\t_\t_\t5\tcc\t_\t_\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tnsubj\t_\t_\n3\tmute\tmute\tADJ\t_\t_\t2\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n7\tjo\tjo\tVERB\t_\t_\t5\txcomp\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\ttoki\ttoki\tNOUN\t_\t_\t7\tobj\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t9\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:14:44.741Z"
+}

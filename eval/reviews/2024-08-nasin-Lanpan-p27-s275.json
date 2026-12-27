@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p27-s275",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s275\n# text = weka suli pi tenpo mute la, jan Pata li lukin ala e jan olin ona.\n1\tweka\tweka\tNOUN\t_\t_\t11\tobl\t_\t_\n2\tsuli\tsuli\tADJ\t_\t_\t1\tamod\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\ttenpo\ttenpo\tNOUN\t_\t_\t1\tnmod\t_\t_\n5\tmute\tmute\tADJ\t_\t_\t4\tamod\t_\t_\n6\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t11\tnsubj\t_\t_\n9\tPata\tPata\tPROPN\t_\t_\t8\tcompound\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n12\tala\tala\tADV\t_\tPolarity=Neg\t11\tadvmod\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\tjan\tjan\tNOUN\t_\t_\t11\tobj\t_\t_\n15\tolin\tolin\tNOUN\t_\t_\t14\tnmod\t_\t_\n16\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t14\tnmod\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:09:03.187Z"
+}

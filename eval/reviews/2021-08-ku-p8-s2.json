@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-08-ku-p8-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-08-ku-p8-s2\n# text = nimi nanpa ale li sama kijetesantakalu, taso wawa kalama ona li ante lon lili ona.\n1\tnimi\tnimi\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tnanpa\tnanpa\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\tale\tale\tNUM\t_\tNumType=Ord\t2\tnummod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n5\tsama\tsama\tADP\t_\t_\t6\tcase\t_\t_\n6\tkijetesantakalu\tkijetesantakalu\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t13\tpunct\t_\t_\n8\ttaso\ttaso\tCCONJ\t_\t_\t13\tcc\t_\t_\n9\twawa\twawa\tNOUN\t_\t_\t13\tnsubj\t_\t_\n10\tkalama\tkalama\tNOUN\t_\t_\t9\tnmod\t_\t_\n11\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t9\tnmod\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tante\tante\tADJ\t_\t_\t6\tconj\t_\t_\n14\tlon\tlon\tADP\t_\t_\t15\tcase\t_\t_\n15\tlili\tlili\tNOUN\t_\t_\t13\tobl\t_\t_\n16\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t15\tnmod\t_\tSpaceAfter=No\n17\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:18:11.924Z"
+}

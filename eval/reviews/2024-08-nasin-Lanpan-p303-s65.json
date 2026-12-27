@@ -1,0 +1,27 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p303-s65",
+	"tokens": {
+		"8": {
+			"head": 9
+		},
+		"9": {
+			"head": 6,
+			"upos": "VERB",
+			"deprel": "conj"
+		},
+		"10": {
+			"deprel": "advmod",
+			"head": 9,
+			"upos": "ADV"
+		},
+		"11": {
+			"deprel": "advmod",
+			"head": 9,
+			"upos": "ADV"
+		}
+	},
+	"note": "",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p303-s65\n# text = toki ona taso li tawa kute mi li tawa wawa ike.\n1\ttoki\ttoki\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t1\tnmod\t_\t_\n3\ttaso\ttaso\tADV\t_\t_\t1\tadvmod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tkute\tkute\tNOUN\t_\t_\t0\troot\t_\t_\n7\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnmod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\ttawa\ttawa\tVERB\t_\t_\t6\tconj\t_\t_\n10\twawa\twawa\tADV\t_\t_\t9\tadvmod\t_\t_\n11\tike\tike\tADV\t_\t_\t9\tadvmod\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:19:01.429Z"
+}

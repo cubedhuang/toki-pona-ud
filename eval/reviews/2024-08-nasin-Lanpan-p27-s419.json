@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p27-s419",
+	"tokens": {},
+	"note": "honestly don't know what's going on in this sentence, may need to consider the context",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p27-s419\n# text = lukin mi li pini tawa lipu sin la, sona sin mi li pini tawa kama sona ni:\n1\tlukin\tlukin\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t1\tnmod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpini\tpini\tVERB\t_\t_\t14\tadvcl\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tlipu\tlipu\tNOUN\t_\t_\t4\txcomp\t_\t_\n7\tsin\tsin\tADJ\t_\t_\t6\tamod\t_\t_\n8\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n10\tsona\tsona\tNOUN\t_\t_\t14\tnsubj\t_\t_\n11\tsin\tsin\tADJ\t_\t_\t10\tamod\t_\t_\n12\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t10\tnmod\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t14\taux\t_\t_\n14\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n15\ttawa\ttawa\tADP\t_\t_\t16\tcase\t_\t_\n16\tkama\tkama\tNOUN\t_\t_\t14\txcomp\t_\t_\n17\tsona\tsona\tNOUN\t_\t_\t16\tnmod\t_\t_\n18\tni\tni\tDET\t_\tPronType=Dem\t16\tdet\t_\tSpaceAfter=No\n19\t:\t:\tPUNCT\t_\t_\t14\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:09:47.221Z"
+}

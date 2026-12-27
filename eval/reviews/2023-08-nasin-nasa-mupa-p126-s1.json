@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasin-nasa-mupa-p126-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasin-nasa-mupa-p126-s1\n# text = jan Mupa li pilin nasa tan ni;\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tMupa\tMupa\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n5\tnasa\tnasa\tADJ\t_\t_\t4\txcomp\t_\t_\n6\ttan\ttan\tADP\t_\t_\t7\tcase\t_\t_\n7\tni\tni\tPRON\t_\tPronType=Dem\t4\tobl\t_\tSpaceAfter=No\n8\t;\t;\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:30:17.331Z"
+}

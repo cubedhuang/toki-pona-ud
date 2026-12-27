@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-11-kulupu-li-jo-e-wawa-p15-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-11-kulupu-li-jo-e-wawa-p15-s3\n# text = ma Kehl\n1\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n2\tKehl\tKehl\tPROPN\t_\t_\t1\tcompound\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:09:08.584Z"
+}

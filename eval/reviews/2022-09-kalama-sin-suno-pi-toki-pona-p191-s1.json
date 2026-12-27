@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-09-kalama-sin-suno-pi-toki-pona-p191-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p191-s1\n# text = jan mute li toki pona lon ma Mewika anu seme?\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n5\tpona\tpona\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\tma\tma\tNOUN\t_\t_\t4\tobl\t_\t_\n8\tMewika\tMewika\tPROPN\t_\t_\t7\tcompound\t_\t_\n9\tanu\tanu\tCCONJ\t_\t_\t10\tcc\t_\t_\n10\tseme\tseme\tPRON\t_\tPronType=Int\t4\tconj\t_\tSpaceAfter=No\n11\t?\t?\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T03:05:06.772Z"
+}

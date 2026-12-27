@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-mi-en-waso-kaka-p261-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-mi-en-waso-kaka-p261-s1\n# text = monsuta lili li kama lon poka pi jan Ensi.\n1\tmonsuta\tmonsuta\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tlili\tlili\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\tpoka\tpoka\tNOUN\t_\t_\t4\tobl\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tjan\tjan\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tEnsi\tEnsi\tPROPN\t_\t_\t8\tcompound\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:05:01.305Z"
+}

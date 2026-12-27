@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-pali-len-pi-sitelen-sitelen-pi-nimi-ku-suli-p34-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-pali-len-pi-sitelen-sitelen-pi-nimi-ku-suli-p34-s6\n# text = tenpo poka la jan Saki li pali:\n1\ttenpo\ttenpo\tNOUN\t_\t_\t7\tobl\t_\t_\n2\tpoka\tpoka\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n5\tSaki\tSaki\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tpali\tpali\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n8\t:\t:\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T05:10:23.371Z"
+}

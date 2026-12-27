@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-tenpo-pimeja-ni-la-mun-li-weka-p71-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-tenpo-pimeja-ni-la-mun-li-weka-p71-s1\n# text = jan Majesa en kala Usili li lukin e kala lili pi wan sijelo wan.\n1\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tMajesa\tMajesa\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\ten\ten\tCCONJ\t_\t_\t4\tcc\t_\t_\n4\tkala\tkala\tNOUN\t_\t_\t1\tconj\t_\t_\n5\tUsili\tUsili\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tkala\tkala\tNOUN\t_\t_\t7\tobj\t_\t_\n10\tlili\tlili\tADJ\t_\t_\t9\tamod\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\twan\twan\tNOUN\t_\t_\t9\tnmod\t_\t_\n13\tsijelo\tsijelo\tNOUN\t_\t_\t12\tnmod\t_\t_\n14\twan\twan\tNUM\t_\tNumType=Card\t12\tnummod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-27T02:31:43.434Z"
+}
