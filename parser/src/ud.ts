@@ -78,6 +78,7 @@ const PI_DEGREES = new Set(["mute", "lili", "suli", "wawa"]);
 // sijelo).
 const GRADERS = new Set([...PI_DEGREES, "ala", "kin", "taso"]);
 const SHAPES = new Set(["linja", "sike", "leko"]);
+const SIGHT = new Set(["lukin", "oko"]);
 const SENSES = new Set(["lukin", "oko", "kute", "pilin", "sijelo"]);
 
 // The slot of a phrase's head, whatever surrounds the phrase. Noun phrases
@@ -245,6 +246,15 @@ function analyze(tree: Tree): {
 	return { info, root, lastClause };
 }
 
+/** Whether `tree` is a pi phrase of more than a degree (pi mute, pi suli). */
+function isNominalPi(tree: Tree): boolean {
+	return (
+		tree.type === "phrase" &&
+		tree.label === "pi" &&
+		!PI_DEGREES.has(headWord(tree).lower)
+	);
+}
+
 /** Marks what `tree`, a phrase, tells about its head word, `head`. */
 function markHead(tree: Phrase, info: Info, head: Word) {
 	// pona la: an adjective before la is an adverb, "fortunately".
@@ -256,24 +266,22 @@ function markHead(tree: Phrase, info: Info, head: Word) {
 	// too: mi lape pi mute ike, ona li toki pi lili taso, ona li pona pi wawa
 	// suli.
 	const modifiers = tree.children.filter((_, i) => i !== tree.head);
-	if (
-		tree.label === "phrase" &&
-		modifiers.some(
-			(c) =>
-				c.type === "phrase" &&
-				c.label === "pi" &&
-				!PI_DEGREES.has(headWord(c).lower),
-		)
-	) {
+	if (tree.label === "phrase" && modifiers.some(isNominalPi)) {
 		info.possessed = true;
 	}
 	// The head of a pi phrase with content modifiers of its own heads a noun
 	// phrase, "of the arrival of the sun": nasin pi kama suno, ijo pi wile mi,
 	// kiwen pi suli ni. So does a verb with no other sense, as its action: pi
-	// wile ala "of no desire".
+	// wile ala "of no desire". And lukin or oko with ala, "no sight": jan pi
+	// lukin ala, like jan pi kute ala.
 	if (
 		tree.label === "pi" &&
-		(gradesNoun(tree.children[tree.head!]!) || onlyVerb(head))
+		(gradesNoun(tree.children[tree.head!]!) ||
+			onlyVerb(head) ||
+			(SIGHT.has(head.lower) &&
+				phraseModifiers(tree.children[tree.head!]!).some(
+					(m) => headWord(m).lower === "ala",
+				)))
 	) {
 		info.grouped = true;
 	}
@@ -889,6 +897,24 @@ function mentionUpos(word: Word): string {
 	return "NOUN";
 }
 
+/** Everything that modifies the head of `phrase`, itself or with others. */
+function phraseModifiers(phrase: Tree): Tree[] {
+	const modifiers: Tree[] = [];
+	let at = phrase;
+	// The phrase before la is wrapped in a subject.
+	while (
+		at.type === "phrase" &&
+		(at.label === "phrase" || at.label === "subject")
+	) {
+		const head = at.head;
+		modifiers.push(
+			...at.children.filter((_, i) => i !== head).flatMap(members),
+		);
+		at = at.children[head!]!;
+	}
+	return modifiers;
+}
+
 /**
  * Whether the head of `phrase`, the phrase after pi, has a modifier that
  * makes it a noun: one that isn't a degree (pi pona mute), or a sense of an
@@ -897,14 +923,7 @@ function mentionUpos(word: Word): string {
 function gradesNoun(phrase: Tree): boolean {
 	const head = headWord(phrase);
 	const adjective = classesOf(head.lower)[0] === "ADJECTIVE";
-	const modifiers: Tree[] = [];
-	let at = phrase;
-	while (at.type === "phrase" && at.label === "phrase") {
-		const head = at.head;
-		modifiers.push(...at.children.filter((_, i) => i !== head));
-		at = at.children[head!]!;
-	}
-	return modifiers.some((modifier) => {
+	return phraseModifiers(phrase).some((modifier) => {
 		const word = headWord(modifier);
 		const text = word.lower;
 		if (word.role !== "content" || GRADERS.has(text)) return false;
@@ -1249,6 +1268,8 @@ function uposOf(word: Word, info: Info): string {
 		if (classes.includes("NUMBER")) return "NUM";
 		return "VERB";
 	}
+	// taso! is "but", as before a clause, not "only".
+	if (info.fragment && text === "taso") return "CCONJ";
 	// Alone, a word is tagged by its first sense: pona. is ADJ, jan. NOUN.
 	if (info.fragment && classesOf(text)[0] === "ADJECTIVE") return "ADJ";
 	return "NOUN";
@@ -1270,8 +1291,12 @@ function adjectivalContext(tree: Tree): boolean {
 	// kama ante pi nasin kepeken en ni la "the change of ... and this".
 	if (phrase.type === "phrase" && phrase.label.startsWith("&")) return false;
 	if (gradesNoun(phrase)) return false;
+	// Nor with a pi phrase: kama pi kala suli la "at the big fish's arrival".
+	if (phraseModifiers(phrase).some(isNominalPi)) return false;
 	const head = headWord(tree);
 	const text = head.lower;
+	// ale is the pronoun "everything" here too: ale la, ale ni la.
+	if (text === "ale" || text === "ali") return false;
 	return (
 		!head.name &&
 		!(text in PRONOUNS) &&

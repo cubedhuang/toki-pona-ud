@@ -6,6 +6,7 @@ Usage: python pipeline/0_poki.py OUT_DIR POKI
 - Only texts whose `license` is CC0, public domain, MIT, CC BY or CC BY-SA are kept.
   - NC, ND, all-rights-reserved and missing licenses are dropped.
 - Markdown and HTML are reduced to plain text, and each paragraph becomes one line.
+- Footnote marks are removed, both [^1] and superscripts (soweli¹).
 - Speaker labels at the start of a line (**jan Tepo:**, SITELEN NANPA WAN:) are removed.
 - In texts hard-wrapped at a fixed width (HARD_WRAPPED), line breaks within a paragraph are
   spaces. Elsewhere they are kept, and 1_segment.py decides whether they end a sentence.
@@ -84,6 +85,8 @@ SPEAKER = re.compile(
 HARD_WRAPPED = {"2022/07/sona-sin-pona-tan-jan-sewi-jojane.md"}
 
 HARD_BREAK = re.compile(r"[ \t]*\\?[ \t]*$", re.MULTILINE)
+# Footnote marks typed as superscripts: soweli¹, and ¹ at the start of the note.
+SUPERSCRIPT = re.compile(r"[⁰¹²³⁴-⁹]+")
 ESCAPE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|~<>\"'])")
 
 
@@ -105,6 +108,7 @@ def plain_paragraphs(body: str) -> list[str]:
     body = HARD_BREAK.sub("", body)
     body = ESCAPE.sub(r"\1", body)
     body = html.unescape(body)
+    body = SUPERSCRIPT.sub("", body)
     paragraphs = (p.strip() for p in re.split(r"\n\s*\n", body))
     return [p for p in paragraphs if p]
 
