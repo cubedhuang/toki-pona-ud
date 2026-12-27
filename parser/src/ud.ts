@@ -439,7 +439,13 @@ function tagWords(
 								head.slot === "intransitive",
 							describesShape(info, word, i.head!),
 						);
-			if (i.deprel === "mod") i.deprel = modifierRelation(tag);
+			if (i.deprel === "mod") {
+				// The rest of a name that is a sentence: Mika Ewison.
+				i.deprel =
+					word.name && head.fragment && isUnknownName(i.head!)
+						? "flat"
+						: modifierRelation(tag);
+			}
 		} else {
 			tag = uposOf(word, i);
 		}
@@ -625,7 +631,7 @@ function emit(
 		return {
 			id: position + 1,
 			form,
-			lemma: lemmaOf(word, form),
+			lemma: lemmaOf(form, tag === "PROPN"),
 			upos: tag,
 			xpos: "_",
 			feats: featsOf(word, tag, info.get(like)!),
@@ -948,7 +954,8 @@ function nounPhraseBefore(
 /**
  * Modifiers whose words, with their own dependents, are exactly what a pair
  * of quotation marks right after the head encloses: “pakala” in nimi
- * “pakala”, toki in nimi “toki pona”.
+ * “pakala”, toki in nimi “toki pona”. Punctuation can end the quotation: nimi
+ * “ali.”
  */
 function mentions(info: Map<Word, Info>, tokens: readonly string[]): Word[] {
 	const dependents = Map.groupBy(
@@ -969,15 +976,19 @@ function mentions(info: Map<Word, Info>, tokens: readonly string[]): Word[] {
 			const first = positions[0]!;
 			const last = positions.at(-1)!;
 			const open = tokens[first - 1] ?? "";
+			const next = tokens[last + 1] ?? "";
+			const close = SENTENCE_END.test(next) ? tokens[last + 2] : next;
 			return (
 				last - first === positions.length - 1 &&
 				QUOTES.has(open) &&
-				PAIRS[open] === tokens[last + 1] &&
+				PAIRS[open] === close &&
 				i.head.position < first - 1
 			);
 		})
 		.map(([word]) => word);
 }
+
+const SENTENCE_END = /^[.,!?…:;]+$/;
 
 function mentionUpos(word: Word): string {
 	const text = word.lower;
@@ -1074,8 +1085,8 @@ function lexicalUpos(word: string): string {
 	return tags[classesOf(word)[0] ?? ""] ?? "X";
 }
 
-function lemmaOf(word: Word, form: string): string {
-	if (!word.name) return form.toLowerCase();
+function lemmaOf(form: string, name: boolean): string {
+	if (!name) return form.toLowerCase();
 	// A shouted name is the name: KUNTULI is Kuntuli, but ISO and SCP are
 	// acronyms.
 	if (
@@ -1086,6 +1097,13 @@ function lemmaOf(word: Word, form: string): string {
 	}
 	return form;
 }
+
+/**
+ * Whether `word` is capitalized and not a Toki Pona word, so that the capital
+ * isn't only the spelling of a sentence's first word. Not a shout (MUUUUU).
+ */
+const isUnknownName = (word: Word) =>
+	/^\p{Lu}\p{Ll}/u.test(word.text) && classesOf(word.lower).length === 0;
 
 const TOKI_PONA_SHAPE =
 	/^(?!.*(?:ji|ti|wo|wu|nn|nm))(?:[jklmnpstw]?[aeiou]n?)+$/;
@@ -1355,6 +1373,8 @@ function uposOf(word: Word, info: Info): string {
 	}
 	// taso! is "but", as before a clause, not "only".
 	if (info.fragment && text === "taso") return "CCONJ";
+	// A name can be a sentence, like a title or an entry in a list: Kowinta.
+	if (info.fragment && isUnknownName(word)) return "PROPN";
 	// Alone, a word is tagged by its first sense: pona. is ADJ, jan. NOUN.
 	if (info.fragment && classesOf(text)[0] === "ADJECTIVE") return "ADJ";
 	return "NOUN";

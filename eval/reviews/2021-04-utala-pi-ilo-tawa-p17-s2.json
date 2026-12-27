@@ -1,8 +1,17 @@
 {
 	"sent_id": "2021-04-utala-pi-ilo-tawa-p17-s2",
-	"tokens": {},
+	"tokens": {
+		"5": {
+			"head": 6,
+			"deprel": "case",
+			"upos": "ADP"
+		},
+		"6": {
+			"deprel": "obl"
+		}
+	},
 	"note": "",
-	"verdict": "correct",
-	"tree": "# sent_id = 2021-04-utala-pi-ilo-tawa-p17-s2\n# text = “mi pali” tawa nanpa wan?\n1\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n3\tpali\tpali\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t”\t”\tPUNCT\t_\t_\t3\tpunct\t_\t_\n5\ttawa\ttawa\tADV\t_\t_\t3\tadvmod\t_\t_\n6\tnanpa\tnanpa\tNOUN\t_\t_\t3\tnmod\t_\t_\n7\twan\twan\tNUM\t_\tNumType=Ord\t6\tnummod\t_\tSpaceAfter=No\n8\t?\t?\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-04-utala-pi-ilo-tawa-p17-s2\n# text = “mi pali” tawa nanpa wan?\n1\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n3\tpali\tpali\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t”\t”\tPUNCT\t_\t_\t3\tpunct\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tnanpa\tnanpa\tNOUN\t_\t_\t3\tobl\t_\t_\n7\twan\twan\tNUM\t_\tNumType=Ord\t6\tnummod\t_\tSpaceAfter=No\n8\t?\t?\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T01:29:42.535Z"
 }

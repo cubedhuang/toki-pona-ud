@@ -1,8 +1,31 @@
 {
 	"sent_id": "2023-11-enko-li-seme-p5-s1",
-	"tokens": {},
+	"tokens": {
+		"4": {
+			"upos": "PROPN"
+		},
+		"5": {
+			"deprel": "flat",
+			"upos": "PROPN"
+		},
+		"6": {
+			"head": 7
+		},
+		"7": {
+			"deprel": "appos",
+			"upos": "NUM"
+		},
+		"8": {
+			"head": 9
+		},
+		"9": {
+			"head": 7,
+			"deprel": "nmod",
+			"upos": "NUM"
+		}
+	},
 	"note": "",
-	"verdict": "correct",
-	"tree": "# sent_id = 2023-11-enko-li-seme-p5-s1\n# text = jan Nuto (Isaac Newton, 1643–1727) la, ale ijo li lon enko.\n1\tjan\tjan\tNOUN\t_\t_\t17\tobl\t_\t_\n2\tNuto\tNuto\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\t(\t(\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n4\tIsaac\tIsaac\tX\t_\tForeign=Yes\t1\tappos\t_\t_\n5\tNewton\tNewton\tX\t_\tForeign=Yes\t4\tflat:foreign\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n7\t1643\t1643\tX\t_\tForeign=Yes\t4\tflat:foreign\t_\tSpaceAfter=No\n8\t–\t–\tPUNCT\t_\t_\t7\tpunct\t_\tSpaceAfter=No\n9\t1727\t1727\tX\t_\tForeign=Yes\t4\tflat:foreign\t_\tSpaceAfter=No\n10\t)\t)\tPUNCT\t_\t_\t4\tpunct\t_\t_\n11\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n13\tale\tale\tPRON\t_\tPronType=Tot\t17\tnsubj\t_\t_\n14\tijo\tijo\tNOUN\t_\t_\t13\tnmod\t_\t_\n15\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n16\tlon\tlon\tADP\t_\t_\t17\tcase\t_\t_\n17\tenko\tenko\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
+	"verdict": "errors",
+	"tree": "# sent_id = 2023-11-enko-li-seme-p5-s1\n# text = jan Nuto (Isaac Newton, 1643–1727) la, ale ijo li lon enko.\n1\tjan\tjan\tNOUN\t_\t_\t17\tobl\t_\t_\n2\tNuto\tNuto\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\t(\t(\tPUNCT\t_\t_\t4\tpunct\t_\tSpaceAfter=No\n4\tIsaac\tIsaac\tPROPN\t_\tForeign=Yes\t1\tappos\t_\t_\n5\tNewton\tNewton\tPROPN\t_\tForeign=Yes\t4\tflat\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t7\tpunct\t_\t_\n7\t1643\t1643\tNUM\t_\tNumType=Card\t4\tappos\t_\tSpaceAfter=No\n8\t–\t–\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n9\t1727\t1727\tNUM\t_\tNumType=Card\t7\tnmod\t_\tSpaceAfter=No\n10\t)\t)\tPUNCT\t_\t_\t4\tpunct\t_\t_\n11\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n12\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n13\tale\tale\tPRON\t_\tPronType=Tot\t17\tnsubj\t_\t_\n14\tijo\tijo\tNOUN\t_\t_\t13\tnmod\t_\t_\n15\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n16\tlon\tlon\tADP\t_\t_\t17\tcase\t_\t_\n17\tenko\tenko\tNOUN\t_\t_\t0\troot\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-29T04:40:00.593Z"
 }
