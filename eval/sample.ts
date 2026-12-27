@@ -32,6 +32,7 @@ import {
 	loadCorpus,
 	loadSample,
 	readCoNLLU,
+	repeatsWord,
 	SAMPLE,
 	type Sample,
 	uniformIds,
@@ -122,7 +123,8 @@ function drawPicks(): Record<string, string[]> {
 
 /**
  * A uniform draw of `size` sentences, leaving out the gold items, the
- * sentences in `drawn` and any sentence with the same text as one of them.
+ * sentences in `drawn`, any sentence with the same text as one of them, and
+ * sentences that repeat a word five or more times in a row.
  */
 function drawUniform(drawn: string[]): string[] {
 	// Its own stream, so it doesn't change with --per.
@@ -130,7 +132,9 @@ function drawUniform(drawn: string[]): string[] {
 	const taken = new Set(drawn.map((id) => texts.get(id)));
 	const pool = distinctTexts(
 		corpus
-			.filter((s) => !gold.has(s.id) && !taken.has(s.text))
+			.filter(
+				(s) => !gold.has(s.id) && !taken.has(s.text) && !repeatsWord(s),
+			)
 			.map((s) => s.id),
 		(id) => texts.get(id)!,
 	);

@@ -13,7 +13,7 @@ A test suite of constructions, checked in two phases.
     The sample has two parts, and both leave out gold sentences and repeated texts:
 
     - **By construction** (`/cases`): 3 sentences of each construction, showing which constructions the parser handles. Rare constructions get as many sentences as common ones, so this part can't give accuracy over the corpus.
-    - **At random** (`/sample`): 100 sentences drawn uniformly from the corpus, for per-token accuracy.
+    - **At random** (`/sample`): 100 sentences drawn uniformly from the corpus, for per-token accuracy. Sentences that repeat a word five or more times in a row (_ike ike ike ike ike_) aren't drawn.
 
     Review each sentence in the viewer: mark wrong words with their correct head, relation or UPOS, and give a verdict. Reviews go to `reviews/<sent_id>.json`. A "Correct" or "Errors" review also saves the tree it approves, so that any version of the parser can be scored against it.
 3. **Scoring.** Score the random part:

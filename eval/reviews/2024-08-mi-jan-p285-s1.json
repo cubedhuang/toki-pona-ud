@@ -1,8 +1,585 @@
 {
 	"sent_id": "2024-08-mi-jan-p285-s1",
-	"tokens": {},
+	"tokens": {
+		"2": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"3": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"4": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"5": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"6": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"7": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"8": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"9": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"10": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"11": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"12": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"13": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"14": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"15": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"16": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"17": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"18": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"19": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"20": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"21": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"22": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"23": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"24": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"25": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"26": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"27": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"28": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"29": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"30": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"31": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"32": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"33": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"34": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"35": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"36": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"37": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"38": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"39": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"40": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"41": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"42": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"43": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"44": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"45": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"46": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"47": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"48": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"49": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"50": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"51": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"52": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"53": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"54": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"55": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"56": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"57": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"58": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"59": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"60": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"61": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"62": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"63": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"64": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"65": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"66": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"67": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"68": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"69": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"70": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"71": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"72": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"73": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"74": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"75": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"76": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"77": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"78": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"79": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"80": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"81": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"82": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"83": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"84": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"85": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"86": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"87": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"88": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"89": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"90": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"91": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"92": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"93": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"94": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"95": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"96": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"97": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"98": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"99": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"100": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"101": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"102": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"103": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"104": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"105": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"106": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"107": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"108": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"109": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"110": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"111": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"112": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"113": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"114": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"115": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"116": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"117": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"118": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"119": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"120": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"121": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"122": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"123": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"124": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"125": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"126": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"127": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"128": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"129": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"130": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"131": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"132": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"133": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"134": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"135": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"136": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"137": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"138": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"139": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"140": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"141": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"142": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"143": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"144": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		},
+		"145": {
+			"deprel": "parataxis",
+			"upos": "ADJ"
+		}
+	},
 	"note": "i think these are kind of like... all parataxis? they're all separate interjections, not modifying each other",
 	"verdict": "errors",
-	"tree": "# sent_id = 2024-08-mi-jan-p285-s1\n# text = IKE ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE A.\n1\tIKE\tike\tADJ\t_\t_\t0\troot\t_\t_\n2\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n3\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n4\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n5\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n6\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n7\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n8\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n9\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n10\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n11\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n12\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n13\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n14\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n15\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n16\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n17\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n18\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n19\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n20\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n21\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n22\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n23\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n24\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n25\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n26\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n27\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n28\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n29\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n30\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n31\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n32\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n33\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n34\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n35\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n36\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n37\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n38\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n39\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n40\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n41\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n42\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n43\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n44\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n45\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n46\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n47\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n48\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n49\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n50\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n51\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n52\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n53\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n54\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n55\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n56\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n57\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n58\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n59\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n60\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n61\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n62\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n63\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n64\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n65\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n66\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n67\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n68\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n69\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n70\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n71\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n72\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n73\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n74\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n75\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n76\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n77\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n78\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n79\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n80\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n81\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n82\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n83\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n84\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n85\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n86\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n87\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n88\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n89\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n90\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n91\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n92\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n93\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n94\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n95\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n96\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n97\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n98\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n99\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n100\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n101\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n102\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n103\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n104\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n105\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n106\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n107\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n108\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n109\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n110\tike\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n111\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n112\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n113\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n114\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n115\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n116\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n117\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n118\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n119\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n120\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n121\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n122\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n123\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n124\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n125\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n126\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n127\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n128\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n129\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n130\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n131\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n132\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n133\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n134\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n135\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n136\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n137\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n138\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n139\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n140\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n141\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n142\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n143\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n144\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n145\tIKE\tike\tADV\t_\t_\t1\tadvmod\t_\t_\n146\tA\ta\tPART\t_\t_\t1\tdiscourse\t_\tSpaceAfter=No\n147\t.\t.\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2024-08-mi-jan-p285-s1\n# text = IKE ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike ike IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE IKE A.\n1\tIKE\tike\tADJ\t_\t_\t0\troot\t_\t_\n2\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n3\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n4\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n5\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n6\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n7\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n8\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n9\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n10\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n11\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n12\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n13\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n14\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n15\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n16\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n17\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n18\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n19\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n20\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n21\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n22\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n23\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n24\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n25\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n26\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n27\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n28\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n29\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n30\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n31\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n32\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n33\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n34\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n35\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n36\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n37\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n38\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n39\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n40\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n41\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n42\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n43\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n44\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n45\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n46\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n47\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n48\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n49\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n50\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n51\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n52\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n53\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n54\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n55\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n56\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n57\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n58\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n59\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n60\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n61\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n62\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n63\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n64\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n65\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n66\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n67\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n68\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n69\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n70\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n71\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n72\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n73\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n74\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n75\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n76\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n77\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n78\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n79\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n80\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n81\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n82\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n83\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n84\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n85\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n86\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n87\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n88\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n89\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n90\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n91\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n92\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n93\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n94\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n95\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n96\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n97\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n98\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n99\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n100\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n101\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n102\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n103\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n104\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n105\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n106\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n107\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n108\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n109\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n110\tike\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n111\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n112\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n113\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n114\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n115\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n116\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n117\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n118\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n119\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n120\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n121\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n122\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n123\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n124\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n125\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n126\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n127\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n128\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n129\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n130\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n131\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n132\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n133\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n134\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n135\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n136\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n137\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n138\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n139\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n140\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n141\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n142\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n143\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n144\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n145\tIKE\tike\tADJ\t_\t_\t1\tparataxis\t_\t_\n146\tA\ta\tPART\t_\t_\t1\tdiscourse\t_\tSpaceAfter=No\n147\t.\t.\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
 	"reviewed": "2026-11-30T08:18:24.956Z"
 }

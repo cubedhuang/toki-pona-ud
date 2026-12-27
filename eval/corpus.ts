@@ -93,6 +93,25 @@ export function distinctTexts(
 	});
 }
 
+/**
+ * Whether a word occurs five or more times in a row (ike ike ike ike ike),
+ * whatever the case or the punctuation between. The uniform sample leaves
+ * these sentences out: scores are per token, so one long run can outweigh all
+ * the other sentences of a round.
+ */
+export function repeatsWord({ tokens }: CorpusSentence): boolean {
+	let last = "";
+	let run = 0;
+	for (const token of tokens) {
+		if (!/[\p{L}\p{N}]/u.test(token)) continue;
+		const word = token.toLowerCase();
+		run = word === last ? run + 1 : 1;
+		last = word;
+		if (run >= 5) return true;
+	}
+	return false;
+}
+
 /** A uniform random draw from the corpus, for per-token accuracy. */
 export interface Round {
 	seed: number;
