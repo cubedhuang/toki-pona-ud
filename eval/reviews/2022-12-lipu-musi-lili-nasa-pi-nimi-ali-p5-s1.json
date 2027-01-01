@@ -1,8 +1,16 @@
 {
 	"sent_id": "2022-12-lipu-musi-lili-nasa-pi-nimi-ali-p5-s1",
-	"tokens": {},
+	"tokens": {
+		"13": {
+			"upos": "NOUN"
+		},
+		"14": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
 	"note": "",
-	"verdict": "correct",
-	"tree": "# sent_id = 2022-12-lipu-musi-lili-nasa-pi-nimi-ali-p5-s1\n# text = moku li pan ma li kili kasi jelo li kala loje li ko lete lon poka pipi.\n1\tmoku\tmoku\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpan\tpan\tNOUN\t_\t_\t0\troot\t_\t_\n4\tma\tma\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkili\tkili\tNOUN\t_\t_\t3\tconj\t_\t_\n7\tkasi\tkasi\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tjelo\tjelo\tADJ\t_\t_\t6\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkala\tkala\tNOUN\t_\t_\t3\tconj\t_\t_\n11\tloje\tloje\tADJ\t_\t_\t10\tamod\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tko\tko\tADJ\t_\t_\t3\tconj\t_\t_\n14\tlete\tlete\tADV\t_\t_\t13\tadvmod\t_\t_\n15\tlon\tlon\tADP\t_\t_\t16\tcase\t_\t_\n16\tpoka\tpoka\tNOUN\t_\t_\t13\tobl\t_\t_\n17\tpipi\tpipi\tNOUN\t_\t_\t16\tnmod\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-12-lipu-musi-lili-nasa-pi-nimi-ali-p5-s1\n# text = moku li pan ma li kili kasi jelo li kala loje li ko lete lon poka pipi.\n1\tmoku\tmoku\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpan\tpan\tNOUN\t_\t_\t0\troot\t_\t_\n4\tma\tma\tNOUN\t_\t_\t3\tnmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tkili\tkili\tNOUN\t_\t_\t3\tconj\t_\t_\n7\tkasi\tkasi\tNOUN\t_\t_\t6\tnmod\t_\t_\n8\tjelo\tjelo\tADJ\t_\t_\t6\tamod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\tkala\tkala\tNOUN\t_\t_\t3\tconj\t_\t_\n11\tloje\tloje\tADJ\t_\t_\t10\tamod\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tko\tko\tNOUN\t_\t_\t3\tconj\t_\t_\n14\tlete\tlete\tADJ\t_\t_\t13\tamod\t_\t_\n15\tlon\tlon\tADP\t_\t_\t16\tcase\t_\t_\n16\tpoka\tpoka\tNOUN\t_\t_\t13\tobl\t_\t_\n17\tpipi\tpipi\tNOUN\t_\t_\t16\tnmod\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
 	"reviewed": "2027-01-01T21:32:51.945Z"
 }

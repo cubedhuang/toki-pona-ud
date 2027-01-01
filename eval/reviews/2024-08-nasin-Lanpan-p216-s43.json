@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2024-08-nasin-Lanpan-p216-s43\n# text = a, ni li open tan weka toki pi jan Apeja.\n1\ta\ta\tINTJ\t_\t_\t5\tdiscourse\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tni\tni\tPRON\t_\tPronType=Dem\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\topen\topen\tVERB\t_\t_\t0\troot\t_\t_\n6\ttan\ttan\tADP\t_\t_\t7\tcase\t_\t_\n7\tweka\tweka\tNOUN\t_\t_\t5\txcomp\t_\t_\n8\ttoki\ttoki\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t7\tnmod\t_\t_\n11\tApeja\tApeja\tPROPN\t_\t_\t10\tcompound\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p216-s43\n# text = a, ni li open tan weka toki pi jan Apeja.\n1\ta\ta\tINTJ\t_\t_\t5\tdiscourse\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tni\tni\tPRON\t_\tPronType=Dem\t5\tnsubj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\topen\topen\tVERB\t_\t_\t0\troot\t_\t_\n6\ttan\ttan\tADP\t_\t_\t7\tcase\t_\t_\n7\tweka\tweka\tNOUN\t_\t_\t5\tobl\t_\t_\n8\ttoki\ttoki\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t7\tnmod\t_\t_\n11\tApeja\tApeja\tPROPN\t_\t_\t10\tcompound\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
 	"reviewed": "2027-01-01T21:40:50.489Z"
 }

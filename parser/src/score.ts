@@ -126,13 +126,14 @@ function lukinAsVerb(tree: Phrase): number {
 		: 0;
 }
 
-// Preverbs that are also verbs of their own (come, stay, look, end), and the prepositions
+// Preverbs that are also verbs of their own (come, stay, look, end, begin), and the prepositions
 // that start their own phrase after them instead of their complement.
 const VERB_PREPOSITIONS: Record<string, string[]> = {
 	kama: ["tan", "tawa"],
 	awen: ["tan", "lon"],
 	lukin: ["kepeken", "lon", "tan", "tawa", "sama"],
 	pini: ["kepeken", "lon", "tan"],
+	open: ["kepeken", "lon", "tan"],
 };
 // ona li awen tawa soweli "waits for the animal" vs.
 // suno li awen tawa lon nasin "keeps moving along the path"
@@ -141,7 +142,7 @@ const VERB_OBJECT_PREPOSITIONS: Record<string, string[]> = {
 };
 
 /**
- * kama, awen, lukin and pini before a preposition are verbs, with the
+ * kama, awen, lukin, pini and open before a preposition are verbs, with the
  * preposition phrase their own: kama tan ma, awen lon tomo, lukin tawa sina,
  * pini lon tenpo seme. awen tawa with an object is "wait for": awen tawa
  * soweli.

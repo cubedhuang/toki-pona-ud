@@ -137,6 +137,7 @@ function convert(tree: Tree, tokens: readonly string[]): UDToken[] {
 	raiseEmphasis(info, root, lastClause);
 	raiseDegrees(info);
 	pronounsHeadingPi(info, upos);
+	countingPredicates(info, upos);
 	groupNumerals(info, upos);
 	markOrdinals(info);
 	return emit(tokens, info, upos, root);
@@ -411,6 +412,11 @@ function tagWords(
 ): Map<Word, string> {
 	const upos = new Map<Word, string>();
 	for (const word of mentions(info, tokens)) info.get(word)!.mention = true;
+	for (const { head, first, rest } of quotedPhrases(info, tokens)) {
+		if (!["NOUN", "PROPN"].includes(resolve(head))) continue;
+		info.get(first)!.mention = true;
+		for (const word of rest) info.get(word)!.head = first;
+	}
 	function resolve(word: Word): string {
 		const known = upos.get(word);
 		if (known) return known;
@@ -547,6 +553,38 @@ function pronounsHeadingPi(info: Analysis, upos: Map<Word, string>) {
 		upos.set(head, "PRON");
 		const headInfo = info.get(head)!;
 		if (headInfo.deprel === "det") headInfo.deprel = "nmod";
+	}
+}
+
+/**
+ * tu as a predicate is the number: ante li tu taso "the differences are only
+ * two", nasin li kama tu, with any number words after it part of the numeral
+ * (li tu wan "are three"). Not after o (mi en sina o tu "let's split") or a
+ * preverb like wile, where it is the verb "divide".
+ */
+function countingPredicates(info: Analysis, upos: Map<Word, string>) {
+	for (const [word, i] of info) {
+		if (word.lower !== "tu" || i.slot !== "intransitive") continue;
+		if (upos.get(word) !== "VERB") continue;
+		const own = [...info].filter(([, d]) => d.head === word);
+		const numerals = own
+			.filter(([w, d]) => d.slot === "modifier" && isNumberWord(w))
+			.map(([w]) => w)
+			.sort((a, b) => a.position - b.position)
+			.filter((w, k) => w.position === word.position + 1 + k);
+		if (own.some(([w]) => w.role === "deontic_marker")) continue;
+		if (
+			i.deprel === "xcomp" &&
+			i.head!.lower !== "kama" &&
+			numerals.length === 0
+		) {
+			continue;
+		}
+		upos.set(word, "NUM");
+		for (const w of numerals) {
+			upos.set(w, "NUM");
+			info.get(w)!.deprel = "compound";
+		}
 	}
 }
 
@@ -989,6 +1027,49 @@ function mentions(info: Map<Word, Info>, tokens: readonly string[]): Word[] {
 }
 
 const SENTENCE_END = /^[.,!?…:;]+$/;
+
+/**
+ * Phrases in quotation marks right after the word they modify: “toki pona” in
+ * nimi “toki pona”, “ma pi lon ala” in kalama musi pi nimi “ma pi lon ala”.
+ * The grammar makes each of their words and pi phrases a modifier of `head`,
+ * but all but the first belong to the first.
+ */
+function quotedPhrases(
+	info: Analysis,
+	tokens: readonly string[],
+): { head: Word; first: Word; rest: Word[] }[] {
+	const ordered = [...info.keys()].sort((a, b) => a.position - b.position);
+	const closing = new Set<number>();
+	return tokens.flatMap((mark, open) => {
+		if (!QUOTES.has(mark) || closing.has(open)) return [];
+		const close = tokens.indexOf(PAIRS[mark]!, open + 1);
+		if (close === -1) return [];
+		closing.add(close);
+		const enclosed = new Set(
+			ordered.filter((w) => w.position > open && w.position < close),
+		);
+		const [first, ...rest] = [...enclosed].filter(
+			(w) => !enclosed.has(info.get(w)!.head!),
+		);
+		const head = first && info.get(first)!.head;
+		if (
+			!head ||
+			rest.length === 0 ||
+			first !== [...enclosed][0] ||
+			first.role !== "content" ||
+			![first, ...rest].every((w) => {
+				const i = info.get(w)!;
+				return i.slot === "modifier" && i.head === head;
+			}) ||
+			head.position > open ||
+			// nanpa "tu wan" is an ordinary numeral.
+			head.lower === "nanpa"
+		) {
+			return [];
+		}
+		return [{ head, first, rest }];
+	});
+}
 
 function mentionUpos(word: Word): string {
 	const text = word.lower;

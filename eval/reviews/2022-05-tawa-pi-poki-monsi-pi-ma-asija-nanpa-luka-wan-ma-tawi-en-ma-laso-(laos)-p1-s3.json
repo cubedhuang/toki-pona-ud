@@ -3,6 +3,6 @@
 	"tokens": {},
 	"note": "",
 	"verdict": "correct",
-	"tree": "# sent_id = 2022-05-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-wan-ma-tawi-en-ma-laso-(laos)-p1-s3\n# text = ante suli li tu taso.\n1\tante\tante\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsuli\tsuli\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttu\ttu\tVERB\t_\t_\t0\troot\t_\t_\n5\ttaso\ttaso\tADV\t_\t_\t4\tadvmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2022-05-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-wan-ma-tawi-en-ma-laso-(laos)-p1-s3\n# text = ante suli li tu taso.\n1\tante\tante\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsuli\tsuli\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttu\ttu\tNUM\t_\tNumType=Card\t0\troot\t_\t_\n5\ttaso\ttaso\tADV\t_\t_\t4\tadvmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
 	"reviewed": "2027-01-01T21:42:22.559Z"
 }

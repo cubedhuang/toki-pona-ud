@@ -5,8 +5,9 @@
 			"head": 1
 		},
 		"6": {
+			"head": 7,
 			"deprel": "case",
-			"head": 7
+			"upos": "ADP"
 		},
 		"7": {
 			"deprel": "nmod",
@@ -34,6 +35,6 @@
 	},
 	"note": "weird phrasal thing",
 	"verdict": "errors",
-	"tree": "# sent_id = 2021-02-nimi-tonsi-li-pona-a-p1-s5\n# text = mije tawa meli anu meli tawa mije anu meli/ mije tawa tonsi.\n1\tmije\tmije\tNOUN\t_\t_\t0\troot\t_\t_\n2\ttawa\ttawa\tADP\t_\t_\t3\tcase\t_\t_\n3\tmeli\tmeli\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tanu\tanu\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tmeli\tmeli\tNOUN\t_\t_\t1\tconj\t_\t_\n6\ttawa\ttawa\tNOUN\t_\t_\t7\tcase\t_\t_\n7\tmije\tmije\tNOUN\t_\t_\t5\tnmod\t_\t_\n8\tanu\tanu\tCCONJ\t_\t_\t9\tcc\t_\t_\n9\tmeli\tmeli\tNOUN\t_\t_\t1\tconj\t_\tSpaceAfter=No\n10\t/\t/\tPUNCT\t_\t_\t11\tpunct\t_\t_\n11\tmije\tmije\tNOUN\t_\t_\t9\tconj\t_\t_\n12\ttawa\ttawa\tADP\t_\t_\t13\tcase\t_\t_\n13\ttonsi\ttonsi\tNOUN\t_\t_\t9\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2021-02-nimi-tonsi-li-pona-a-p1-s5\n# text = mije tawa meli anu meli tawa mije anu meli/ mije tawa tonsi.\n1\tmije\tmije\tNOUN\t_\t_\t0\troot\t_\t_\n2\ttawa\ttawa\tADP\t_\t_\t3\tcase\t_\t_\n3\tmeli\tmeli\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tanu\tanu\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tmeli\tmeli\tNOUN\t_\t_\t1\tconj\t_\t_\n6\ttawa\ttawa\tADP\t_\t_\t7\tcase\t_\t_\n7\tmije\tmije\tNOUN\t_\t_\t5\tnmod\t_\t_\n8\tanu\tanu\tCCONJ\t_\t_\t9\tcc\t_\t_\n9\tmeli\tmeli\tNOUN\t_\t_\t1\tconj\t_\tSpaceAfter=No\n10\t/\t/\tPUNCT\t_\t_\t11\tpunct\t_\t_\n11\tmije\tmije\tNOUN\t_\t_\t9\tconj\t_\t_\n12\ttawa\ttawa\tADP\t_\t_\t13\tcase\t_\t_\n13\ttonsi\ttonsi\tNOUN\t_\t_\t9\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
 	"reviewed": "2027-01-01T21:35:33.597Z"
 }
