@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-mi-jan-p311-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-mi-jan-p311-s9\n# text = mi sona ala, ni li tenpo nanpa wan mi.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tsona\tsona\tVERB\t_\t_\t0\troot\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t7\tpunct\t_\t_\n5\tni\tni\tPRON\t_\tPronType=Dem\t7\tnsubj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\ttenpo\ttenpo\tNOUN\t_\t_\t2\tparataxis\t_\t_\n8\tnanpa\tnanpa\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Ord\t8\tnummod\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tnmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:33:23.864Z"
+}

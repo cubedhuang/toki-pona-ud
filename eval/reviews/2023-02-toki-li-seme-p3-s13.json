@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-02-toki-li-seme-p3-s13",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-02-toki-li-seme-p3-s13\n# text = kili li toki.\n1\tkili\tkili\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-30T01:23:00.877Z"
+}

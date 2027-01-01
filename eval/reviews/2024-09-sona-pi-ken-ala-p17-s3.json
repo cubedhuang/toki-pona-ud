@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-sona-pi-ken-ala-p17-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-09-sona-pi-ken-ala-p17-s3\n# text = o toki e ni tawa mi:\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tni\tni\tPRON\t_\tPronType=Dem\t2\tobj\t_\t_\n5\ttawa\ttawa\tADP\t_\t_\t6\tcase\t_\t_\n6\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tobl\t_\tSpaceAfter=No\n7\t:\t:\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:23:00.662Z"
+}

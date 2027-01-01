@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p163-s11",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p163-s11\n# text = mi jan pi nasin Paman ala ·\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t2\tnmod\t_\t_\n5\tPaman\tPaman\tPROPN\t_\t_\t4\tcompound\t_\t_\n6\tala\tala\tDET\t_\tPronType=Neg\t4\tdet\t_\t_\n7\t·\t·\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:41:13.072Z"
+}

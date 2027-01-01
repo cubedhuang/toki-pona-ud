@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-03-ijo-weka-p7-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-03-ijo-weka-p7-s2\n# text = pimeja en loje li lon len mi.\n1\tpimeja\tpimeja\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\ten\ten\tCCONJ\t_\t_\t3\tcc\t_\t_\n3\tloje\tloje\tNOUN\t_\t_\t1\tconj\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\tlen\tlen\tNOUN\t_\t_\t0\troot\t_\t_\n7\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnmod\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:22:41.274Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-poki-nasa-p26-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-poki-nasa-p26-s3\n# text = sinpin li lon...\n1\tsinpin\tsinpin\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlon\tlon\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n4\t...\t...\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-30T01:16:36.019Z"
+}

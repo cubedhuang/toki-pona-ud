@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-jan-mun-en-nasin-waso-p164-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-jan-mun-en-nasin-waso-p164-s6\n# text = mi toki nasa anu seme?\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\ttoki\ttoki\tVERB\t_\t_\t0\troot\t_\t_\n3\tnasa\tnasa\tADV\t_\t_\t2\tadvmod\t_\t_\n4\tanu\tanu\tCCONJ\t_\t_\t5\tcc\t_\t_\n5\tseme\tseme\tPRON\t_\tPronType=Int\t2\tconj\t_\tSpaceAfter=No\n6\t?\t?\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:40:33.505Z"
+}

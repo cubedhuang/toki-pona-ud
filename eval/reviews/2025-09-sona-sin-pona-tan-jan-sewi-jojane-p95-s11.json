@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p95-s11",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p95-s11\n# text = ‘sina kama tan anpa.\n1\t‘\t‘\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t3\tnsubj\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n4\ttan\ttan\tADP\t_\t_\t5\tcase\t_\t_\n5\tanpa\tanpa\tNOUN\t_\t_\t3\tobl\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:00:06.005Z"
+}

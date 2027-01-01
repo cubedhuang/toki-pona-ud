@@ -1,0 +1,12 @@
+{
+	"sent_id": "2020-10-musi-pi-jan-lawa-moli-p44-s1",
+	"tokens": {
+		"11": {
+			"head": 12
+		}
+	},
+	"note": "# is for nanpa. maybe should be different but this seems okay",
+	"verdict": "errors",
+	"tree": "# sent_id = 2020-10-musi-pi-jan-lawa-moli-p44-s1\n# text = jan utala walo ale li lon ma 8 pi nasin #2.\n1\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n2\tutala\tutala\tNOUN\t_\t_\t1\tnmod\t_\t_\n3\twalo\twalo\tADJ\t_\t_\t1\tamod\t_\t_\n4\tale\tale\tDET\t_\tPronType=Tot\t1\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\tma\tma\tNOUN\t_\t_\t0\troot\t_\t_\n8\t8\t8\tNUM\t_\tNumType=Card\t7\tnummod\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tnasin\tnasin\tNOUN\t_\t_\t7\tnmod\t_\t_\n11\t#\t#\tPUNCT\t_\t_\t12\tpunct\t_\tSpaceAfter=No\n12\t2\t2\tNUM\t_\tNumType=Card\t10\tnummod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:37:05.947Z"
+}

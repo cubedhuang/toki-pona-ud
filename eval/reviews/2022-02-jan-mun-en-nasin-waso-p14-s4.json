@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-jan-mun-en-nasin-waso-p14-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-jan-mun-en-nasin-waso-p14-s4\n# text = tan ni la mi sona, tan ni:\n1\ttan\ttan\tADP\t_\t_\t2\tcase\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t5\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\t_\n4\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n5\tsona\tsona\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n7\ttan\ttan\tADP\t_\t_\t8\tcase\t_\t_\n8\tni\tni\tPRON\t_\tPronType=Dem\t5\tobl\t_\tSpaceAfter=No\n9\t:\t:\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:42:26.114Z"
+}

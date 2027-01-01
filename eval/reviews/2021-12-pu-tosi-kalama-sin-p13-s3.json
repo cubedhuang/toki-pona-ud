@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-12-pu-tosi-kalama-sin-p13-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-12-pu-tosi-kalama-sin-p13-s3\n# text = tenpo kama la sina wile ante toki e ijo ante anu seme?\n1\ttenpo\ttenpo\tNOUN\t_\t_\t5\tobl\t_\t_\n2\tkama\tkama\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n4\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tnsubj\t_\t_\n5\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n6\tante\tante\tVERB\t_\t_\t5\txcomp\t_\t_\n7\ttoki\ttoki\tADV\t_\t_\t6\tadvmod\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tijo\tijo\tNOUN\t_\t_\t6\tobj\t_\t_\n10\tante\tante\tADJ\t_\t_\t9\tamod\t_\t_\n11\tanu\tanu\tCCONJ\t_\t_\t12\tcc\t_\t_\n12\tseme\tseme\tPRON\t_\tPronType=Int\t5\tconj\t_\tSpaceAfter=No\n13\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T06:59:01.596Z"
+}

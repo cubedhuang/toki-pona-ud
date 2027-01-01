@@ -1,0 +1,13 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p110-s1",
+	"tokens": {
+		"7": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		}
+	},
+	"note": "segmentation issue. would remove .60 from the gold",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p110-s1\n# text = pan tu li lon poki moku kiwen.60\n1\tpan\tpan\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\ttu\ttu\tNUM\t_\tNumType=Card\t1\tnummod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tpoki\tpoki\tNOUN\t_\t_\t0\troot\t_\t_\n6\tmoku\tmoku\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tkiwen.60\tkiwen.60\tNOUN\t_\t_\t5\tnmod\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:30:52.602Z"
+}

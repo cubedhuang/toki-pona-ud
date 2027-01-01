@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-08-pini-ike-pi-jan-ike-p7-s12",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-08-pini-ike-pi-jan-ike-p7-s12\n# text = ona li moli e ona li pali e ijo ale pi toki lipu.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tmoli\tmoli\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tobj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tpali\tpali\tVERB\t_\t_\t3\tconj\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tijo\tijo\tNOUN\t_\t_\t7\tobj\t_\t_\n10\tale\tale\tDET\t_\tPronType=Tot\t9\tdet\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\ttoki\ttoki\tNOUN\t_\t_\t9\tnmod\t_\t_\n13\tlipu\tlipu\tNOUN\t_\t_\t12\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-30T01:16:19.613Z"
+}

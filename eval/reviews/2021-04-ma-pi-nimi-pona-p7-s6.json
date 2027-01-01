@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-04-ma-pi-nimi-pona-p7-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-04-ma-pi-nimi-pona-p7-s6\n# text = nimi Kasi sin li kama tan nimi Kili.\n1\tnimi\tnimi\tNOUN\t_\t_\t5\tnsubj\t_\t_\n2\tKasi\tKasi\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tsin\tsin\tADJ\t_\t_\t1\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n6\ttan\ttan\tADP\t_\t_\t7\tcase\t_\t_\n7\tnimi\tnimi\tNOUN\t_\t_\t5\tobl\t_\t_\n8\tKili\tKili\tPROPN\t_\t_\t7\tcompound\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:42:10.255Z"
+}

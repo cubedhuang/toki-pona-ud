@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-mi-en-waso-kaka-p157-s5",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-mi-en-waso-kaka-p157-s5\n# text = kalama li lon la mi en mama li awen li lukin e tan kalama.\n1\tkalama\tkalama\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlon\tlon\tADJ\t_\t_\t9\tadvcl\t_\t_\n4\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\t_\n5\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t9\tnsubj\t_\t_\n6\ten\ten\tCCONJ\t_\t_\t7\tcc\t_\t_\n7\tmama\tmama\tNOUN\t_\t_\t5\tconj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tlukin\tlukin\tVERB\t_\t_\t9\tconj\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\ttan\ttan\tNOUN\t_\t_\t11\tobj\t_\t_\n14\tkalama\tkalama\tNOUN\t_\t_\t13\tnmod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T06:58:50.313Z"
+}

@@ -1,0 +1,16 @@
+{
+	"sent_id": "2021-01-tan-suli-p3-s10",
+	"tokens": {
+		"6": {
+			"deprel": "obl"
+		},
+		"7": {
+			"deprel": "amod",
+			"upos": "ADJ"
+		}
+	},
+	"note": "calque of \"learn of\"? not sure if obl is right or nmod or something",
+	"verdict": "errors",
+	"tree": "# sent_id = 2021-01-tan-suli-p3-s10\n# text = sina wile kama sona pi jan mute la, o kepeken lipu ni.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\twile\twile\tVERB\t_\t_\t12\tadvcl\t_\t_\n3\tkama\tkama\tVERB\t_\t_\t2\txcomp\t_\t_\n4\tsona\tsona\tVERB\t_\t_\t3\txcomp\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tjan\tjan\tADV\t_\t_\t4\tobl\t_\t_\n7\tmute\tmute\tADJ\t_\t_\t6\tamod\t_\t_\n8\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n10\to\to\tAUX\t_\tMood=Imp\t12\taux\t_\t_\n11\tkepeken\tkepeken\tADP\t_\t_\t12\tcase\t_\t_\n12\tlipu\tlipu\tNOUN\t_\t_\t0\troot\t_\t_\n13\tni\tni\tDET\t_\tPronType=Dem\t12\tdet\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:00:00.936Z"
+}

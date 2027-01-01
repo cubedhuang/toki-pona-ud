@@ -1,0 +1,21 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p204-s22",
+	"tokens": {
+		"7": {
+			"head": 8
+		},
+		"8": {
+			"deprel": "appos"
+		},
+		"10": {
+			"head": 8
+		},
+		"12": {
+			"head": 8
+		}
+	},
+	"note": "not sure if appos is right",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p204-s22\n# text = taso, kalama musi pi nimi “ma pi lon ala” li lon ilo Jutu taso.\n1\ttaso\ttaso\tCCONJ\t_\t_\t15\tcc\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tkalama\tkalama\tNOUN\t_\t_\t15\tnsubj\t_\t_\n4\tmusi\tmusi\tADJ\t_\t_\t3\tamod\t_\t_\n5\tpi\tpi\tPART\t_\t_\t6\tmark\t_\t_\n6\tnimi\tnimi\tNOUN\t_\t_\t3\tnmod\t_\t_\n7\t“\t“\tPUNCT\t_\t_\t8\tpunct\t_\tSpaceAfter=No\n8\tma\tma\tNOUN\t_\t_\t6\tappos\t_\t_\n9\tpi\tpi\tPART\t_\t_\t10\tmark\t_\t_\n10\tlon\tlon\tADJ\t_\t_\t8\tamod\t_\t_\n11\tala\tala\tADV\t_\tPolarity=Neg\t10\tadvmod\t_\tSpaceAfter=No\n12\t”\t”\tPUNCT\t_\t_\t8\tpunct\t_\t_\n13\tli\tli\tAUX\t_\tMood=Ind\t15\taux\t_\t_\n14\tlon\tlon\tADP\t_\t_\t15\tcase\t_\t_\n15\tilo\tilo\tNOUN\t_\t_\t0\troot\t_\t_\n16\tJutu\tJutu\tPROPN\t_\t_\t15\tcompound\t_\t_\n17\ttaso\ttaso\tADV\t_\t_\t15\tadvmod\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t15\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:36:29.520Z"
+}

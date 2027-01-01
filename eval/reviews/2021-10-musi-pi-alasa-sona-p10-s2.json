@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-musi-pi-alasa-sona-p10-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-musi-pi-alasa-sona-p10-s2\n# text = mi musi e musi ni lon tenpo mute.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tmusi\tmusi\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tmusi\tmusi\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\ttenpo\ttenpo\tNOUN\t_\t_\t2\tobl\t_\t_\n8\tmute\tmute\tADJ\t_\t_\t7\tamod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:22:36.615Z"
+}

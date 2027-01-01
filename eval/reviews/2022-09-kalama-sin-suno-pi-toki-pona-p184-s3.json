@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-09-kalama-sin-suno-pi-toki-pona-p184-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-09-kalama-sin-suno-pi-toki-pona-p184-s3\n# text = jan mute, lon poka, lon ma,\n1\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n2\tmute\tmute\tADJ\t_\t_\t1\tamod\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tpoka\tpoka\tNOUN\t_\t_\t1\tnmod\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t5\tpunct\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tma\tma\tNOUN\t_\t_\t1\tnmod\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:41:52.542Z"
+}

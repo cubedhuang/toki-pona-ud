@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-11-musi-lon-p5-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-11-musi-lon-p5-s4\n# text = pasila li pona majuna.\n1\tpasila\tpasila\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n4\tmajuna\tmajuna\tADV\t_\t_\t3\tadvmod\t_\tSpaceAfter=No\n5\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:41:00.750Z"
+}

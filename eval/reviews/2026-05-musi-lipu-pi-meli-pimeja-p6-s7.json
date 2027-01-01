@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-05-musi-lipu-pi-meli-pimeja-p6-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-05-musi-lipu-pi-meli-pimeja-p6-s7\n# text = jan li pana e lipu sewi la, ona li kama jo e lipu ale tan supa.\n1\tjan\tjan\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpana\tpana\tVERB\t_\t_\t11\tadvcl\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tsewi\tsewi\tADJ\t_\t_\t5\tamod\t_\t_\n7\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t11\tnsubj\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n12\tjo\tjo\tVERB\t_\t_\t11\txcomp\t_\t_\n13\te\te\tADP\t_\t_\t14\tcase\t_\t_\n14\tlipu\tlipu\tNOUN\t_\t_\t12\tobj\t_\t_\n15\tale\tale\tDET\t_\tPronType=Tot\t14\tdet\t_\t_\n16\ttan\ttan\tADP\t_\t_\t17\tcase\t_\t_\n17\tsupa\tsupa\tNOUN\t_\t_\t12\tobl\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t11\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:37:32.900Z"
+}

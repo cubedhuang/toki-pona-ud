@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-02-suno-pi-toki-pona-pi-nanpa-3-p66-s13",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-02-suno-pi-toki-pona-pi-nanpa-3-p66-s13\n# text = jan Osuka o, \"kulupu pona li ken moli e jan!\"\n1\tjan\tjan\tNOUN\t_\t_\t9\tvocative\t_\t_\n2\tOsuka\tOsuka\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\to\to\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\t\"\t\"\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n6\tkulupu\tkulupu\tNOUN\t_\t_\t9\tnsubj\t_\t_\n7\tpona\tpona\tADJ\t_\t_\t6\tamod\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n10\tmoli\tmoli\tVERB\t_\t_\t9\txcomp\t_\t_\n11\te\te\tADP\t_\t_\t12\tcase\t_\t_\n12\tjan\tjan\tNOUN\t_\t_\t10\tobj\t_\tSpaceAfter=No\n13\t!\t!\tPUNCT\t_\t_\t9\tpunct\t_\tSpaceAfter=No\n14\t\"\t\"\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-30T01:23:12.398Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-jan-sitata-p132-s10",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-jan-sitata-p132-s10\n# text = suno sin li kama la mi tawa weka, jan Kowinta o｣ ·\n1\tsuno\tsuno\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tsin\tsin\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkama\tkama\tVERB\t_\t_\t7\tadvcl\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n6\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tnsubj\t_\t_\n7\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\t_\n8\tweka\tweka\tADV\t_\t_\t7\tadvmod\t_\tSpaceAfter=No\n9\t,\t,\tPUNCT\t_\t_\t10\tpunct\t_\t_\n10\tjan\tjan\tNOUN\t_\t_\t7\tvocative\t_\t_\n11\tKowinta\tKowinta\tPROPN\t_\t_\t10\tcompound\t_\t_\n12\to\to\tADP\t_\t_\t10\tcase\t_\tSpaceAfter=No\n13\t｣\t｣\tPUNCT\t_\t_\t7\tpunct\t_\t_\n14\t·\t·\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:31:49.137Z"
+}

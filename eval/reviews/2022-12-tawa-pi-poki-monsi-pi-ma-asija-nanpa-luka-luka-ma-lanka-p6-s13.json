@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-12-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-ma-lanka-p6-s13",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-12-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-luka-ma-lanka-p6-s13\n# text = ma Lanka o, mi tawa!\n1\tma\tma\tNOUN\t_\t_\t6\tvocative\t_\t_\n2\tLanka\tLanka\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\to\to\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t6\tnsubj\t_\t_\n6\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n7\t!\t!\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:41:51.452Z"
+}

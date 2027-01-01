@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p936-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p936-s3\n# text = mi pilin nasa suli li ken tawa e sijelo mi kepeken wawa mute taso.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n3\tnasa\tnasa\tADJ\t_\t_\t2\txcomp\t_\t_\n4\tsuli\tsuli\tADV\t_\t_\t3\tadvmod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tken\tken\tVERB\t_\t_\t2\tconj\t_\t_\n7\ttawa\ttawa\tVERB\t_\t_\t6\txcomp\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tsijelo\tsijelo\tNOUN\t_\t_\t7\tobj\t_\t_\n10\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t9\tnmod\t_\t_\n11\tkepeken\tkepeken\tADP\t_\t_\t12\tcase\t_\t_\n12\twawa\twawa\tNOUN\t_\t_\t7\tobl\t_\t_\n13\tmute\tmute\tADJ\t_\t_\t12\tamod\t_\t_\n14\ttaso\ttaso\tADV\t_\t_\t12\tadvmod\t_\tSpaceAfter=No\n15\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:40:34.667Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-nimi-tonsi-li-pona-a-p8-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-nimi-tonsi-li-pona-a-p8-s4\n# text = lon la, lawa mi la, pilin mi la, nimi “tonsi” li pona mute.”\n1\tlon\tlon\tADV\t_\t_\t17\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\tlawa\tlawa\tNOUN\t_\t_\t17\tobl\t_\t_\n5\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnmod\t_\t_\n6\tla\tla\tADP\t_\t_\t4\tcase\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n8\tpilin\tpilin\tNOUN\t_\t_\t17\tobl\t_\t_\n9\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t8\tnmod\t_\t_\n10\tla\tla\tADP\t_\t_\t8\tcase\t_\tSpaceAfter=No\n11\t,\t,\tPUNCT\t_\t_\t8\tpunct\t_\t_\n12\tnimi\tnimi\tNOUN\t_\t_\t17\tnsubj\t_\t_\n13\t“\t“\tPUNCT\t_\t_\t14\tpunct\t_\tSpaceAfter=No\n14\ttonsi\ttonsi\tNOUN\t_\t_\t12\tappos\t_\tSpaceAfter=No\n15\t”\t”\tPUNCT\t_\t_\t14\tpunct\t_\t_\n16\tli\tli\tAUX\t_\tMood=Ind\t17\taux\t_\t_\n17\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n18\tmute\tmute\tADV\t_\t_\t17\tadvmod\t_\tSpaceAfter=No\n19\t.\t.\tPUNCT\t_\t_\t17\tpunct\t_\tSpaceAfter=No\n20\t”\t”\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:32:02.445Z"
+}

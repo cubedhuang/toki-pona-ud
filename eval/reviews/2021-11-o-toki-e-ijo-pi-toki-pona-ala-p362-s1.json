@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-11-o-toki-e-ijo-pi-toki-pona-ala-p362-s1",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-11-o-toki-e-ijo-pi-toki-pona-ala-p362-s1\n# text = o kama o toki o kalama, lon kalama sin.\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n3\to\to\tAUX\t_\tMood=Imp\t4\taux\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t2\tconj\t_\t_\n5\to\to\tAUX\t_\tMood=Imp\t6\taux\t_\t_\n6\tkalama\tkalama\tVERB\t_\t_\t2\tconj\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t6\tpunct\t_\t_\n8\tlon\tlon\tADP\t_\t_\t9\tcase\t_\t_\n9\tkalama\tkalama\tNOUN\t_\t_\t6\tobl\t_\t_\n10\tsin\tsin\tADJ\t_\t_\t9\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:41:35.801Z"
+}

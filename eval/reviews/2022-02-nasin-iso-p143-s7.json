@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-nasin-iso-p143-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-nasin-iso-p143-s7\n# text = \"toki pona li jo ala jo e lipu mute?\"\n1\t\"\t\"\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n2\ttoki\ttoki\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tpona\tpona\tADJ\t_\t_\t2\tamod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n6\tala\tala\tADV\t_\tPolarity=Neg\t5\tadvmod\t_\t_\n7\tjo\tjo\tVERB\t_\t_\t5\tconj\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tlipu\tlipu\tNOUN\t_\t_\t5\tobj\t_\t_\n10\tmute\tmute\tADJ\t_\t_\t9\tamod\t_\tSpaceAfter=No\n11\t?\t?\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n12\t\"\t\"\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T06:58:55.975Z"
+}

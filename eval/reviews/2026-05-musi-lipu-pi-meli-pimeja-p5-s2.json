@@ -1,0 +1,8 @@
+{
+	"sent_id": "2026-05-musi-lipu-pi-meli-pimeja-p5-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2026-05-musi-lipu-pi-meli-pimeja-p5-s2\n# text = ona li pana e lipu luka luka tu wan (13) tawa jan ale tawa ona sama.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tluka\tluka\tNUM\t_\tNumType=Card\t5\tnummod\t_\t_\n7\tluka\tluka\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n8\ttu\ttu\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Card\t6\tcompound\t_\t_\n10\t(\t(\tPUNCT\t_\t_\t11\tpunct\t_\tSpaceAfter=No\n11\t13\t13\tNUM\t_\tNumType=Card\t5\tappos\t_\tSpaceAfter=No\n12\t)\t)\tPUNCT\t_\t_\t11\tpunct\t_\t_\n13\ttawa\ttawa\tADP\t_\t_\t14\tcase\t_\t_\n14\tjan\tjan\tNOUN\t_\t_\t3\tobl\t_\t_\n15\tale\tale\tDET\t_\tPronType=Tot\t14\tdet\t_\t_\n16\ttawa\ttawa\tADP\t_\t_\t17\tcase\t_\t_\n17\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tobl\t_\t_\n18\tsama\tsama\tADJ\t_\t_\t17\tamod\t_\tSpaceAfter=No\n19\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T23:38:02.698Z"
+}

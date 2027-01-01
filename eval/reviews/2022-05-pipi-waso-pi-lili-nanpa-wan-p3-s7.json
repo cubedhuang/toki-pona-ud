@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-05-pipi-waso-pi-lili-nanpa-wan-p3-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-05-pipi-waso-pi-lili-nanpa-wan-p3-s7\n# text = ni la, luka ona pi tawa waso li sama ala luka pi tawa waso lon pipi ante mute, li sama palisa pi linja suli mute.\n1\tni\tni\tPRON\t_\tPronType=Dem\t12\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\tluka\tluka\tNOUN\t_\t_\t12\tnsubj\t_\t_\n5\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t4\tnmod\t_\t_\n6\tpi\tpi\tPART\t_\t_\t7\tmark\t_\t_\n7\ttawa\ttawa\tNOUN\t_\t_\t4\tnmod\t_\t_\n8\twaso\twaso\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t12\taux\t_\t_\n10\tsama\tsama\tADP\t_\t_\t12\tcase\t_\t_\n11\tala\tala\tADV\t_\tPolarity=Neg\t10\tadvmod\t_\t_\n12\tluka\tluka\tNOUN\t_\t_\t0\troot\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\ttawa\ttawa\tNOUN\t_\t_\t12\tnmod\t_\t_\n15\twaso\twaso\tNOUN\t_\t_\t14\tnmod\t_\t_\n16\tlon\tlon\tADP\t_\t_\t17\tcase\t_\t_\n17\tpipi\tpipi\tNOUN\t_\t_\t12\tobl\t_\t_\n18\tante\tante\tADJ\t_\t_\t17\tamod\t_\t_\n19\tmute\tmute\tADJ\t_\t_\t17\tamod\t_\tSpaceAfter=No\n20\t,\t,\tPUNCT\t_\t_\t23\tpunct\t_\t_\n21\tli\tli\tAUX\t_\tMood=Ind\t23\taux\t_\t_\n22\tsama\tsama\tADP\t_\t_\t23\tcase\t_\t_\n23\tpalisa\tpalisa\tNOUN\t_\t_\t12\tconj\t_\t_\n24\tpi\tpi\tPART\t_\t_\t25\tmark\t_\t_\n25\tlinja\tlinja\tNOUN\t_\t_\t23\tnmod\t_\t_\n26\tsuli\tsuli\tADJ\t_\t_\t25\tamod\t_\t_\n27\tmute\tmute\tADJ\t_\t_\t25\tamod\t_\tSpaceAfter=No\n28\t.\t.\tPUNCT\t_\t_\t12\tpunct\t_\t_\n\n",
+	"reviewed": "2026-12-30T01:22:59.245Z"
+}

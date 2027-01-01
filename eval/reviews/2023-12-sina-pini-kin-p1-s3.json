@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-12-sina-pini-kin-p1-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-12-sina-pini-kin-p1-s3\n# text = jan ni li sona mute.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tsona\tsona\tVERB\t_\t_\t0\troot\t_\t_\n5\tmute\tmute\tADV\t_\t_\t4\tadvmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T23:38:41.017Z"
+}

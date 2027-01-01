@@ -1,0 +1,24 @@
+{
+	"sent_id": "2022-12-jan-utala-o-p1-s2",
+	"tokens": {
+		"3": {
+			"head": 4
+		},
+		"4": {
+			"deprel": "conj"
+		},
+		"5": {
+			"head": 4
+		},
+		"7": {
+			"deprel": "conj"
+		},
+		"9": {
+			"head": 1
+		}
+	},
+	"note": "kind of weird case. i think it's conj for emphasis",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-12-jan-utala-o-p1-s2\n# text = jan utala, jan utala, jan utala o!\n1\tjan\tjan\tNOUN\t_\t_\t0\troot\t_\t_\n2\tutala\tutala\tNOUN\t_\t_\t1\tnmod\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t4\tpunct\t_\t_\n4\tjan\tjan\tNOUN\t_\t_\t1\tconj\t_\t_\n5\tutala\tutala\tNOUN\t_\t_\t4\tnmod\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t7\tpunct\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t1\tconj\t_\t_\n8\tutala\tutala\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\to\to\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n10\t!\t!\tPUNCT\t_\t_\t1\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T06:42:01.724Z"
+}

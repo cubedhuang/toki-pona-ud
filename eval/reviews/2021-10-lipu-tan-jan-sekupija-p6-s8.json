@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-10-lipu-tan-jan-sekupija-p6-s8",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-10-lipu-tan-jan-sekupija-p6-s8\n# text = a jan li ken kon, li ken lukin la ni li awen la, sina awen lon.\n1\ta\ta\tINTJ\t_\t_\t17\tdiscourse\t_\t_\n2\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tken\tken\tVERB\t_\t_\t17\tadvcl\t_\t_\n5\tkon\tkon\tNOUN\t_\t_\t4\txcomp\t_\tSpaceAfter=No\n6\t,\t,\tPUNCT\t_\t_\t8\tpunct\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tken\tken\tVERB\t_\t_\t4\tconj\t_\t_\n9\tlukin\tlukin\tVERB\t_\t_\t8\txcomp\t_\t_\n10\tla\tla\tSCONJ\t_\t_\t4\tmark\t_\t_\n11\tni\tni\tPRON\t_\tPronType=Dem\t13\tnsubj\t_\t_\n12\tli\tli\tAUX\t_\tMood=Ind\t13\taux\t_\t_\n13\tawen\tawen\tVERB\t_\t_\t17\tadvcl\t_\t_\n14\tla\tla\tSCONJ\t_\t_\t13\tmark\t_\tSpaceAfter=No\n15\t,\t,\tPUNCT\t_\t_\t13\tpunct\t_\t_\n16\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t17\tnsubj\t_\t_\n17\tawen\tawen\tVERB\t_\t_\t0\troot\t_\t_\n18\tlon\tlon\tADJ\t_\t_\t17\txcomp\t_\tSpaceAfter=No\n19\t.\t.\tPUNCT\t_\t_\t17\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:23:09.684Z"
+}

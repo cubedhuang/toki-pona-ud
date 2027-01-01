@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p334-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p334-s2\n# text = sina tawa ala tomo ante.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t4\tnsubj\t_\t_\n2\ttawa\ttawa\tADP\t_\t_\t4\tcase\t_\t_\n3\tala\tala\tADV\t_\tPolarity=Neg\t2\tadvmod\t_\t_\n4\ttomo\ttomo\tNOUN\t_\t_\t0\troot\t_\t_\n5\tante\tante\tADJ\t_\t_\t4\tamod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T07:23:02.154Z"
+}

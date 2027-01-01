@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-jan-eli-li-tawa-p2-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-jan-eli-li-tawa-p2-s7\n# text = ni la kulupu pi lipu tenpo li ken kama lon.\n1\tni\tni\tPRON\t_\tPronType=Dem\t8\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tkulupu\tkulupu\tNOUN\t_\t_\t8\tnsubj\t_\t_\n4\tpi\tpi\tPART\t_\t_\t5\tmark\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t3\tnmod\t_\t_\n6\ttenpo\ttenpo\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n9\tkama\tkama\tVERB\t_\t_\t8\txcomp\t_\t_\n10\tlon\tlon\tADJ\t_\t_\t9\txcomp\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-01T21:42:28.500Z"
+}
