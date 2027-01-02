@@ -2,11 +2,11 @@
 	"sent_id": "2023-10-mi-kama-sin-p1-s2",
 	"tokens": {
 		"6": {
-			"upos": "ADJ"
+			"upos": "VERB"
 		}
 	},
 	"note": "not sure about the context but maybe 'glowing'. 'suno' could be right though",
 	"verdict": "errors",
-	"tree": "# sent_id = 2023-10-mi-kama-sin-p1-s2\n# text = tomo pi telo nasa li suno.\n1\ttomo\ttomo\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\ttelo\ttelo\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tnasa\tnasa\tADJ\t_\t_\t3\tamod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tsuno\tsuno\tADJ\t_\t_\t0\troot\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"tree": "# sent_id = 2023-10-mi-kama-sin-p1-s2\n# text = tomo pi telo nasa li suno.\n1\ttomo\ttomo\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\ttelo\ttelo\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tnasa\tnasa\tADJ\t_\t_\t3\tamod\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tsuno\tsuno\tVERB\t_\t_\t0\troot\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
 	"reviewed": "2027-01-02T00:52:05.511Z"
 }

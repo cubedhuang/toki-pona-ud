@@ -6,7 +6,8 @@ Usage: python pipeline/0_poki.py OUT_DIR POKI
 - Only texts whose `license` is CC0, public domain, MIT, CC BY or CC BY-SA are kept.
   - NC, ND, all-rights-reserved and missing licenses are dropped.
 - Markdown and HTML are reduced to plain text, and each paragraph becomes one line.
-- Footnote marks are removed, both [^1] and superscripts (soweli¹).
+- Footnote marks are removed: [^1], superscripts (soweli¹), and in the texts that have them
+  (PLAIN_FOOTNOTES) plain digits right after a word (kala.24).
 - Speaker labels at the start of a line (**jan Tepo:**, SITELEN NANPA WAN:) are removed.
 - In texts hard-wrapped at a fixed width (HARD_WRAPPED), line breaks within a paragraph are
   spaces. Elsewhere they are kept, and 1_segment.py decides whether they end a sentence.
@@ -87,6 +88,18 @@ HARD_WRAPPED = {"2022/07/sona-sin-pona-tan-jan-sewi-jojane.md"}
 HARD_BREAK = re.compile(r"[ \t]*\\?[ \t]*$", re.MULTILINE)
 # Footnote marks typed as superscripts: soweli¹, and ¹ at the start of the note.
 SUPERSCRIPT = re.compile(r"[⁰¹²³⁴-⁹]+")
+# Texts with footnote marks typed as plain digits, stuck to the word before. Listed by
+# hand, since in others such digits belong to the word (SF6, biosphere2.org). Not
+# 2021/09/o-jalan.md (jalan1.), where it would renumber a reviewed sentence.
+PLAIN_FOOTNOTES = {
+    "2022/02/nimi-namako-majuna.md",
+    "2023/02/nimi-open-pi-toki-pona.md",
+    "2023/02/tenpo-pi-mi-jan-lili-la.md",
+    "2024/08/nasin-Lanpan.md",
+    "2025/06/musi-pi-utala-telo.md",
+}
+# The digits in lape39, kala.24 and kasi!”100, but not in spad0103.
+PLAIN_FOOTNOTE = re.compile(r"(?<=[^\W\d_])([.,!?”]*)\d{1,3}(?!\d)")
 ESCAPE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|~<>\"'])")
 
 
@@ -144,6 +157,8 @@ def main():
             for n, content in enumerate(plain_paragraphs(match.group(2)), 1):
                 if name in HARD_WRAPPED:
                     content = re.sub(r"[ \t]*\n[ \t]*", " ", content)
+                if name in PLAIN_FOOTNOTES:
+                    content = PLAIN_FOOTNOTE.sub(r"\1", content)
                 record = {
                     "id": f"{name}#{n}",
                     "title": meta["title"],

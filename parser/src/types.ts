@@ -54,7 +54,7 @@ export const wordRoles = [
 	"indicative_marker", // li
 	"deontic_marker", // o
 	"vocative_marker", // o
-	"sentence_starter", // taso, anu, kin, n, a, and item numbers
+	"sentence_starter", // taso, anu, kin, n, a, te, and item numbers
 ] as const;
 
 export type WordRole = (typeof wordRoles)[number];

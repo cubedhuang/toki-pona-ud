@@ -2,6 +2,7 @@
 	"sent_id": "2024-08-nasin-Lanpan-p73-s1",
 	"tokens": {},
 	"note": "kala should be a noun. let's fix the segmenter and then fix this alongside the other gold one",
-	"verdict": "should-parse",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p73-s1\n# text = pona la mi ken moku e kala.\n1\tpona\tpona\tADV\t_\t_\t4\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t4\tnsubj\t_\t_\n4\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n5\tmoku\tmoku\tVERB\t_\t_\t4\txcomp\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tkala\tkala\tNOUN\t_\t_\t5\tobj\t_\tSpaceAfter=No\n8\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
 	"reviewed": "2027-01-02T01:42:11.962Z"
 }

@@ -32,6 +32,11 @@ const name = {
 const itemNumber = {
 	test: (token) => token.type === "word_number" && /^\p{N}/u.test(token.value),
 };
+
+// te opens a quotation: te “sina wile ala wile musi?
+const quotative = {
+	test: (token) => token.value === "te" && token.position === 0,
+};
 %}
 
 @lexer lexer
@@ -42,6 +47,7 @@ const itemNumber = {
 
 Main -> Utterance {% id %}
 Main -> ItemNumber Utterance {% makeNode("clause", 1) %}
+Main -> WordQuotative Utterance {% makeNode("clause", 1) %}
 Main -> WordExclamation:+ {% makeOptionalList("emphasized", 0) %}
 Main -> WordNo {% id %}
 Main -> WordNo Utterance {% makeNode("clause", 1) %}
@@ -244,6 +250,8 @@ WordPreposition -> %word_preposition WordEmphasis:? {% makeWord("preposition") %
 WordPrepositionSama -> "sama" {% makeWord("preposition") %}
 
 ItemNumber -> %itemNumber {% makeWord("sentence_starter") %}
+
+WordQuotative -> %quotative {% makeWord("sentence_starter") %}
 
 WordSentenceStarter -> "taso" WordEmphasis:? {% makeWord("sentence_starter") %}
 WordSentenceStarter -> "anu" WordEmphasis:? {% makeWord("sentence_starter") %}

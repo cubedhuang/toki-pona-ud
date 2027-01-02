@@ -52,6 +52,8 @@ interface Info extends Context {
 	ordinal?: boolean;
 	/** The head of a sentence that is only a phrase, like "pona." */
 	fragment?: boolean;
+	/** Such a head that is a noun though it can be an adjective (ante tenpo). */
+	thing?: boolean;
 	/** An adjective before la (pona la), which is an adverb, "fortunately". */
 	adverb?: boolean;
 	/** A head with a pi phrase of its own (kalama sin pi ante lili). */
@@ -77,6 +79,7 @@ const PI_DEGREES = new Set(["mute", "lili", "suli", "wawa"]);
 // senses an adjective is described by (pi pona lukin "good-looking", pi ike
 // sijelo).
 const GRADERS = new Set([...PI_DEGREES, "ala", "kin", "taso"]);
+const COLORS = new Set(["jelo", "laso", "loje", "pimeja", "walo"]);
 const SHAPES = new Set(["linja", "sike", "leko"]);
 const SIGHT = new Set(["lukin", "oko"]);
 const SENSES = new Set(["lukin", "oko", "kute", "pilin", "sijelo"]);
@@ -99,6 +102,7 @@ const STARTERS: Record<string, { deprel: string; upos: string }> = {
 	taso: { deprel: "cc", upos: "CCONJ" },
 	anu: { deprel: "cc", upos: "CCONJ" },
 	kin: { deprel: "advmod", upos: "ADV" },
+	te: { deprel: "mark", upos: "SCONJ" },
 };
 
 /**
@@ -240,7 +244,9 @@ function analyze(tree: Tree): {
 		top = top.children[top.head!]!;
 	}
 	if (top.type === "phrase" && top.label === "subject") {
-		info.get(root)!.fragment = true;
+		const i = info.get(root)!;
+		i.fragment = true;
+		if (namesThing(top)) i.thing = true;
 	}
 	markKinds(info);
 	info.get(root)!.deprel = "root";
@@ -416,6 +422,10 @@ function tagWords(
 		if (!["NOUN", "PROPN"].includes(resolve(head))) continue;
 		info.get(first)!.mention = true;
 		for (const word of rest) info.get(word)!.head = first;
+	}
+	for (const [nanpa, word] of ordinalWords(info)) {
+		if (["NOUN", "PROPN", "PRON"].includes(resolve(info.get(nanpa)!.head!)))
+			info.get(word)!.head = nanpa;
 	}
 	function resolve(word: Word): string {
 		const known = upos.get(word);
@@ -1071,6 +1081,25 @@ function quotedPhrases(
 	});
 }
 
+/**
+ * nanpa and the open or pini right after it, where both modify the same word.
+ * Together they are like an ordinal number: tenpo nanpa pini "the last time",
+ * like tenpo nanpa wan "the first time".
+ */
+function ordinalWords(info: Analysis): [Word, Word][] {
+	const at = new Map([...info.keys()].map((w) => [w.position, w]));
+	return [...info].flatMap(([word, i]): [Word, Word][] => {
+		const nanpa = at.get(word.position - 1);
+		return ["open", "pini"].includes(word.lower) &&
+			nanpa?.lower === "nanpa" &&
+			i.slot === "modifier" &&
+			info.get(nanpa)!.slot === "modifier" &&
+			info.get(nanpa)!.head === i.head
+			? [[nanpa, word]]
+			: [];
+	});
+}
+
 function mentionUpos(word: Word): string {
 	const text = word.lower;
 	if (word.name) return "PROPN";
@@ -1115,6 +1144,40 @@ function gradesNoun(phrase: Tree): boolean {
 		// counts things: pi kule ale "of all colors".
 		if (adjective && (text === "ale" || text === "ali")) return false;
 		return !(adjective && SENSES.has(text));
+	});
+}
+
+/**
+ * Whether `phrase`, a whole sentence, names a thing although its head is an
+ * adjective: with a modifier that would be a noun or pronoun on a noun (ante
+ * tenpo "change of time", mute pi tenpo mun). Not after punctuation (pona, mi
+ * lon tomo), or for prepositions (pona tawa sina "goodbye"), numbers (mute
+ * luka), or colors, which a noun makes more exact: laso kasi "plant green".
+ */
+function namesThing(phrase: Tree): boolean {
+	const head = headWord(phrase);
+	if (
+		COLORS.has(head.lower) ||
+		["ala", "ale", "ali", "lon"].includes(head.lower)
+	)
+		return false;
+	const all = words(phrase);
+	if (all.slice(0, -1).some((w) => w.punctuated)) return false;
+	if (all.some((w) => w !== head && prepositions.has(w.lower))) return false;
+	return phraseModifiers(phrase).some((modifier) => {
+		const word = headWord(modifier);
+		return (
+			word.role === "content" &&
+			!word.name &&
+			!isNumberWord(word) &&
+			// ken sona "can know" is a preverb and its verb.
+			!(
+				modifier.type === "word" &&
+				hasClass(head.lower, "PRE-VERB") &&
+				hasClass(word.lower, "VERB")
+			) &&
+			["NOUN", "PRON"].includes(modifierUpos(word, "NOUN", false, false))
+		);
 	});
 }
 
@@ -1457,7 +1520,10 @@ function uposOf(word: Word, info: Info): string {
 	// A name can be a sentence, like a title or an entry in a list: Kowinta.
 	if (info.fragment && isUnknownName(word)) return "PROPN";
 	// Alone, a word is tagged by its first sense: pona. is ADJ, jan. NOUN.
-	if (info.fragment && classesOf(text)[0] === "ADJECTIVE") return "ADJ";
+	// With a noun modifying it, it's a noun too: ante tenpo "change of time".
+	if (info.fragment && !info.thing && classesOf(text)[0] === "ADJECTIVE") {
+		return "ADJ";
+	}
 	return "NOUN";
 }
 
@@ -1709,6 +1775,18 @@ function attachPunctuation(tokens: UDToken[]) {
 		while (i >= 0 && i < n && isPunct(i)) i += step;
 		return i >= 0 && i < n ? i : undefined;
 	};
+	// Whether only an item number or te, and punctuation, come before `p`.
+	const onlyOpens = (p: number) =>
+		tokens
+			.slice(0, p)
+			.every(
+				(t, i) =>
+					isPunct(i) ||
+					(parent(i) === root &&
+						(t.deprel === "discourse"
+							? isDigits(t.form)
+							: t.deprel === "mark" && t.lemma === "te")),
+			);
 	// The preferred head or the nearest of its ancestors that doesn't cross
 	// an arc, otherwise the words next to the mark and their ancestors.
 	const attach = (p: number, head: number) => {
@@ -1759,6 +1837,12 @@ function attachPunctuation(tokens: UDToken[]) {
 		const left = neighbor(p, -1);
 		const right = neighbor(p, 1);
 		if (left === undefined || right === undefined) {
+			attach(p, root);
+			continue;
+		}
+		// An opening mark after an item number or te encloses the sentence,
+		// even if it's closed in a later one: 19 ‘jan ni li mije lili sina…
+		if (tokens[p]!.form in PAIRS && onlyOpens(p)) {
 			attach(p, root);
 			continue;
 		}
