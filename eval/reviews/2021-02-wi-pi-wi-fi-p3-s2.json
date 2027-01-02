@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-wi-pi-wi-fi-p3-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-wi-pi-wi-fi-p3-s2\n# text = tan ni la, ona li ken ala pakala e sijelo sina.\n1\ttan\ttan\tADP\t_\t_\t2\tcase\t_\t_\n2\tni\tni\tPRON\t_\tPronType=Dem\t7\tobl\t_\t_\n3\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n5\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t7\tnsubj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n8\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\t_\n9\tpakala\tpakala\tVERB\t_\t_\t7\txcomp\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tsijelo\tsijelo\tNOUN\t_\t_\t9\tobj\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t11\tnmod\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:00:29.054Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-02-jan-mun-en-nasin-waso-p66-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-02-jan-mun-en-nasin-waso-p66-s2\n# text = ken la mi o pana e linja tawa kulupu ni pi sitelen tawa lon kalama sin ni.\n1\tken\tken\tADV\t_\t_\t5\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t5\tnsubj\t_\t_\n4\to\to\tAUX\t_\tMood=Opt\t5\taux\t_\t_\n5\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tlinja\tlinja\tNOUN\t_\t_\t5\tobj\t_\t_\n8\ttawa\ttawa\tADP\t_\t_\t9\tcase\t_\t_\n9\tkulupu\tkulupu\tNOUN\t_\t_\t5\tobl\t_\t_\n10\tni\tni\tDET\t_\tPronType=Dem\t9\tdet\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\tsitelen\tsitelen\tNOUN\t_\t_\t9\tnmod\t_\t_\n13\ttawa\ttawa\tNOUN\t_\t_\t12\tnmod\t_\t_\n14\tlon\tlon\tADP\t_\t_\t15\tcase\t_\t_\n15\tkalama\tkalama\tNOUN\t_\t_\t5\tobl\t_\t_\n16\tsin\tsin\tADJ\t_\t_\t15\tamod\t_\t_\n17\tni\tni\tDET\t_\tPronType=Dem\t15\tdet\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T02:55:30.266Z"
+}

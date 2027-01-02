@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-01-pilin-pona-lili-p8-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-01-pilin-pona-lili-p8-s2\n# text = tenpo pona la, jan li lukin ala lukin e mi?\n1\ttenpo\ttenpo\tNOUN\t_\t_\t7\tobl\t_\t_\n2\tpona\tpona\tADJ\t_\t_\t1\tamod\t_\t_\n3\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n5\tjan\tjan\tNOUN\t_\t_\t7\tnsubj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n8\tala\tala\tADV\t_\tPolarity=Neg\t7\tadvmod\t_\t_\n9\tlukin\tlukin\tVERB\t_\t_\t7\tconj\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tobj\t_\tSpaceAfter=No\n12\t?\t?\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:15:12.951Z"
+}

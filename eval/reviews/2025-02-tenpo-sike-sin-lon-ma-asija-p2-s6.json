@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-02-tenpo-sike-sin-lon-ma-asija-p2-s6",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-02-tenpo-sike-sin-lon-ma-asija-p2-s6\n# text = ma pi nasin sewi Isilan la jan li kepeken e nasin tenpo pi sike mun.\n1\tma\tma\tNOUN\t_\t_\t9\tobl\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tnasin\tnasin\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tsewi\tsewi\tADJ\t_\t_\t3\tamod\t_\t_\n5\tIsilan\tIsilan\tPROPN\t_\t_\t3\tcompound\t_\t_\n6\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t9\tnsubj\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\tkepeken\tkepeken\tVERB\t_\t_\t0\troot\t_\t_\n10\te\te\tADP\t_\t_\t11\tcase\t_\t_\n11\tnasin\tnasin\tNOUN\t_\t_\t9\tobj\t_\t_\n12\ttenpo\ttenpo\tNOUN\t_\t_\t11\tnmod\t_\t_\n13\tpi\tpi\tPART\t_\t_\t14\tmark\t_\t_\n14\tsike\tsike\tNOUN\t_\t_\t11\tnmod\t_\t_\n15\tmun\tmun\tNOUN\t_\t_\t14\tnmod\t_\tSpaceAfter=No\n16\t.\t.\tPUNCT\t_\t_\t9\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:19:49.959Z"
+}

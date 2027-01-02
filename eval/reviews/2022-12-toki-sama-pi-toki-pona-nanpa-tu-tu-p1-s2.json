@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-12-toki-sama-pi-toki-pona-nanpa-tu-tu-p1-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-12-toki-sama-pi-toki-pona-nanpa-tu-tu-p1-s2\n# text = mi pana e sona ni lon tenpo pini.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tsona\tsona\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n6\tlon\tlon\tADP\t_\t_\t7\tcase\t_\t_\n7\ttenpo\ttenpo\tNOUN\t_\t_\t2\tobl\t_\t_\n8\tpini\tpini\tADJ\t_\t_\t7\tamod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:15:48.762Z"
+}

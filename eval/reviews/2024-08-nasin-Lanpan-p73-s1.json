@@ -1,0 +1,7 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p73-s1",
+	"tokens": {},
+	"note": "kala should be a noun. let's fix the segmenter and then fix this alongside the other gold one",
+	"verdict": "should-parse",
+	"reviewed": "2027-01-02T01:42:11.962Z"
+}

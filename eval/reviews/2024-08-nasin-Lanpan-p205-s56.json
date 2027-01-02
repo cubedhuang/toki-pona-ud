@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p205-s56",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p205-s56\n# text = mama seli o weka sama.\n1\tmama\tmama\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tseli\tseli\tADJ\t_\t_\t1\tamod\t_\t_\n3\to\to\tAUX\t_\tMood=Opt\t4\taux\t_\t_\n4\tweka\tweka\tADJ\t_\t_\t0\troot\t_\t_\n5\tsama\tsama\tADV\t_\t_\t4\tadvmod\t_\tSpaceAfter=No\n6\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:20:11.255Z"
+}

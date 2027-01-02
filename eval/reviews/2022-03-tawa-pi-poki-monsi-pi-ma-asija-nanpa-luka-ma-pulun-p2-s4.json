@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-03-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-ma-pulun-p2-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-03-tawa-pi-poki-monsi-pi-ma-asija-nanpa-luka-ma-pulun-p2-s4\n# text = jan pi ma ni li pona li suwi mute mute.\n1\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\tpi\tpi\tPART\t_\t_\t3\tmark\t_\t_\n3\tma\tma\tNOUN\t_\t_\t1\tnmod\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tpona\tpona\tADJ\t_\t_\t0\troot\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tsuwi\tsuwi\tADJ\t_\t_\t6\tconj\t_\t_\n9\tmute\tmute\tADV\t_\t_\t8\tadvmod\t_\t_\n10\tmute\tmute\tADV\t_\t_\t8\tadvmod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:26:59.342Z"
+}

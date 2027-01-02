@@ -1,0 +1,8 @@
+{
+	"sent_id": "2020-10-ante-toki-tawa-musi-pi-sitelen-tawa-p19-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2020-10-ante-toki-tawa-musi-pi-sitelen-tawa-p19-s3\n# text = ilo musi li lawa e jan musi 3 ante.\n1\tilo\tilo\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tmusi\tmusi\tADJ\t_\t_\t1\tamod\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tlawa\tlawa\tVERB\t_\t_\t0\troot\t_\t_\n5\te\te\tADP\t_\t_\t6\tcase\t_\t_\n6\tjan\tjan\tNOUN\t_\t_\t4\tobj\t_\t_\n7\tmusi\tmusi\tADJ\t_\t_\t6\tamod\t_\t_\n8\t3\t3\tNUM\t_\tNumType=Card\t6\tnummod\t_\t_\n9\tante\tante\tADJ\t_\t_\t6\tamod\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:14:59.352Z"
+}

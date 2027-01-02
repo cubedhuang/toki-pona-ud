@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p335-s28",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p335-s28\n# text = o lukin e ijo lipu ale anu ijo lipu ala!\n1\to\to\tAUX\t_\tMood=Imp\t2\taux\t_\t_\n2\tlukin\tlukin\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tijo\tijo\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tlipu\tlipu\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\tale\tale\tDET\t_\tPronType=Tot\t4\tdet\t_\t_\n7\tanu\tanu\tCCONJ\t_\t_\t8\tcc\t_\t_\n8\tijo\tijo\tNOUN\t_\t_\t4\tconj\t_\t_\n9\tlipu\tlipu\tNOUN\t_\t_\t8\tnmod\t_\t_\n10\tala\tala\tDET\t_\tPronType=Neg\t8\tdet\t_\tSpaceAfter=No\n11\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T00:51:32.289Z"
+}

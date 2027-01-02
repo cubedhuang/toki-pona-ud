@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-06-seme-telo-li-supa-ala-p4-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-06-seme-telo-li-supa-ala-p4-s2\n# text = mi luka e kili la kasi li pana e kili tawa luka mi.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tluka\tluka\tVERB\t_\t_\t8\tadvcl\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tkili\tkili\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\t_\n6\tkasi\tkasi\tNOUN\t_\t_\t8\tnsubj\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tpana\tpana\tVERB\t_\t_\t0\troot\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tkili\tkili\tNOUN\t_\t_\t8\tobj\t_\t_\n11\ttawa\ttawa\tADP\t_\t_\t12\tcase\t_\t_\n12\tluka\tluka\tNOUN\t_\t_\t8\tobl\t_\t_\n13\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t12\tnmod\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:23:28.651Z"
+}

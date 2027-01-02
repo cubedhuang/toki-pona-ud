@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p140-s25",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p140-s25\n# text = 28 mama mije o sewi e nimi sina.’\n1\t28\t28\tNUM\t_\tNumType=Card\t5\tdiscourse\t_\t_\n2\tmama\tmama\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tmije\tmije\tADJ\t_\t_\t2\tamod\t_\t_\n4\to\to\tAUX\t_\tMood=Opt\t5\taux\t_\t_\n5\tsewi\tsewi\tVERB\t_\t_\t0\troot\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tnimi\tnimi\tNOUN\t_\t_\t5\tobj\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t7\tnmod\t_\tSpaceAfter=No\n9\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n10\t’\t’\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:20:04.578Z"
+}

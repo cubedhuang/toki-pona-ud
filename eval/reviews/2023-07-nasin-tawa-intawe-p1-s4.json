@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-nasin-tawa-intawe-p1-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-nasin-tawa-intawe-p1-s4\n# text = ona li lape li suno seli e selo ona li moku.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tlape\tlape\tVERB\t_\t_\t0\troot\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tsuno\tsuno\tVERB\t_\t_\t3\tconj\t_\t_\n6\tseli\tseli\tADV\t_\t_\t5\tadvmod\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tselo\tselo\tNOUN\t_\t_\t5\tobj\t_\t_\n9\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t8\tnmod\t_\t_\n10\tli\tli\tAUX\t_\tMood=Ind\t11\taux\t_\t_\n11\tmoku\tmoku\tVERB\t_\t_\t3\tconj\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:26:34.079Z"
+}

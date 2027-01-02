@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p7-s27",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p7-s27\n# text = sina ante la, sina pini e lukin sina tawa lipu ni.\n1\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnsubj\t_\t_\n2\tante\tante\tADJ\t_\t_\t6\tadvcl\t_\t_\n3\tla\tla\tSCONJ\t_\t_\t2\tmark\t_\tSpaceAfter=No\n4\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n5\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tnsubj\t_\t_\n6\tpini\tpini\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tlukin\tlukin\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t8\tnmod\t_\t_\n10\ttawa\ttawa\tADP\t_\t_\t11\tcase\t_\t_\n11\tlipu\tlipu\tNOUN\t_\t_\t6\tobl\t_\t_\n12\tni\tni\tDET\t_\tPronType=Dem\t11\tdet\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:20:16.643Z"
+}

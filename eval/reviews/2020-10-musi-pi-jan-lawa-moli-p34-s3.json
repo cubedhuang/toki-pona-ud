@@ -1,0 +1,8 @@
+{
+	"sent_id": "2020-10-musi-pi-jan-lawa-moli-p34-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2020-10-musi-pi-jan-lawa-moli-p34-s3\n# text = ona li ken tawa ma mute lon nasin ni.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\tma\tma\tNOUN\t_\t_\t3\txcomp\t_\t_\n6\tmute\tmute\tADJ\t_\t_\t5\tamod\t_\t_\n7\tlon\tlon\tADP\t_\t_\t8\tcase\t_\t_\n8\tnasin\tnasin\tNOUN\t_\t_\t5\tobl\t_\t_\n9\tni\tni\tDET\t_\tPronType=Dem\t8\tdet\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:41:25.011Z"
+}

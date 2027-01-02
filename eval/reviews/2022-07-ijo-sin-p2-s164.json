@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-ijo-sin-p2-s164",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-ijo-sin-p2-s164\n# text = ken la sina tawa tenpo kulupu ni li wile kama sona e jan Sonja e mi la sina ken ni!\n1\tken\tken\tADV\t_\t_\t19\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t5\tnsubj\t_\t_\n4\ttawa\ttawa\tADP\t_\t_\t5\tcase\t_\t_\n5\ttenpo\ttenpo\tNOUN\t_\t_\t19\tadvcl\t_\t_\n6\tkulupu\tkulupu\tNOUN\t_\t_\t5\tnmod\t_\t_\n7\tni\tni\tDET\t_\tPronType=Dem\t5\tdet\t_\t_\n8\tli\tli\tAUX\t_\tMood=Ind\t9\taux\t_\t_\n9\twile\twile\tVERB\t_\t_\t5\tconj\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t9\txcomp\t_\t_\n11\tsona\tsona\tVERB\t_\t_\t10\txcomp\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tjan\tjan\tNOUN\t_\t_\t11\tobj\t_\t_\n14\tSonja\tSonja\tPROPN\t_\t_\t13\tcompound\t_\t_\n15\te\te\tADP\t_\t_\t16\tcase\t_\t_\n16\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t13\tconj\t_\t_\n17\tla\tla\tSCONJ\t_\t_\t5\tmark\t_\t_\n18\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t19\tnsubj\t_\t_\n19\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n20\tni\tni\tPRON\t_\tPronType=Dem\t19\txcomp\t_\tSpaceAfter=No\n21\t!\t!\tPUNCT\t_\t_\t19\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:15:32.847Z"
+}

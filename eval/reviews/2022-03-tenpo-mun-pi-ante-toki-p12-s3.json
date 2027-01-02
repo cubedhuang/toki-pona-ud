@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-03-tenpo-mun-pi-ante-toki-p12-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-03-tenpo-mun-pi-ante-toki-p12-s3\n# text = ilo li wile toki pona la, ona li wile sona e toki pona kepeken pona, li wile e toki pona mute a.\n1\tilo\tilo\tNOUN\t_\t_\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\twile\twile\tVERB\t_\t_\t10\tadvcl\t_\t_\n4\ttoki\ttoki\tVERB\t_\t_\t3\txcomp\t_\t_\n5\tpona\tpona\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tla\tla\tSCONJ\t_\t_\t3\tmark\t_\tSpaceAfter=No\n7\t,\t,\tPUNCT\t_\t_\t3\tpunct\t_\t_\n8\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t10\tnsubj\t_\t_\n9\tli\tli\tAUX\t_\tMood=Ind\t10\taux\t_\t_\n10\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n11\tsona\tsona\tVERB\t_\t_\t10\txcomp\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\ttoki\ttoki\tNOUN\t_\t_\t11\tobj\t_\t_\n14\tpona\tpona\tADJ\t_\t_\t13\tamod\t_\t_\n15\tkepeken\tkepeken\tADP\t_\t_\t16\tcase\t_\t_\n16\tpona\tpona\tNOUN\t_\t_\t11\tobl\t_\tSpaceAfter=No\n17\t,\t,\tPUNCT\t_\t_\t19\tpunct\t_\t_\n18\tli\tli\tAUX\t_\tMood=Ind\t19\taux\t_\t_\n19\twile\twile\tVERB\t_\t_\t10\tconj\t_\t_\n20\te\te\tADP\t_\t_\t21\tcase\t_\t_\n21\ttoki\ttoki\tNOUN\t_\t_\t19\tobj\t_\t_\n22\tpona\tpona\tADJ\t_\t_\t21\tamod\t_\t_\n23\tmute\tmute\tADJ\t_\t_\t21\tamod\t_\t_\n24\ta\ta\tPART\t_\t_\t10\tdiscourse\t_\tSpaceAfter=No\n25\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:21:46.692Z"
+}

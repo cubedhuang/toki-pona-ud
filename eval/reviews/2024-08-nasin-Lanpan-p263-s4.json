@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p263-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p263-s4\n# text = jan Apeja li tawa weka e jan pona e sona ken e kulupu e lawa pilin pona tan nasin olin ala.\n1\tjan\tjan\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tApeja\tApeja\tPROPN\t_\t_\t1\tcompound\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\ttawa\ttawa\tVERB\t_\t_\t0\troot\t_\t_\n5\tweka\tweka\tADV\t_\t_\t4\tadvmod\t_\t_\n6\te\te\tADP\t_\t_\t7\tcase\t_\t_\n7\tjan\tjan\tNOUN\t_\t_\t4\tobj\t_\t_\n8\tpona\tpona\tADJ\t_\t_\t7\tamod\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tsona\tsona\tNOUN\t_\t_\t7\tconj\t_\t_\n11\tken\tken\tADJ\t_\t_\t10\tamod\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tkulupu\tkulupu\tNOUN\t_\t_\t7\tconj\t_\t_\n14\te\te\tADP\t_\t_\t15\tcase\t_\t_\n15\tlawa\tlawa\tNOUN\t_\t_\t7\tconj\t_\t_\n16\tpilin\tpilin\tNOUN\t_\t_\t15\tnmod\t_\t_\n17\tpona\tpona\tADJ\t_\t_\t15\tamod\t_\t_\n18\ttan\ttan\tADP\t_\t_\t19\tcase\t_\t_\n19\tnasin\tnasin\tNOUN\t_\t_\t4\tobl\t_\t_\n20\tolin\tolin\tNOUN\t_\t_\t19\tnmod\t_\t_\n21\tala\tala\tDET\t_\tPronType=Neg\t19\tdet\t_\tSpaceAfter=No\n22\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:26:41.737Z"
+}

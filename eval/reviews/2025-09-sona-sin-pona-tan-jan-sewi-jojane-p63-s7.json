@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p63-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p63-s7\n# text = (ona li lon poka ni:\n1\t(\t(\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n2\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnsubj\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n4\tlon\tlon\tADP\t_\t_\t5\tcase\t_\t_\n5\tpoka\tpoka\tNOUN\t_\t_\t0\troot\t_\t_\n6\tni\tni\tDET\t_\tPronType=Dem\t5\tdet\t_\tSpaceAfter=No\n7\t:\t:\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:41:33.448Z"
+}

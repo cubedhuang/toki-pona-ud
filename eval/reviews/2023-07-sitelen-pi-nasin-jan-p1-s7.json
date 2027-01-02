@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-07-sitelen-pi-nasin-jan-p1-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-07-sitelen-pi-nasin-jan-p1-s7\n# text = leko ni li kule ante li sama nasin jan ante.\n1\tleko\tleko\tNOUN\t_\t_\t4\tnsubj\t_\t_\n2\tni\tni\tDET\t_\tPronType=Dem\t1\tdet\t_\t_\n3\tli\tli\tAUX\t_\tMood=Ind\t4\taux\t_\t_\n4\tkule\tkule\tADJ\t_\t_\t0\troot\t_\t_\n5\tante\tante\tADV\t_\t_\t4\tadvmod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n7\tsama\tsama\tADP\t_\t_\t8\tcase\t_\t_\n8\tnasin\tnasin\tNOUN\t_\t_\t4\tconj\t_\t_\n9\tjan\tjan\tNOUN\t_\t_\t8\tnmod\t_\t_\n10\tante\tante\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t4\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:21:05.699Z"
+}

@@ -1,0 +1,16 @@
+{
+	"sent_id": "2022-02-nasin-iso-p197-s1",
+	"tokens": {
+		"2": {
+			"upos": "NOUN"
+		},
+		"3": {
+			"deprel": "nmod",
+			"upos": "NOUN"
+		}
+	},
+	"note": "changes through time? could a general rule be \"if this modifier would have been an nmod on a noun make the adj a noun\" or nah",
+	"verdict": "errors",
+	"tree": "# sent_id = 2022-02-nasin-iso-p197-s1\n# text = [ante tenpo]\n1\t[\t[\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n2\tante\tante\tNOUN\t_\t_\t0\troot\t_\t_\n3\ttenpo\ttenpo\tNOUN\t_\t_\t2\tnmod\t_\tSpaceAfter=No\n4\t]\t]\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:14:42.402Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2020-11-lipu-nasin-pi-musi-lisi-masan-p50-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2020-11-lipu-nasin-pi-musi-lisi-masan-p50-s2\n# text = \"kulupu nasin\" li jo e ijo musi 3 pi kule sama, pi nanpa poka.\n1\t\"\t\"\tPUNCT\t_\t_\t2\tpunct\t_\tSpaceAfter=No\n2\tkulupu\tkulupu\tNOUN\t_\t_\t6\tnsubj\t_\t_\n3\tnasin\tnasin\tNOUN\t_\t_\t2\tnmod\t_\tSpaceAfter=No\n4\t\"\t\"\tPUNCT\t_\t_\t2\tpunct\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tjo\tjo\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tijo\tijo\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tmusi\tmusi\tADJ\t_\t_\t8\tamod\t_\t_\n10\t3\t3\tNUM\t_\tNumType=Card\t8\tnummod\t_\t_\n11\tpi\tpi\tPART\t_\t_\t12\tmark\t_\t_\n12\tkule\tkule\tNOUN\t_\t_\t8\tnmod\t_\t_\n13\tsama\tsama\tADJ\t_\t_\t12\tamod\t_\tSpaceAfter=No\n14\t,\t,\tPUNCT\t_\t_\t13\tpunct\t_\t_\n15\tpi\tpi\tPART\t_\t_\t16\tmark\t_\t_\n16\tnanpa\tnanpa\tNOUN\t_\t_\t12\tnmod\t_\t_\n17\tpoka\tpoka\tADJ\t_\t_\t16\tamod\t_\tSpaceAfter=No\n18\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:26:27.279Z"
+}

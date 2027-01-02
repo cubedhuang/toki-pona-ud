@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-02-tenpo-sike-tu-p2-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-02-tenpo-sike-tu-p2-s7\n# text = mi ante e ma lon poka pi kulupu ni.\n1\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t2\tnsubj\t_\t_\n2\tante\tante\tVERB\t_\t_\t0\troot\t_\t_\n3\te\te\tADP\t_\t_\t4\tcase\t_\t_\n4\tma\tma\tNOUN\t_\t_\t2\tobj\t_\t_\n5\tlon\tlon\tADP\t_\t_\t6\tcase\t_\t_\n6\tpoka\tpoka\tNOUN\t_\t_\t2\tobl\t_\t_\n7\tpi\tpi\tPART\t_\t_\t8\tmark\t_\t_\n8\tkulupu\tkulupu\tNOUN\t_\t_\t6\tnmod\t_\t_\n9\tni\tni\tDET\t_\tPronType=Dem\t8\tdet\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t2\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:00:36.296Z"
+}

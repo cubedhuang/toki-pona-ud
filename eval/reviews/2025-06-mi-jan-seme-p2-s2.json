@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-06-mi-jan-seme-p2-s2",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-06-mi-jan-seme-p2-s2\n# text = taso la, kon wan li wawa nanpa wan lon jan.\n1\ttaso\ttaso\tADV\t_\t_\t7\tobl\t_\t_\n2\tla\tla\tADP\t_\t_\t1\tcase\t_\tSpaceAfter=No\n3\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n4\tkon\tkon\tNOUN\t_\t_\t7\tnsubj\t_\t_\n5\twan\twan\tNUM\t_\tNumType=Card\t4\tnummod\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\twawa\twawa\tADJ\t_\t_\t0\troot\t_\t_\n8\tnanpa\tnanpa\tNOUN\t_\t_\t7\tnmod\t_\t_\n9\twan\twan\tNUM\t_\tNumType=Ord\t8\tnummod\t_\t_\n10\tlon\tlon\tADP\t_\t_\t11\tcase\t_\t_\n11\tjan\tjan\tNOUN\t_\t_\t7\tobl\t_\tSpaceAfter=No\n12\t.\t.\tPUNCT\t_\t_\t7\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:41:18.855Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2021-02-ijo-lon-pi-lon-ala-p2-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2021-02-ijo-lon-pi-lon-ala-p2-s9\n# text = tawa sona pi nasin sona ni la, o kama sona e nasin sona pi tenpo mute:\n1\ttawa\ttawa\tADP\t_\t_\t2\tcase\t_\t_\n2\tsona\tsona\tNOUN\t_\t_\t10\tobl\t_\t_\n3\tpi\tpi\tPART\t_\t_\t4\tmark\t_\t_\n4\tnasin\tnasin\tNOUN\t_\t_\t2\tnmod\t_\t_\n5\tsona\tsona\tNOUN\t_\t_\t4\tnmod\t_\t_\n6\tni\tni\tDET\t_\tPronType=Dem\t4\tdet\t_\t_\n7\tla\tla\tADP\t_\t_\t2\tcase\t_\tSpaceAfter=No\n8\t,\t,\tPUNCT\t_\t_\t2\tpunct\t_\t_\n9\to\to\tAUX\t_\tMood=Imp\t10\taux\t_\t_\n10\tkama\tkama\tVERB\t_\t_\t0\troot\t_\t_\n11\tsona\tsona\tVERB\t_\t_\t10\txcomp\t_\t_\n12\te\te\tADP\t_\t_\t13\tcase\t_\t_\n13\tnasin\tnasin\tNOUN\t_\t_\t11\tobj\t_\t_\n14\tsona\tsona\tNOUN\t_\t_\t13\tnmod\t_\t_\n15\tpi\tpi\tPART\t_\t_\t16\tmark\t_\t_\n16\ttenpo\ttenpo\tNOUN\t_\t_\t13\tnmod\t_\t_\n17\tmute\tmute\tADJ\t_\t_\t16\tamod\t_\tSpaceAfter=No\n18\t:\t:\tPUNCT\t_\t_\t10\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:20:33.811Z"
+}

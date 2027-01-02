@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p23-s3",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-waso-sona-Ukami-en-monsuta-pi-kiwen-pimeja-p23-s3\n# text = ona li sike e lukin ona li lukin e soweli ale lon tomo.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\tsike\tsike\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tlukin\tlukin\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t5\tnmod\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\tlukin\tlukin\tVERB\t_\t_\t3\tconj\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tsoweli\tsoweli\tNOUN\t_\t_\t8\tobj\t_\t_\n11\tale\tale\tDET\t_\tPronType=Tot\t10\tdet\t_\t_\n12\tlon\tlon\tADP\t_\t_\t13\tcase\t_\t_\n13\ttomo\ttomo\tNOUN\t_\t_\t8\tobl\t_\tSpaceAfter=No\n14\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:20:52.005Z"
+}

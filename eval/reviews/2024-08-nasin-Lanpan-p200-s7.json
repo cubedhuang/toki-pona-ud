@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-08-nasin-Lanpan-p200-s7",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2024-08-nasin-Lanpan-p200-s7\n# text = nimi “kin” li suli e kon nimi poka.\n1\tnimi\tnimi\tNOUN\t_\t_\t6\tnsubj\t_\t_\n2\t“\t“\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n3\tkin\tkin\tNOUN\t_\t_\t1\tappos\t_\tSpaceAfter=No\n4\t”\t”\tPUNCT\t_\t_\t3\tpunct\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tsuli\tsuli\tVERB\t_\t_\t0\troot\t_\t_\n7\te\te\tADP\t_\t_\t8\tcase\t_\t_\n8\tkon\tkon\tNOUN\t_\t_\t6\tobj\t_\t_\n9\tnimi\tnimi\tNOUN\t_\t_\t8\tnmod\t_\t_\n10\tpoka\tpoka\tADJ\t_\t_\t8\tamod\t_\tSpaceAfter=No\n11\t.\t.\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:26:29.926Z"
+}

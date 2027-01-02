@@ -1,0 +1,8 @@
+{
+	"sent_id": "2023-08-nasi-p347-s4",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2023-08-nasi-p347-s4\n# text = ona li alasa e supa li tawa e mi.\n1\tona\tona\tPRON\t_\tPerson=3|PronType=Prs\t3\tnsubj\t_\t_\n2\tli\tli\tAUX\t_\tMood=Ind\t3\taux\t_\t_\n3\talasa\talasa\tVERB\t_\t_\t0\troot\t_\t_\n4\te\te\tADP\t_\t_\t5\tcase\t_\t_\n5\tsupa\tsupa\tNOUN\t_\t_\t3\tobj\t_\t_\n6\tli\tli\tAUX\t_\tMood=Ind\t7\taux\t_\t_\n7\ttawa\ttawa\tVERB\t_\t_\t3\tconj\t_\t_\n8\te\te\tADP\t_\t_\t9\tcase\t_\t_\n9\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t7\tobj\t_\tSpaceAfter=No\n10\t.\t.\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:27:05.780Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-07-ijo-sin-p2-s34",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-07-ijo-sin-p2-s34\n# text = a, kin la kulupu Kuko li wile ala pona tawa sina.\n1\ta\ta\tINTJ\t_\t_\t8\tdiscourse\t_\tSpaceAfter=No\n2\t,\t,\tPUNCT\t_\t_\t1\tpunct\t_\t_\n3\tkin\tkin\tADV\t_\t_\t8\tobl\t_\t_\n4\tla\tla\tADP\t_\t_\t3\tcase\t_\t_\n5\tkulupu\tkulupu\tNOUN\t_\t_\t8\tnsubj\t_\t_\n6\tKuko\tKuko\tPROPN\t_\t_\t5\tcompound\t_\t_\n7\tli\tli\tAUX\t_\tMood=Ind\t8\taux\t_\t_\n8\twile\twile\tVERB\t_\t_\t0\troot\t_\t_\n9\tala\tala\tADV\t_\tPolarity=Neg\t8\tadvmod\t_\t_\n10\tpona\tpona\tADJ\t_\t_\t8\txcomp\t_\t_\n11\ttawa\ttawa\tADP\t_\t_\t12\tcase\t_\t_\n12\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t10\tobl\t_\tSpaceAfter=No\n13\t.\t.\tPUNCT\t_\t_\t8\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T00:52:13.461Z"
+}

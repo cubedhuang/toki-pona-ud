@@ -1,0 +1,8 @@
+{
+	"sent_id": "2025-09-sona-sin-pona-tan-jan-sewi-jojane-p110-s9",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2025-09-sona-sin-pona-tan-jan-sewi-jojane-p110-s9\n# text = 19 ‘jan ni li mije lili sina anu seme?\n1\t19\t19\tNUM\t_\tNumType=Card\t6\tdiscourse\t_\t_\n2\t‘\t‘\tPUNCT\t_\t_\t1\tpunct\t_\tSpaceAfter=No\n3\tjan\tjan\tNOUN\t_\t_\t6\tnsubj\t_\t_\n4\tni\tni\tDET\t_\tPronType=Dem\t3\tdet\t_\t_\n5\tli\tli\tAUX\t_\tMood=Ind\t6\taux\t_\t_\n6\tmije\tmije\tNOUN\t_\t_\t0\troot\t_\t_\n7\tlili\tlili\tADJ\t_\t_\t6\tamod\t_\t_\n8\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t6\tnmod\t_\t_\n9\tanu\tanu\tCCONJ\t_\t_\t10\tcc\t_\t_\n10\tseme\tseme\tPRON\t_\tPronType=Int\t6\tconj\t_\tSpaceAfter=No\n11\t?\t?\tPUNCT\t_\t_\t6\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T03:21:48.835Z"
+}

@@ -1,0 +1,8 @@
+{
+	"sent_id": "2022-06-nasin-puta-p131-s22",
+	"tokens": {},
+	"note": "",
+	"verdict": "correct",
+	"tree": "# sent_id = 2022-06-nasin-puta-p131-s22\n# text = \"sijelo sina li pilin ike.\n1\t\"\t\"\tPUNCT\t_\t_\t5\tpunct\t_\tSpaceAfter=No\n2\tsijelo\tsijelo\tNOUN\t_\t_\t5\tnsubj\t_\t_\n3\tsina\tsina\tPRON\t_\tPerson=2|PronType=Prs\t2\tnmod\t_\t_\n4\tli\tli\tAUX\t_\tMood=Ind\t5\taux\t_\t_\n5\tpilin\tpilin\tVERB\t_\t_\t0\troot\t_\t_\n6\tike\tike\tADJ\t_\t_\t5\txcomp\t_\tSpaceAfter=No\n7\t.\t.\tPUNCT\t_\t_\t5\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:14:47.245Z"
+}

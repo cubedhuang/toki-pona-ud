@@ -1,0 +1,8 @@
+{
+	"sent_id": "2024-09-toki-pakala-p1-s6",
+	"tokens": {},
+	"note": "honestly not sure what the intended meaning. to be corrected",
+	"verdict": "errors",
+	"tree": "# sent_id = 2024-09-toki-pakala-p1-s6\n# text = ‹mi ken ala luka pona jo pona e lipu› ·\n1\t‹\t‹\tPUNCT\t_\t_\t3\tpunct\t_\tSpaceAfter=No\n2\tmi\tmi\tPRON\t_\tPerson=1|PronType=Prs\t3\tnsubj\t_\t_\n3\tken\tken\tVERB\t_\t_\t0\troot\t_\t_\n4\tala\tala\tADV\t_\tPolarity=Neg\t3\tadvmod\t_\t_\n5\tluka\tluka\tVERB\t_\t_\t3\txcomp\t_\t_\n6\tpona\tpona\tADV\t_\t_\t5\tadvmod\t_\t_\n7\tjo\tjo\tADV\t_\t_\t5\tadvmod\t_\t_\n8\tpona\tpona\tADV\t_\t_\t5\tadvmod\t_\t_\n9\te\te\tADP\t_\t_\t10\tcase\t_\t_\n10\tlipu\tlipu\tNOUN\t_\t_\t5\tobj\t_\tSpaceAfter=No\n11\t›\t›\tPUNCT\t_\t_\t3\tpunct\t_\t_\n12\t·\t·\tPUNCT\t_\t_\t3\tpunct\t_\t_\n\n",
+	"reviewed": "2027-01-02T01:44:21.461Z"
+}
